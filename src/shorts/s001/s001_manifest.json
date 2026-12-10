@@ -1,0 +1,1155 @@
+{
+  "code": "S-001",
+  "title": "40 psiquiatras apostaron menos del 1%… pero el 65% apretó la descarga máxima",
+  "voice": {
+    "name": "es-ES-AlvaroNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz"
+  },
+  "fps": 30,
+  "blenderFps": 24,
+  "totalDurSec": 48.815,
+  "totalFrames30": 1465,
+  "audio": {
+    "narration": "audio/s001/narration_master.wav",
+    "bgm": "audio/s001/bgm_dark_ambient.wav",
+    "bgmVolume": 0.12
+  },
+  "shots": [
+    {
+      "id": "01_hook_boton450v",
+      "act": 1,
+      "text": "Cuarenta psiquiatras juraron que menos del uno por ciento llegaría al final.",
+      "startSec": 0,
+      "endSec": 3.706,
+      "durSec": 3.706,
+      "blenderFrames24": 91,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 111,
+      "videoStaticPath": "renders/s001/01_hook_boton450v.mp4",
+      "hudTag": "EXPEDIENTE #01 · YALE 1961",
+      "hudMetric": {
+        "label": "PREDICCIÓN PSIQUIATRAS",
+        "value": "< 1%",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/sub_boom.wav",
+          "triggerSec": 0,
+          "triggerFrame30": 0,
+          "volume": 0.55
+        },
+        {
+          "file": "audio/s001/sfx/electrical_hum.wav",
+          "triggerSec": 0.15,
+          "triggerFrame30": 5,
+          "volume": 0.24
+        }
+      ]
+    },
+    {
+      "id": "02_grafica_1_vs_65",
+      "act": 1,
+      "text": "Se equivocaron por sesenta y cuatro puntos.",
+      "startSec": 3.706,
+      "endSec": 6.217,
+      "durSec": 2.511,
+      "blenderFrames24": 63,
+      "remotionStartFrame": 111,
+      "remotionDurFrames": 76,
+      "videoStaticPath": "renders/s001/02_grafica_1_vs_65.mp4",
+      "hudTag": "PREDICCIÓN VS REALIDAD",
+      "hudMetric": {
+        "label": "DESCARGA MÁXIMA",
+        "value": "65%",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/whoosh_dark.wav",
+          "triggerSec": 3.706,
+          "triggerFrame30": 111,
+          "volume": 0.42
+        },
+        {
+          "file": "audio/s001/sfx/sub_boom.wav",
+          "triggerSec": 4.056,
+          "triggerFrame30": 122,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "03_yale_1961_wide",
+      "act": 1,
+      "text": "Yale, mil novecientos sesenta y uno, experimento de Stanley Milgram.",
+      "startSec": 6.217,
+      "endSec": 10.416,
+      "durSec": 4.199,
+      "blenderFrames24": 103,
+      "remotionStartFrame": 187,
+      "remotionDurFrames": 125,
+      "videoStaticPath": "renders/s001/03_yale_1961_wide.mp4",
+      "hudTag": "ARCHIVO CLÍNICO · 1961",
+      "hudMetric": {
+        "label": "SUJETOS EVALUADOS",
+        "value": "40",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/ding_clinical.wav",
+          "triggerSec": 6.267,
+          "triggerFrame30": 188,
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "id": "04_consola_voltios",
+      "act": 1,
+      "text": "Treinta palancas frente a ellos, de quince a cuatrocientos cincuenta voltios.",
+      "startSec": 10.416,
+      "endSec": 14.428,
+      "durSec": 4.012,
+      "blenderFrames24": 99,
+      "remotionStartFrame": 312,
+      "remotionDurFrames": 121,
+      "videoStaticPath": "renders/s001/04_consola_voltios.mp4",
+      "hudTag": "GENERADOR DE DESCARGAS",
+      "hudMetric": {
+        "label": "RANGO VOLTAJE",
+        "value": "15V → 450V",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/switch_cascade.wav",
+          "triggerSec": 10.616,
+          "triggerFrame30": 318,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "05_sujeto_closeup",
+      "act": 1,
+      "text": "Cada error del alumno subía la descarga eléctrica.",
+      "startSec": 14.428,
+      "endSec": 17.167,
+      "durSec": 2.739,
+      "blenderFrames24": 68,
+      "remotionStartFrame": 433,
+      "remotionDurFrames": 82,
+      "videoStaticPath": "renders/s001/05_sujeto_closeup.mp4",
+      "hudTag": "FASE 1 · ESCALADA",
+      "hudMetric": {
+        "label": "VOLTAJE ACTUAL",
+        "value": "135V",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/switch_click.wav",
+          "triggerSec": 14.478,
+          "triggerFrame30": 434,
+          "volume": 0.42
+        },
+        {
+          "file": "audio/s001/sfx/heartbeat.wav",
+          "triggerSec": 14.878,
+          "triggerFrame30": 446,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "06_silueta_vidrio",
+      "act": 1,
+      "text": "Al pasar ciento cincuenta voltios, gritaba pidiendo parar.",
+      "startSec": 17.167,
+      "endSec": 20.537,
+      "durSec": 3.37,
+      "blenderFrames24": 83,
+      "remotionStartFrame": 515,
+      "remotionDurFrames": 101,
+      "videoStaticPath": "renders/s001/06_silueta_vidrio.mp4",
+      "hudTag": "SALA CONTIGUA · ALERTA",
+      "hudMetric": {
+        "label": "PUNTO DE RUPTURA",
+        "value": "150V",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/electrical_hum.wav",
+          "triggerSec": 17.167,
+          "triggerFrame30": 515,
+          "volume": 0.3
+        },
+        {
+          "file": "audio/s001/sfx/sub_boom.wav",
+          "triggerSec": 17.417,
+          "triggerFrame30": 523,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "07_giro_cenital_cable",
+      "act": 2,
+      "text": "Pero lo aterrador no era la máquina: las descargas eran falsas.",
+      "startSec": 20.537,
+      "endSec": 24.074,
+      "durSec": 3.537,
+      "blenderFrames24": 87,
+      "remotionStartFrame": 616,
+      "remotionDurFrames": 106,
+      "videoStaticPath": "renders/s001/07_giro_cenital_cable.mp4",
+      "hudTag": "GIRO PSICOLÓGICO",
+      "hudMetric": {
+        "label": "DESCARGA REAL",
+        "value": "0 VOLTIOS",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/whoosh_dark.wav",
+          "triggerSec": 20.537,
+          "triggerFrame30": 616,
+          "volume": 0.45
+        },
+        {
+          "file": "audio/s001/sfx/ding_clinical.wav",
+          "triggerSec": 21.087,
+          "triggerFrame30": 633,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "08_autoridad_bata",
+      "act": 2,
+      "text": "Solo había un desconocido con bata blanca y portapapeles.",
+      "startSec": 24.074,
+      "endSec": 27.307,
+      "durSec": 3.233,
+      "blenderFrames24": 80,
+      "remotionStartFrame": 722,
+      "remotionDurFrames": 97,
+      "videoStaticPath": "renders/s001/08_autoridad_bata.mp4",
+      "hudTag": "VARIABLE OCULTA",
+      "hudMetric": {
+        "label": "SÍMBOLO",
+        "value": "BATA BLANCA",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/sub_boom.wav",
+          "triggerSec": 24.124,
+          "triggerFrame30": 724,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "09_ots_orden_calma",
+      "act": 2,
+      "text": "Sin amenazas repetía: el experimento requiere que continúe.",
+      "startSec": 27.307,
+      "endSec": 30.917,
+      "durSec": 3.61,
+      "blenderFrames24": 89,
+      "remotionStartFrame": 819,
+      "remotionDurFrames": 109,
+      "videoStaticPath": "renders/s001/09_ots_orden_calma.mp4",
+      "hudTag": "PROTOCOLO DE OBEDIENCIA",
+      "hudMetric": {
+        "label": "COERCIÓN FÍSICA",
+        "value": "NINGUNA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/heartbeat.wav",
+          "triggerSec": 27.457,
+          "triggerFrame30": 824,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "10_mano_temblando_450v",
+      "act": 2,
+      "text": "Sudaban, temblaban y protestaban, pero siguieron presionando.",
+      "startSec": 30.917,
+      "endSec": 34.536,
+      "durSec": 3.619,
+      "blenderFrames24": 89,
+      "remotionStartFrame": 928,
+      "remotionDurFrames": 108,
+      "videoStaticPath": "renders/s001/10_mano_temblando_450v.mp4",
+      "hudTag": "CONFLICTO INTERNO",
+      "hudMetric": {
+        "label": "NIVEL CRÍTICO",
+        "value": "450V · XXX",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/switch_click.wav",
+          "triggerSec": 32.367,
+          "triggerFrame30": 971,
+          "volume": 0.58
+        },
+        {
+          "file": "audio/s001/sfx/electrical_hum.wav",
+          "triggerSec": 32.417,
+          "triggerFrame30": 973,
+          "volume": 0.32
+        }
+      ]
+    },
+    {
+      "id": "11_estado_agentico_3d",
+      "act": 2,
+      "text": "Milgram lo llamó estado agéntico: ceder tu conciencia a la autoridad.",
+      "startSec": 34.536,
+      "endSec": 38.286,
+      "durSec": 3.75,
+      "blenderFrames24": 92,
+      "remotionStartFrame": 1036,
+      "remotionDurFrames": 113,
+      "videoStaticPath": "renders/s001/11_estado_agentico_3d.mp4",
+      "hudTag": "MECANISMO CEREBRAL",
+      "hudMetric": {
+        "label": "MODO ACTIVO",
+        "value": "ESTADO AGÉNTICO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/whoosh_dark.wav",
+          "triggerSec": 34.536,
+          "triggerFrame30": 1036,
+          "volume": 0.44
+        },
+        {
+          "file": "audio/s001/sfx/ding_clinical.wav",
+          "triggerSec": 34.836,
+          "triggerFrame30": 1045,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "12_multitud_65pct",
+      "act": 3,
+      "text": "El sesenta y cinco por ciento apretó la descarga máxima.",
+      "startSec": 38.286,
+      "endSec": 41.422,
+      "durSec": 3.136,
+      "blenderFrames24": 78,
+      "remotionStartFrame": 1149,
+      "remotionDurFrames": 94,
+      "videoStaticPath": "renders/s001/12_multitud_65pct.mp4",
+      "hudTag": "VEREDICTO FINAL",
+      "hudMetric": {
+        "label": "OBEDIENCIA TOTAL",
+        "value": "65% · 26/40",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/sub_boom.wav",
+          "triggerSec": 38.336,
+          "triggerFrame30": 1150,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "13_espejo_moderno",
+      "act": 3,
+      "text": "Hoy no hay voltios, pero esa bata blanca sigue ahí.",
+      "startSec": 41.422,
+      "endSec": 44.336,
+      "durSec": 2.914,
+      "blenderFrames24": 72,
+      "remotionStartFrame": 1243,
+      "remotionDurFrames": 87,
+      "videoStaticPath": "renders/s001/13_espejo_moderno.mp4",
+      "hudTag": "EFECTO COTIDIANO",
+      "hudMetric": {
+        "label": "AUTORIDAD HOY",
+        "value": "ACTIVA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/heartbeat.wav",
+          "triggerSec": 41.522,
+          "triggerFrame30": 1246,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "14_cierre_cta_l01",
+      "act": 3,
+      "text": "¿En qué voltio pararías tú? El expediente completo está abajo.",
+      "startSec": 44.336,
+      "endSec": 48.815,
+      "durSec": 4.479,
+      "blenderFrames24": 110,
+      "remotionStartFrame": 1330,
+      "remotionDurFrames": 135,
+      "videoStaticPath": "renders/s001/14_cierre_cta_l01.mp4",
+      "hudTag": "EXPEDIENTE #01 COMPLETO",
+      "hudMetric": {
+        "label": "VER DOCUMENTAL",
+        "value": "VIDEO ABAJO ↓",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s001/sfx/sub_boom.wav",
+          "triggerSec": 44.386,
+          "triggerFrame30": 1332,
+          "volume": 0.5
+        },
+        {
+          "file": "audio/s001/sfx/ding_clinical.wav",
+          "triggerSec": 45.686,
+          "triggerFrame30": 1371,
+          "volume": 0.4
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuarenta",
+      "start": 0.03,
+      "dur": 0.472,
+      "highlight": "amber"
+    },
+    {
+      "text": "psiquiatras",
+      "start": 0.514,
+      "dur": 0.483,
+      "highlight": "amber"
+    },
+    {
+      "text": "juraron",
+      "start": 1.009,
+      "dur": 0.342
+    },
+    {
+      "text": "que",
+      "start": 1.363,
+      "dur": 0.094
+    },
+    {
+      "text": "menos",
+      "start": 1.469,
+      "dur": 0.248
+    },
+    {
+      "text": "del",
+      "start": 1.728,
+      "dur": 0.13
+    },
+    {
+      "text": "uno",
+      "start": 1.87,
+      "dur": 0.165,
+      "highlight": "amber"
+    },
+    {
+      "text": "por",
+      "start": 2.046,
+      "dur": 0.177
+    },
+    {
+      "text": "ciento",
+      "start": 2.235,
+      "dur": 0.295,
+      "highlight": "amber"
+    },
+    {
+      "text": "llegaría",
+      "start": 2.542,
+      "dur": 0.401
+    },
+    {
+      "text": "al",
+      "start": 2.955,
+      "dur": 0.083
+    },
+    {
+      "text": "final",
+      "start": 3.049,
+      "dur": 0.507,
+      "highlight": "red"
+    },
+    {
+      "text": "Se",
+      "start": 3.736,
+      "dur": 0.248
+    },
+    {
+      "text": "equivocaron",
+      "start": 3.995,
+      "dur": 0.542
+    },
+    {
+      "text": "por",
+      "start": 4.55,
+      "dur": 0.141
+    },
+    {
+      "text": "sesenta",
+      "start": 4.703,
+      "dur": 0.366,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 5.08,
+      "dur": 0.047
+    },
+    {
+      "text": "cuatro",
+      "start": 5.139,
+      "dur": 0.295,
+      "highlight": "amber"
+    },
+    {
+      "text": "puntos",
+      "start": 5.446,
+      "dur": 0.601,
+      "highlight": "amber"
+    },
+    {
+      "text": "Yale",
+      "start": 6.247,
+      "dur": 0.472,
+      "highlight": "cyan"
+    },
+    {
+      "text": "mil",
+      "start": 7.037,
+      "dur": 0.141
+    },
+    {
+      "text": "novecientos",
+      "start": 7.19,
+      "dur": 0.531
+    },
+    {
+      "text": "sesenta",
+      "start": 7.732,
+      "dur": 0.342,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 8.086,
+      "dur": 0.071
+    },
+    {
+      "text": "uno",
+      "start": 8.169,
+      "dur": 0.236,
+      "highlight": "amber"
+    },
+    {
+      "text": "experimento",
+      "start": 8.64,
+      "dur": 0.59,
+      "highlight": "cyan"
+    },
+    {
+      "text": "de",
+      "start": 9.242,
+      "dur": 0.071
+    },
+    {
+      "text": "Stanley",
+      "start": 9.324,
+      "dur": 0.389
+    },
+    {
+      "text": "Milgram",
+      "start": 9.725,
+      "dur": 0.531,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Treinta",
+      "start": 10.446,
+      "dur": 0.389,
+      "highlight": "amber"
+    },
+    {
+      "text": "palancas",
+      "start": 10.847,
+      "dur": 0.448,
+      "highlight": "amber"
+    },
+    {
+      "text": "frente",
+      "start": 11.307,
+      "dur": 0.248
+    },
+    {
+      "text": "a",
+      "start": 11.566,
+      "dur": 0.047
+    },
+    {
+      "text": "ellos",
+      "start": 11.625,
+      "dur": 0.33
+    },
+    {
+      "text": "de",
+      "start": 12.168,
+      "dur": 0.118
+    },
+    {
+      "text": "quince",
+      "start": 12.297,
+      "dur": 0.283,
+      "highlight": "amber"
+    },
+    {
+      "text": "a",
+      "start": 12.592,
+      "dur": 0.035
+    },
+    {
+      "text": "cuatrocientos",
+      "start": 12.639,
+      "dur": 0.613,
+      "highlight": "red"
+    },
+    {
+      "text": "cincuenta",
+      "start": 13.264,
+      "dur": 0.401,
+      "highlight": "red"
+    },
+    {
+      "text": "voltios",
+      "start": 13.677,
+      "dur": 0.601,
+      "highlight": "red"
+    },
+    {
+      "text": "Cada",
+      "start": 14.458,
+      "dur": 0.283
+    },
+    {
+      "text": "error",
+      "start": 14.753,
+      "dur": 0.236
+    },
+    {
+      "text": "del",
+      "start": 15,
+      "dur": 0.118
+    },
+    {
+      "text": "alumno",
+      "start": 15.13,
+      "dur": 0.377,
+      "highlight": "cyan"
+    },
+    {
+      "text": "subía",
+      "start": 15.519,
+      "dur": 0.318
+    },
+    {
+      "text": "la",
+      "start": 15.85,
+      "dur": 0.071
+    },
+    {
+      "text": "descarga",
+      "start": 15.932,
+      "dur": 0.413,
+      "highlight": "red"
+    },
+    {
+      "text": "eléctrica",
+      "start": 16.357,
+      "dur": 0.66,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Al",
+      "start": 17.197,
+      "dur": 0.212
+    },
+    {
+      "text": "pasar",
+      "start": 17.421,
+      "dur": 0.318
+    },
+    {
+      "text": "ciento",
+      "start": 17.751,
+      "dur": 0.283,
+      "highlight": "amber"
+    },
+    {
+      "text": "cincuenta",
+      "start": 18.046,
+      "dur": 0.436,
+      "highlight": "red"
+    },
+    {
+      "text": "voltios",
+      "start": 18.494,
+      "dur": 0.448,
+      "highlight": "red"
+    },
+    {
+      "text": "gritaba",
+      "start": 19.142,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "pidiendo",
+      "start": 19.531,
+      "dur": 0.366
+    },
+    {
+      "text": "parar",
+      "start": 19.909,
+      "dur": 0.448,
+      "highlight": "red"
+    },
+    {
+      "text": "Pero",
+      "start": 20.567,
+      "dur": 0.248
+    },
+    {
+      "text": "lo",
+      "start": 20.826,
+      "dur": 0.071
+    },
+    {
+      "text": "aterrador",
+      "start": 20.909,
+      "dur": 0.448,
+      "highlight": "red"
+    },
+    {
+      "text": "no",
+      "start": 21.369,
+      "dur": 0.13
+    },
+    {
+      "text": "era",
+      "start": 21.51,
+      "dur": 0.118
+    },
+    {
+      "text": "la",
+      "start": 21.64,
+      "dur": 0.083
+    },
+    {
+      "text": "máquina",
+      "start": 21.734,
+      "dur": 0.389,
+      "highlight": "cyan"
+    },
+    {
+      "text": "las",
+      "start": 22.395,
+      "dur": 0.13
+    },
+    {
+      "text": "descargas",
+      "start": 22.536,
+      "dur": 0.519,
+      "highlight": "red"
+    },
+    {
+      "text": "eran",
+      "start": 23.067,
+      "dur": 0.2
+    },
+    {
+      "text": "falsas",
+      "start": 23.279,
+      "dur": 0.625,
+      "highlight": "red"
+    },
+    {
+      "text": "Solo",
+      "start": 24.104,
+      "dur": 0.366
+    },
+    {
+      "text": "había",
+      "start": 24.481,
+      "dur": 0.224
+    },
+    {
+      "text": "un",
+      "start": 24.717,
+      "dur": 0.083
+    },
+    {
+      "text": "desconocido",
+      "start": 24.812,
+      "dur": 0.625
+    },
+    {
+      "text": "con",
+      "start": 25.448,
+      "dur": 0.177
+    },
+    {
+      "text": "bata",
+      "start": 25.637,
+      "dur": 0.212,
+      "highlight": "amber"
+    },
+    {
+      "text": "blanca",
+      "start": 25.861,
+      "dur": 0.342,
+      "highlight": "amber"
+    },
+    {
+      "text": "y",
+      "start": 26.215,
+      "dur": 0.047
+    },
+    {
+      "text": "portapapeles",
+      "start": 26.274,
+      "dur": 0.873,
+      "highlight": "amber"
+    },
+    {
+      "text": "Sin",
+      "start": 27.337,
+      "dur": 0.318
+    },
+    {
+      "text": "amenazas",
+      "start": 27.667,
+      "dur": 0.413,
+      "highlight": "amber"
+    },
+    {
+      "text": "repetía",
+      "start": 28.092,
+      "dur": 0.519
+    },
+    {
+      "text": "el",
+      "start": 28.882,
+      "dur": 0.106
+    },
+    {
+      "text": "experimento",
+      "start": 29,
+      "dur": 0.625,
+      "highlight": "cyan"
+    },
+    {
+      "text": "requiere",
+      "start": 29.637,
+      "dur": 0.366,
+      "highlight": "cyan"
+    },
+    {
+      "text": "que",
+      "start": 30.014,
+      "dur": 0.094
+    },
+    {
+      "text": "continúe",
+      "start": 30.12,
+      "dur": 0.637,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Sudaban",
+      "start": 30.947,
+      "dur": 0.625,
+      "highlight": "amber"
+    },
+    {
+      "text": "temblaban",
+      "start": 31.772,
+      "dur": 0.425,
+      "highlight": "amber"
+    },
+    {
+      "text": "y",
+      "start": 32.209,
+      "dur": 0.047
+    },
+    {
+      "text": "protestaban",
+      "start": 32.268,
+      "dur": 0.649,
+      "highlight": "amber"
+    },
+    {
+      "text": "pero",
+      "start": 33.14,
+      "dur": 0.177
+    },
+    {
+      "text": "siguieron",
+      "start": 33.329,
+      "dur": 0.366
+    },
+    {
+      "text": "presionando",
+      "start": 33.706,
+      "dur": 0.66,
+      "highlight": "red"
+    },
+    {
+      "text": "Milgram",
+      "start": 34.566,
+      "dur": 0.483,
+      "highlight": "cyan"
+    },
+    {
+      "text": "lo",
+      "start": 35.061,
+      "dur": 0.094
+    },
+    {
+      "text": "llamó",
+      "start": 35.167,
+      "dur": 0.248
+    },
+    {
+      "text": "estado",
+      "start": 35.426,
+      "dur": 0.307,
+      "highlight": "cyan"
+    },
+    {
+      "text": "agéntico",
+      "start": 35.745,
+      "dur": 0.554,
+      "highlight": "cyan"
+    },
+    {
+      "text": "ceder",
+      "start": 36.523,
+      "dur": 0.295
+    },
+    {
+      "text": "tu",
+      "start": 36.83,
+      "dur": 0.083
+    },
+    {
+      "text": "conciencia",
+      "start": 36.924,
+      "dur": 0.531,
+      "highlight": "cyan"
+    },
+    {
+      "text": "a",
+      "start": 37.467,
+      "dur": 0.024
+    },
+    {
+      "text": "la",
+      "start": 37.502,
+      "dur": 0.071
+    },
+    {
+      "text": "autoridad",
+      "start": 37.584,
+      "dur": 0.542,
+      "highlight": "amber"
+    },
+    {
+      "text": "El",
+      "start": 38.316,
+      "dur": 0.2
+    },
+    {
+      "text": "sesenta",
+      "start": 38.528,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 38.917,
+      "dur": 0.047
+    },
+    {
+      "text": "cinco",
+      "start": 38.976,
+      "dur": 0.295,
+      "highlight": "red"
+    },
+    {
+      "text": "por",
+      "start": 39.283,
+      "dur": 0.177
+    },
+    {
+      "text": "ciento",
+      "start": 39.471,
+      "dur": 0.33,
+      "highlight": "amber"
+    },
+    {
+      "text": "apretó",
+      "start": 39.813,
+      "dur": 0.295
+    },
+    {
+      "text": "la",
+      "start": 40.12,
+      "dur": 0.083
+    },
+    {
+      "text": "descarga",
+      "start": 40.214,
+      "dur": 0.413,
+      "highlight": "red"
+    },
+    {
+      "text": "máxima",
+      "start": 40.639,
+      "dur": 0.613,
+      "highlight": "red"
+    },
+    {
+      "text": "Hoy",
+      "start": 41.452,
+      "dur": 0.259,
+      "highlight": "amber"
+    },
+    {
+      "text": "no",
+      "start": 41.723,
+      "dur": 0.094
+    },
+    {
+      "text": "hay",
+      "start": 41.829,
+      "dur": 0.094
+    },
+    {
+      "text": "voltios",
+      "start": 41.936,
+      "dur": 0.46,
+      "highlight": "red"
+    },
+    {
+      "text": "pero",
+      "start": 42.584,
+      "dur": 0.212
+    },
+    {
+      "text": "esa",
+      "start": 42.808,
+      "dur": 0.189
+    },
+    {
+      "text": "bata",
+      "start": 43.009,
+      "dur": 0.236,
+      "highlight": "amber"
+    },
+    {
+      "text": "blanca",
+      "start": 43.256,
+      "dur": 0.342,
+      "highlight": "amber"
+    },
+    {
+      "text": "sigue",
+      "start": 43.61,
+      "dur": 0.236
+    },
+    {
+      "text": "ahí",
+      "start": 43.858,
+      "dur": 0.318
+    },
+    {
+      "text": "En",
+      "start": 44.366,
+      "dur": 0.224
+    },
+    {
+      "text": "qué",
+      "start": 44.602,
+      "dur": 0.094
+    },
+    {
+      "text": "voltio",
+      "start": 44.708,
+      "dur": 0.259,
+      "highlight": "red"
+    },
+    {
+      "text": "pararías",
+      "start": 44.979,
+      "dur": 0.413,
+      "highlight": "red"
+    },
+    {
+      "text": "tú",
+      "start": 45.404,
+      "dur": 0.236
+    },
+    {
+      "text": "El",
+      "start": 46.461,
+      "dur": 0.177
+    },
+    {
+      "text": "expediente",
+      "start": 46.65,
+      "dur": 0.519,
+      "highlight": "amber"
+    },
+    {
+      "text": "completo",
+      "start": 47.18,
+      "dur": 0.46,
+      "highlight": "cyan"
+    },
+    {
+      "text": "está",
+      "start": 47.652,
+      "dur": 0.212
+    },
+    {
+      "text": "abajo",
+      "start": 47.876,
+      "dur": 0.519,
+      "highlight": "amber"
+    }
+  ]
+}

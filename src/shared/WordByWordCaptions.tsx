@@ -58,7 +58,8 @@ export const WordByWordCaptions: React.FC<Props> = ({
         display: "flex",
         justifyContent: "center",
         flexWrap: "wrap",
-        gap: 14,
+        columnGap: 22,
+        rowGap: 10,
         pointerEvents: "none",
         fontFamily: "'Montserrat', 'Segoe UI', 'Arial Black', sans-serif",
       }}
@@ -70,12 +71,12 @@ export const WordByWordCaptions: React.FC<Props> = ({
           <span
             key={`${w.start}-${idx}`}
             style={{
-              fontSize: 64,
+              fontSize: 60,
               fontWeight: 900,
               textTransform: "uppercase",
-              letterSpacing: 1,
+              letterSpacing: 1.5,
               color: isActive ? (w.highlight ? baseColor : "#F59E0B") : baseColor,
-              transform: isActive ? "scale(1.08)" : "scale(1.0)",
+              transform: isActive ? "scale(1.06)" : "scale(1.0)",
               textShadow:
                 "0 6px 0 #05070D, 0 0 24px rgba(0,0,0,0.92), -3px -3px 0 #05070D, 3px -3px 0 #05070D, -3px 3px 0 #05070D, 3px 3px 0 #05070D",
             }}

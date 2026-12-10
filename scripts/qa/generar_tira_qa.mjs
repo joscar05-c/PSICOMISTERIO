@@ -1,0 +1,48 @@
+/**
+ * generar_tira_qa.mjs — Extrae una tira de fotogramas QA (contact sheet)
+ * directamente del MP4 final renderizado por Remotion (1 frame exacto por cada plano).
+ * REGLA CRITICA: ffmpeg escribe a pipe:1 y Node.js escribe los PNG al disco real.
+ */
+
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+
+const ROOT = "C:\\laragon\\www\\PSICOMISTERIO";
+const MANIFEST_PATH = path.join(ROOT, "src", "shorts", "s001", "s001_manifest.json");
+const FINAL_MP4 = path.join(ROOT, "out", "shorts", "s001_milgram_65", "S001_Milgram_65_1080x1920.mp4");
+const QA_DIR = path.join(ROOT, "out", "shorts", "s001_milgram_65", "qa");
+fs.mkdirSync(QA_DIR, { recursive: true });
+
+function ffmpegPngToDisk(args, outPath) {
+  const buf = execFileSync(
+    "ffmpeg",
+    ["-loglevel", "error", ...args, "-frames:v", "1", "-f", "image2pipe", "-vcodec", "png", "pipe:1"],
+    { maxBuffer: 50 * 1024 * 1024 }
+  );
+  fs.writeFileSync(outPath, buf);
+}
+
+const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf8"));
+const frames = [];
+
+for (let i = 0; i < manifest.shots.length; i++) {
+  const s = manifest.shots[i];
+  const midSec = (s.startSec + s.endSec) / 2.0;
+  const outPng = path.join(QA_DIR, `shot_${String(i + 1).padStart(2, "0")}_${s.id}.png`);
+  ffmpegPngToDisk(["-ss", midSec.toFixed(3), "-i", FINAL_MP4, "-vf", "scale=360:640"], outPng);
+  frames.push(outPng);
+}
+
+const strip1 = path.join(QA_DIR, "qa_strip_act1_shots_01_07.png");
+const strip2 = path.join(QA_DIR, "qa_strip_act2_3_shots_08_14.png");
+const gridAll = path.join(QA_DIR, "tira_fotogramas_s001.png");
+
+ffmpegPngToDisk([...frames.slice(0, 7).flatMap((f) => ["-i", f]), "-filter_complex", "hstack=inputs=7"], strip1);
+ffmpegPngToDisk([...frames.slice(7, 14).flatMap((f) => ["-i", f]), "-filter_complex", "hstack=inputs=7"], strip2);
+ffmpegPngToDisk(["-i", strip1, "-i", strip2, "-filter_complex", "vstack=inputs=2"], gridAll);
+
+console.log(`OK QA Visual generado en disco real:`);
+console.log(` - ${gridAll} (7x2 = 14 planos)`);
+console.log(` - ${strip1}`);
+console.log(` - ${strip2}`);

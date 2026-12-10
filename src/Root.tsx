@@ -7,6 +7,12 @@ import {
   PsicoWatermark,
 } from "./branding/ChannelBranding";
 import { FacebookCardTemplate } from "./facebook/FacebookCardTemplate";
+import { ShortS001Milgram } from "./shorts/s001/ShortS001Milgram";
+import { CoverS001 } from "./shorts/s001/CoverS001";
+import s001Manifest from "./shorts/s001/s001_manifest.json";
+import { ShortS002Frases } from "./shorts/s002/ShortS002Frases";
+import { CoverS002 } from "./shorts/s002/CoverS002";
+import s002Manifest from "./shorts/s002/s002_manifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -56,12 +62,31 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
 
       <Folder name="02-Shorts-3D-Blender">
-        {/* Aqui registraremos S-001 Milgram y siguientes */}
         <Composition
-          id="Placeholder-Short-9x16"
-          component={PsicoAvatar}
-          durationInFrames={30}
+          id="S001-Milgram-65"
+          component={ShortS001Milgram}
+          durationInFrames={s001Manifest.totalFrames30}
           fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="S001-Cover-9x16"
+          component={CoverS001}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="S002-Frases-Obediencia"
+          component={ShortS002Frases}
+          durationInFrames={s002Manifest.totalFrames30}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="S002-Cover-9x16"
+          component={CoverS002}
           width={1080}
           height={1920}
         />

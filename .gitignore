@@ -1,9 +1,29 @@
+# Dependencias y builds
 node_modules/
 build/
-tools/blender-*/
-out/**/*.mp4
-out/**/*.wav
-out/**/*.mp3
+.remotion/
+__pycache__/
+*.pyc
+*.pyo
+
+# Herramientas portables pesadas (descargar Blender 3.6.23 LTS en casa en tools/blender-3.6.23-windows-x64/)
+tools/
+
+# Videos y audios pesados (regenerables desde scripts/ y blender/)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+public/audio/
+out/voice-tests/
+out/shorts/benchmark_eevee/
+
+# Capturas individuales intermedias de QA (se mantienen las tiras completas y verificaciones de bucle)
+out/shorts/**/qa/shot_*.png
+
+# Temporales de Blender y SO
 blender/**/renders/
 blender/**/*.blend1
 .DS_Store

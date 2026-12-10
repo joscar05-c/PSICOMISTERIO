@@ -39,8 +39,7 @@
 ---
 
 ## 4. Voz, Subtítulos Palabra por Palabra y Sonido
-- **Voz:** `edge-tts` con `boundary="WordBoundary"` (costo \$0 y sincronización exacta palabra por palabra).
-  - Tono serio, envolvente y claro (voz distinta a `Historia en Palitos`), velocidad calibrada entre `+6%` y `+10%`, recortando pausas muertas (`> 0.14 s`) sin perder la tensión dramática.
+- **Voz oficial confirmada:** `es-ES-AlvaroNeural` (`03_alvaro_es_misterio`, `rate="+6%"`, `pitch="-2Hz"`, con `boundary="WordBoundary"` vía `scripts/audio/tts_engine.mjs` en Node.js — costo \$0 y escritura directa en disco real). Recortar pausas muertas (`> 0.14 s`) sin perder la tensión dramática.
 - **Subtítulos limpios en Remotion:**
   - **Shorts/Reels:** posición fija en zona segura (`66%–68%` desde arriba, libre de la UI de YouTube Shorts y Facebook Reels), **1 a 3 palabras por golpe**, tipografía sans-serif gruesa blanca con sombra/contorno limpio y palabras clave en **ámbar `#F59E0B`**, **cian `#38BDF8`** o **rojo alerta `#EF4444`**.
 - **Diseño Sonoro (100% 0% copyright):**
