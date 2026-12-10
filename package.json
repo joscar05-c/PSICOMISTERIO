@@ -1,0 +1,32 @@
+{
+  "name": "psicomisterio",
+  "version": "1.0.0",
+  "description": "PsicoMisterio — Canal de Documentales, Shorts 3D (Blender + Remotion) y Posts Virales de Psicologia",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.540",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.540",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "lint": "eslint src && tsc",
+    "render:branding": "remotion still PsicoMisterio-Avatar out/canal/foto_perfil_800x800.png --overwrite && remotion still PsicoMisterio-BannerYT out/canal/banner_youtube_2560x1440.png --overwrite && remotion still PsicoMisterio-PortadaFB out/canal/portada_facebook_1640x624.png --overwrite && remotion still PsicoMisterio-Watermark out/canal/marca_agua_150x150.png --overwrite"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

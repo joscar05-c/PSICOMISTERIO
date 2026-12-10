@@ -1,0 +1,10 @@
+node_modules/
+build/
+tools/blender-*/
+out/**/*.mp4
+out/**/*.wav
+out/**/*.mp3
+blender/**/renders/
+blender/**/*.blend1
+.DS_Store
+Thumbs.db
