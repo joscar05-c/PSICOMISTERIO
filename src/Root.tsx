@@ -14,6 +14,9 @@ import s001Manifest from "./shorts/s001/s001_manifest.json";
 import { ShortS002Frases } from "./shorts/s002/ShortS002Frases";
 import { CoverS002 } from "./shorts/s002/CoverS002";
 import s002Manifest from "./shorts/s002/s002_manifest.json";
+import { ShortS003Agentico } from "./shorts/s003/ShortS003Agentico";
+import { CoverS003 } from "./shorts/s003/CoverS003";
+import s003Manifest from "./shorts/s003/s003_manifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -192,6 +195,20 @@ export const RemotionRoot: React.FC = () => {
         <Still
           id="S002-Cover-9x16"
           component={CoverS002}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="S003-Estado-Agentico"
+          component={ShortS003Agentico}
+          durationInFrames={s003Manifest.totalFrames30}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="S003-Cover-9x16"
+          component={CoverS003}
           width={1080}
           height={1920}
         />

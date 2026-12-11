@@ -47,3 +47,12 @@
 - **Plantilla reutilizable creada:** `src/facebook/FacebookCarouselSlide.tsx` (`1080×1350`, badge superior, contador `01/05..05/05`, bloque de ejemplo laboral `"EN TU TRABAJO HOY"`, barra deslizable con indicadores de progreso y caja roja de debate final).
 - **Entregables finales en `out/facebook/FB002_Milgram_Trabajo/`:** `FB002_01_Portada.png` .. `FB002_05_DistanciaMoral.png` (5/5 aprobadas por QA visual) + `FB002_post_facebook.txt` (copy sin enlace externo + 1er comentario fijado con enlace a `L-01`).
 - **Siguiente entregable del Plan V2:** Short 3D `S-003` (*"Estado Agéntico: el interruptor de piloto automático que apaga tu culpa"*, con bucle infinito `14 → 01`) para seguir impulsando `L-01`.
+
+## 2026-12-11 — Producción Completa de Short 3D `S-003` (Estado Agéntico) en Bucle Infinito (`14 → 01`)
+- **Tiempo récord de render 3D (`23.45 min` para 14 planos + portada HD):** Al combinar sets conceptuales ligeros (`0.59–1.27 s/f`) con el laboratorio Yale (`1.26–2.39 s/f`), los 14 planos quedaron aprobados al primer intento sin re-renders.
+- **Bucle infinito real (`14 → 01`):**
+  - **Voz (`generar_s003_audio.mjs`):** cierre en `"encender en tu cabeza"` (recortado con `WordBoundary` desde cláusula continua, `pauseAfter: 0.02 s`) enlazando sin caída tonal con el segundo `0.0`: `"El interruptor de piloto automático que apaga tu culpa en segundos."` (`48.75 s` totales).
+  - **Cámara 3D (`render_s003_agentico.py`):** ancla exacta `LOOP_CAM_LOC / LOOP_RINGS_ROT / LOOP_LEVER_X` en la Cámara Neuronal (busto escultórico + 3 anillos neuronales + palanca metálica 3D).
+  - **BGM circular (`seamlessLoop: true`):** pista Dark Ambient al 12% (0% copyright) + 6 SFX procedurales.
+- **Entregables finales en `out/shorts/s003_estado_agentico/`:** `S003_Estado_Agentico_1080x1920.mp4` (`48.75 s`, `1080×1920 @ 30fps`), `portada_9x16.png`, `descripcion_redes.txt` (6 secciones), `qa/tira_fotogramas_s003.png` y `qa/verificacion_bucle_14_vs_01.png`.
+- **Siguiente entregable del Plan V2:** Short 3D `S-004` (*"La trampa del compromiso escalonado: por qué nadie empieza en 450 voltios"*) + Placa 4:5 realista `FB-003` para completar el impulso de `L-01`.

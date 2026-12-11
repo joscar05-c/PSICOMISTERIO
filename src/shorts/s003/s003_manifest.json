@@ -1,0 +1,1203 @@
+{
+  "code": "S-003",
+  "title": "Estado Agéntico: el interruptor de piloto automático que apaga tu culpa",
+  "seamlessLoop": true,
+  "loopSeam": "...encender en tu cabeza -> El interruptor de piloto automático que apaga tu culpa en segundos.",
+  "voice": {
+    "name": "es-ES-AlvaroNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz"
+  },
+  "fps": 30,
+  "blenderFps": 24,
+  "totalDurSec": 48.748,
+  "totalFrames30": 1462,
+  "audio": {
+    "narration": "audio/s003/narration_master.wav",
+    "bgm": "audio/s003/bgm_dark_ambient.wav",
+    "bgmVolume": 0.12
+  },
+  "shots": [
+    {
+      "id": "01_hook_interruptor_open",
+      "act": 1,
+      "text": "El interruptor de piloto automático que apaga tu culpa en segundos.",
+      "startSec": 0,
+      "endSec": 3.445,
+      "durSec": 3.445,
+      "blenderFrames24": 85,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 103,
+      "videoStaticPath": "renders/s003/01_hook_interruptor_open.mp4",
+      "hudTag": "EXPEDIENTE #01 · ESTADO AGÉNTICO",
+      "hudMetric": {
+        "label": "CULPA MORAL",
+        "value": "APAGADA",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/switch_click.wav",
+          "triggerSec": 0.12,
+          "triggerFrame30": 4,
+          "volume": 0.5
+        },
+        {
+          "file": "audio/s003/sfx/sub_boom.wav",
+          "triggerSec": 0.16,
+          "triggerFrame30": 5,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "02_milgram_pregunta",
+      "act": 1,
+      "text": "Tras el experimento de Yale, Stanley Milgram se hizo una pregunta.",
+      "startSec": 3.445,
+      "endSec": 7.259,
+      "durSec": 3.814,
+      "blenderFrames24": 94,
+      "remotionStartFrame": 103,
+      "remotionDurFrames": 115,
+      "videoStaticPath": "renders/s003/02_milgram_pregunta.mp4",
+      "hudTag": "YALE · 1961",
+      "hudMetric": {
+        "label": "INVESTIGACIÓN",
+        "value": "MILGRAM",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/ding_clinical.wav",
+          "triggerSec": 3.495,
+          "triggerFrame30": 105,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "03_gente_normal_no_monstruos",
+      "act": 1,
+      "text": "¿Cómo gente común y empática pudo aplicar cuatrocientos cincuenta voltios?",
+      "startSec": 7.259,
+      "endSec": 10.988,
+      "durSec": 3.729,
+      "blenderFrames24": 92,
+      "remotionStartFrame": 218,
+      "remotionDurFrames": 112,
+      "videoStaticPath": "renders/s003/03_gente_normal_no_monstruos.mp4",
+      "hudTag": "LA PARADOJA",
+      "hudMetric": {
+        "label": "DESCARGA MÁXIMA",
+        "value": "450V · 65%",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/heartbeat.wav",
+          "triggerSec": 7.359,
+          "triggerFrame30": 221,
+          "volume": 0.48
+        },
+        {
+          "file": "audio/s003/sfx/electrical_hum.wav",
+          "triggerSec": 8.659,
+          "triggerFrame30": 260,
+          "volume": 0.24
+        }
+      ]
+    },
+    {
+      "id": "04_dos_estados_cerebro",
+      "act": 1,
+      "text": "Descubrió que tu mente opera en dos modos completamente opuestos.",
+      "startSec": 10.988,
+      "endSec": 14.46,
+      "durSec": 3.472,
+      "blenderFrames24": 86,
+      "remotionStartFrame": 330,
+      "remotionDurFrames": 104,
+      "videoStaticPath": "renders/s003/04_dos_estados_cerebro.mp4",
+      "hudTag": "DUALIDAD MENTAL",
+      "hudMetric": {
+        "label": "ESTADOS",
+        "value": "2 MODOS",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/whoosh_dark.wav",
+          "triggerSec": 10.988,
+          "triggerFrame30": 330,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "05_modo_autonomo",
+      "act": 1,
+      "text": "En modo autónomo decides tú y sientes cada consecuencia moral.",
+      "startSec": 14.46,
+      "endSec": 17.882,
+      "durSec": 3.422,
+      "blenderFrames24": 85,
+      "remotionStartFrame": 434,
+      "remotionDurFrames": 102,
+      "videoStaticPath": "renders/s003/05_modo_autonomo.mp4",
+      "hudTag": "MODO 01 · AUTÓNOMO",
+      "hudMetric": {
+        "label": "CONCIENCIA",
+        "value": "ACTIVA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/ding_clinical.wav",
+          "triggerSec": 14.54,
+          "triggerFrame30": 436,
+          "volume": 0.36
+        }
+      ]
+    },
+    {
+      "id": "06_cambio_estado_switch",
+      "act": 2,
+      "text": "Pero frente a una autoridad legítima ocurre un cambio silencioso.",
+      "startSec": 17.882,
+      "endSec": 21.307,
+      "durSec": 3.425,
+      "blenderFrames24": 85,
+      "remotionStartFrame": 536,
+      "remotionDurFrames": 103,
+      "videoStaticPath": "renders/s003/06_cambio_estado_switch.mp4",
+      "hudTag": "DETONANTE OCULTO",
+      "hudMetric": {
+        "label": "CAMBIO",
+        "value": "ACTIVADO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/switch_click.wav",
+          "triggerSec": 19.382,
+          "triggerFrame30": 581,
+          "volume": 0.56
+        },
+        {
+          "file": "audio/s003/sfx/sub_boom.wav",
+          "triggerSec": 19.422,
+          "triggerFrame30": 583,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "07_estado_agentico_definicion",
+      "act": 2,
+      "text": "Entras en estado agéntico y te ves como un simple instrumento.",
+      "startSec": 21.307,
+      "endSec": 24.531,
+      "durSec": 3.224,
+      "blenderFrames24": 80,
+      "remotionStartFrame": 639,
+      "remotionDurFrames": 97,
+      "videoStaticPath": "renders/s003/07_estado_agentico_definicion.mp4",
+      "hudTag": "MODO 02 · AGÉNTICO",
+      "hudMetric": {
+        "label": "ROL PERCIBIDO",
+        "value": "INSTRUMENTO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/whoosh_dark.wav",
+          "triggerSec": 21.307,
+          "triggerFrame30": 639,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "08_transferencia_responsabilidad",
+      "act": 2,
+      "text": "Tu cerebro transfiere toda la culpa hacia quien da la orden.",
+      "startSec": 24.531,
+      "endSec": 27.484,
+      "durSec": 2.953,
+      "blenderFrames24": 73,
+      "remotionStartFrame": 736,
+      "remotionDurFrames": 89,
+      "videoStaticPath": "renders/s003/08_transferencia_responsabilidad.mp4",
+      "hudTag": "MECANISMO CEREBRAL",
+      "hudMetric": {
+        "label": "RESPONSABILIDAD",
+        "value": "DELEGADA",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/sub_boom.wav",
+          "triggerSec": 24.631,
+          "triggerFrame30": 739,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "09_frase_clasica_sujeto",
+      "act": 2,
+      "text": "Por eso los voluntarios repetían: yo solo cumplía órdenes.",
+      "startSec": 27.484,
+      "endSec": 30.812,
+      "durSec": 3.328,
+      "blenderFrames24": 82,
+      "remotionStartFrame": 825,
+      "remotionDurFrames": 99,
+      "videoStaticPath": "renders/s003/09_frase_clasica_sujeto.mp4",
+      "hudTag": "REGISTRO YALE",
+      "hudMetric": {
+        "label": "EXCUSA CLÁSICA",
+        "value": "«SOLO ÓRDENES»",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/heartbeat.wav",
+          "triggerSec": 27.604,
+          "triggerFrame30": 828,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "10_paradoja_estres_cuerpo",
+      "act": 2,
+      "text": "Aunque su cuerpo temblaba de estrés, su mente seguía obedeciendo.",
+      "startSec": 30.812,
+      "endSec": 34.388,
+      "durSec": 3.576,
+      "blenderFrames24": 88,
+      "remotionStartFrame": 924,
+      "remotionDurFrames": 108,
+      "videoStaticPath": "renders/s003/10_paradoja_estres_cuerpo.mp4",
+      "hudTag": "CONFLICTO INTERNO",
+      "hudMetric": {
+        "label": "ESTRÉS FÍSICO",
+        "value": "CRÍTICO",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/electrical_hum.wav",
+          "triggerSec": 30.912,
+          "triggerFrame30": 927,
+          "volume": 0.28
+        },
+        {
+          "file": "audio/s003/sfx/switch_click.wav",
+          "triggerSec": 32.412,
+          "triggerFrame30": 972,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "11_ejemplo_cotidiano_oficina",
+      "act": 3,
+      "text": "Hoy ese interruptor se enciende en oficinas, redes y grupos.",
+      "startSec": 34.388,
+      "endSec": 38.001,
+      "durSec": 3.613,
+      "blenderFrames24": 89,
+      "remotionStartFrame": 1032,
+      "remotionDurFrames": 108,
+      "videoStaticPath": "renders/s003/11_ejemplo_cotidiano_oficina.mp4",
+      "hudTag": "VIDA COTIDIANA",
+      "hudMetric": {
+        "label": "PILOTO AUTOMÁTICO",
+        "value": "ACTIVO HOY",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/whoosh_dark.wav",
+          "triggerSec": 34.388,
+          "triggerFrame30": 1032,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "12_como_romperlo_pausa",
+      "act": 3,
+      "text": "Para romperlo haz una pausa de cinco segundos y pregúntate:",
+      "startSec": 38.001,
+      "endSec": 41.083,
+      "durSec": 3.082,
+      "blenderFrames24": 76,
+      "remotionStartFrame": 1140,
+      "remotionDurFrames": 92,
+      "videoStaticPath": "renders/s003/12_como_romperlo_pausa.mp4",
+      "hudTag": "ANTÍDOTO PRÁCTICO",
+      "hudMetric": {
+        "label": "REGLA",
+        "value": "PAUSA 5 SEG",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/ding_clinical.wav",
+          "triggerSec": 38.081,
+          "triggerFrame30": 1142,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "13_pregunta_antidoto",
+      "act": 3,
+      "text": "Si nadie me lo pidiera hoy, ¿haría esto por decisión propia?",
+      "startSec": 41.083,
+      "endSec": 44.376,
+      "durSec": 3.293,
+      "blenderFrames24": 82,
+      "remotionStartFrame": 1232,
+      "remotionDurFrames": 99,
+      "videoStaticPath": "renders/s003/13_pregunta_antidoto.mp4",
+      "hudTag": "TEST DE CONCIENCIA",
+      "hudMetric": {
+        "label": "CONTROL",
+        "value": "RECUPERADO",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/sub_boom.wav",
+          "triggerSec": 41.163,
+          "triggerFrame30": 1235,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "14_cierre_loop_close",
+      "act": 3,
+      "text": "El expediente completo está abajo, por si hoy alguien intenta encender en tu cabeza",
+      "startSec": 44.376,
+      "endSec": 48.748,
+      "durSec": 4.372,
+      "blenderFrames24": 107,
+      "remotionStartFrame": 1331,
+      "remotionDurFrames": 131,
+      "videoStaticPath": "renders/s003/14_cierre_loop_close.mp4",
+      "hudTag": "EXPEDIENTE #01 COMPLETO",
+      "hudMetric": {
+        "label": "VER DOCUMENTAL",
+        "value": "VIDEO ABAJO ↓",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s003/sfx/whoosh_dark.wav",
+          "triggerSec": 44.376,
+          "triggerFrame30": 1331,
+          "volume": 0.36
+        },
+        {
+          "file": "audio/s003/sfx/ding_clinical.wav",
+          "triggerSec": 44.726,
+          "triggerFrame30": 1342,
+          "volume": 0.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "El",
+      "start": 0.01,
+      "dur": 0.189
+    },
+    {
+      "text": "interruptor",
+      "start": 0.21,
+      "dur": 0.495,
+      "highlight": "cyan"
+    },
+    {
+      "text": "de",
+      "start": 0.718,
+      "dur": 0.094
+    },
+    {
+      "text": "piloto",
+      "start": 0.824,
+      "dur": 0.318,
+      "highlight": "amber"
+    },
+    {
+      "text": "automático",
+      "start": 1.154,
+      "dur": 0.59,
+      "highlight": "amber"
+    },
+    {
+      "text": "que",
+      "start": 1.755,
+      "dur": 0.094
+    },
+    {
+      "text": "apaga",
+      "start": 1.861,
+      "dur": 0.295,
+      "highlight": "red"
+    },
+    {
+      "text": "tu",
+      "start": 2.168,
+      "dur": 0.118
+    },
+    {
+      "text": "culpa",
+      "start": 2.298,
+      "dur": 0.295,
+      "highlight": "red"
+    },
+    {
+      "text": "en",
+      "start": 2.604,
+      "dur": 0.083
+    },
+    {
+      "text": "segundos",
+      "start": 2.699,
+      "dur": 0.601,
+      "highlight": "amber"
+    },
+    {
+      "text": "Tras",
+      "start": 3.47,
+      "dur": 0.283
+    },
+    {
+      "text": "el",
+      "start": 3.765,
+      "dur": 0.071
+    },
+    {
+      "text": "experimento",
+      "start": 3.847,
+      "dur": 0.566,
+      "highlight": "cyan"
+    },
+    {
+      "text": "de",
+      "start": 4.425,
+      "dur": 0.094
+    },
+    {
+      "text": "Yale",
+      "start": 4.531,
+      "dur": 0.33,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Stanley",
+      "start": 5.121,
+      "dur": 0.413
+    },
+    {
+      "text": "Milgram",
+      "start": 5.545,
+      "dur": 0.389,
+      "highlight": "cyan"
+    },
+    {
+      "text": "se",
+      "start": 5.946,
+      "dur": 0.165
+    },
+    {
+      "text": "hizo",
+      "start": 6.123,
+      "dur": 0.189
+    },
+    {
+      "text": "una",
+      "start": 6.324,
+      "dur": 0.141
+    },
+    {
+      "text": "pregunta",
+      "start": 6.477,
+      "dur": 0.637
+    },
+    {
+      "text": "Cómo",
+      "start": 7.284,
+      "dur": 0.271
+    },
+    {
+      "text": "gente",
+      "start": 7.567,
+      "dur": 0.283
+    },
+    {
+      "text": "común",
+      "start": 7.862,
+      "dur": 0.271
+    },
+    {
+      "text": "y",
+      "start": 8.145,
+      "dur": 0.035
+    },
+    {
+      "text": "empática",
+      "start": 8.192,
+      "dur": 0.495
+    },
+    {
+      "text": "pudo",
+      "start": 8.699,
+      "dur": 0.212
+    },
+    {
+      "text": "aplicar",
+      "start": 8.923,
+      "dur": 0.366
+    },
+    {
+      "text": "cuatrocientos",
+      "start": 9.3,
+      "dur": 0.59,
+      "highlight": "red"
+    },
+    {
+      "text": "cincuenta",
+      "start": 9.902,
+      "dur": 0.366,
+      "highlight": "red"
+    },
+    {
+      "text": "voltios",
+      "start": 10.279,
+      "dur": 0.554,
+      "highlight": "red"
+    },
+    {
+      "text": "Descubrió",
+      "start": 11.013,
+      "dur": 0.59
+    },
+    {
+      "text": "que",
+      "start": 11.614,
+      "dur": 0.106
+    },
+    {
+      "text": "tu",
+      "start": 11.732,
+      "dur": 0.094
+    },
+    {
+      "text": "mente",
+      "start": 11.838,
+      "dur": 0.283
+    },
+    {
+      "text": "opera",
+      "start": 12.133,
+      "dur": 0.295
+    },
+    {
+      "text": "en",
+      "start": 12.439,
+      "dur": 0.106
+    },
+    {
+      "text": "dos",
+      "start": 12.557,
+      "dur": 0.165
+    },
+    {
+      "text": "modos",
+      "start": 12.734,
+      "dur": 0.271
+    },
+    {
+      "text": "completamente",
+      "start": 13.017,
+      "dur": 0.637
+    },
+    {
+      "text": "opuestos",
+      "start": 13.666,
+      "dur": 0.649,
+      "highlight": "red"
+    },
+    {
+      "text": "En",
+      "start": 14.485,
+      "dur": 0.212
+    },
+    {
+      "text": "modo",
+      "start": 14.709,
+      "dur": 0.212
+    },
+    {
+      "text": "autónomo",
+      "start": 14.933,
+      "dur": 0.472,
+      "highlight": "amber"
+    },
+    {
+      "text": "decides",
+      "start": 15.416,
+      "dur": 0.448,
+      "highlight": "amber"
+    },
+    {
+      "text": "tú",
+      "start": 15.876,
+      "dur": 0.094
+    },
+    {
+      "text": "y",
+      "start": 15.982,
+      "dur": 0.059
+    },
+    {
+      "text": "sientes",
+      "start": 16.053,
+      "dur": 0.389
+    },
+    {
+      "text": "cada",
+      "start": 16.454,
+      "dur": 0.165
+    },
+    {
+      "text": "consecuencia",
+      "start": 16.631,
+      "dur": 0.578
+    },
+    {
+      "text": "moral",
+      "start": 17.22,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "Pero",
+      "start": 17.907,
+      "dur": 0.259
+    },
+    {
+      "text": "frente",
+      "start": 18.178,
+      "dur": 0.283
+    },
+    {
+      "text": "a",
+      "start": 18.473,
+      "dur": 0.024
+    },
+    {
+      "text": "una",
+      "start": 18.508,
+      "dur": 0.118
+    },
+    {
+      "text": "autoridad",
+      "start": 18.638,
+      "dur": 0.448,
+      "highlight": "cyan"
+    },
+    {
+      "text": "legítima",
+      "start": 19.098,
+      "dur": 0.483,
+      "highlight": "cyan"
+    },
+    {
+      "text": "ocurre",
+      "start": 19.593,
+      "dur": 0.342
+    },
+    {
+      "text": "un",
+      "start": 19.947,
+      "dur": 0.106
+    },
+    {
+      "text": "cambio",
+      "start": 20.065,
+      "dur": 0.295
+    },
+    {
+      "text": "silencioso",
+      "start": 20.372,
+      "dur": 0.79
+    },
+    {
+      "text": "Entras",
+      "start": 21.332,
+      "dur": 0.389
+    },
+    {
+      "text": "en",
+      "start": 21.733,
+      "dur": 0.083
+    },
+    {
+      "text": "estado",
+      "start": 21.827,
+      "dur": 0.295,
+      "highlight": "cyan"
+    },
+    {
+      "text": "agéntico",
+      "start": 22.133,
+      "dur": 0.495,
+      "highlight": "cyan"
+    },
+    {
+      "text": "y",
+      "start": 22.641,
+      "dur": 0.059
+    },
+    {
+      "text": "te",
+      "start": 22.711,
+      "dur": 0.094
+    },
+    {
+      "text": "ves",
+      "start": 22.817,
+      "dur": 0.177
+    },
+    {
+      "text": "como",
+      "start": 23.006,
+      "dur": 0.189
+    },
+    {
+      "text": "un",
+      "start": 23.207,
+      "dur": 0.13
+    },
+    {
+      "text": "simple",
+      "start": 23.348,
+      "dur": 0.295
+    },
+    {
+      "text": "instrumento",
+      "start": 23.655,
+      "dur": 0.731,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Tu",
+      "start": 24.556,
+      "dur": 0.189
+    },
+    {
+      "text": "cerebro",
+      "start": 24.756,
+      "dur": 0.342,
+      "highlight": "cyan"
+    },
+    {
+      "text": "transfiere",
+      "start": 25.11,
+      "dur": 0.483,
+      "highlight": "cyan"
+    },
+    {
+      "text": "toda",
+      "start": 25.606,
+      "dur": 0.177
+    },
+    {
+      "text": "la",
+      "start": 25.794,
+      "dur": 0.094
+    },
+    {
+      "text": "culpa",
+      "start": 25.9,
+      "dur": 0.33,
+      "highlight": "red"
+    },
+    {
+      "text": "hacia",
+      "start": 26.242,
+      "dur": 0.236
+    },
+    {
+      "text": "quien",
+      "start": 26.49,
+      "dur": 0.177
+    },
+    {
+      "text": "da",
+      "start": 26.679,
+      "dur": 0.071
+    },
+    {
+      "text": "la",
+      "start": 26.761,
+      "dur": 0.094
+    },
+    {
+      "text": "orden",
+      "start": 26.867,
+      "dur": 0.472
+    },
+    {
+      "text": "Por",
+      "start": 27.509,
+      "dur": 0.2
+    },
+    {
+      "text": "eso",
+      "start": 27.721,
+      "dur": 0.165
+    },
+    {
+      "text": "los",
+      "start": 27.898,
+      "dur": 0.13
+    },
+    {
+      "text": "voluntarios",
+      "start": 28.039,
+      "dur": 0.519
+    },
+    {
+      "text": "repetían",
+      "start": 28.57,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "yo",
+      "start": 29.313,
+      "dur": 0.141
+    },
+    {
+      "text": "solo",
+      "start": 29.466,
+      "dur": 0.224
+    },
+    {
+      "text": "cumplía",
+      "start": 29.702,
+      "dur": 0.377
+    },
+    {
+      "text": "órdenes",
+      "start": 30.091,
+      "dur": 0.566,
+      "highlight": "red"
+    },
+    {
+      "text": "Aunque",
+      "start": 30.837,
+      "dur": 0.342
+    },
+    {
+      "text": "su",
+      "start": 31.19,
+      "dur": 0.106
+    },
+    {
+      "text": "cuerpo",
+      "start": 31.308,
+      "dur": 0.295
+    },
+    {
+      "text": "temblaba",
+      "start": 31.615,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "de",
+      "start": 32.004,
+      "dur": 0.071
+    },
+    {
+      "text": "estrés",
+      "start": 32.087,
+      "dur": 0.448,
+      "highlight": "red"
+    },
+    {
+      "text": "su",
+      "start": 32.723,
+      "dur": 0.153
+    },
+    {
+      "text": "mente",
+      "start": 32.888,
+      "dur": 0.271
+    },
+    {
+      "text": "seguía",
+      "start": 33.171,
+      "dur": 0.307
+    },
+    {
+      "text": "obedeciendo",
+      "start": 33.49,
+      "dur": 0.743,
+      "highlight": "red"
+    },
+    {
+      "text": "Hoy",
+      "start": 34.413,
+      "dur": 0.283,
+      "highlight": "amber"
+    },
+    {
+      "text": "ese",
+      "start": 34.708,
+      "dur": 0.165
+    },
+    {
+      "text": "interruptor",
+      "start": 34.885,
+      "dur": 0.566,
+      "highlight": "cyan"
+    },
+    {
+      "text": "se",
+      "start": 35.463,
+      "dur": 0.106
+    },
+    {
+      "text": "enciende",
+      "start": 35.58,
+      "dur": 0.377
+    },
+    {
+      "text": "en",
+      "start": 35.97,
+      "dur": 0.083
+    },
+    {
+      "text": "oficinas",
+      "start": 36.064,
+      "dur": 0.566,
+      "highlight": "amber"
+    },
+    {
+      "text": "redes",
+      "start": 36.889,
+      "dur": 0.342
+    },
+    {
+      "text": "y",
+      "start": 37.243,
+      "dur": 0.035
+    },
+    {
+      "text": "grupos",
+      "start": 37.29,
+      "dur": 0.566
+    },
+    {
+      "text": "Para",
+      "start": 38.026,
+      "dur": 0.212
+    },
+    {
+      "text": "romperlo",
+      "start": 38.25,
+      "dur": 0.413,
+      "highlight": "red"
+    },
+    {
+      "text": "haz",
+      "start": 38.674,
+      "dur": 0.13
+    },
+    {
+      "text": "una",
+      "start": 38.816,
+      "dur": 0.141
+    },
+    {
+      "text": "pausa",
+      "start": 38.969,
+      "dur": 0.307,
+      "highlight": "amber"
+    },
+    {
+      "text": "de",
+      "start": 39.287,
+      "dur": 0.094
+    },
+    {
+      "text": "cinco",
+      "start": 39.393,
+      "dur": 0.33,
+      "highlight": "amber"
+    },
+    {
+      "text": "segundos",
+      "start": 39.735,
+      "dur": 0.472,
+      "highlight": "amber"
+    },
+    {
+      "text": "y",
+      "start": 40.219,
+      "dur": 0.047
+    },
+    {
+      "text": "pregúntate",
+      "start": 40.278,
+      "dur": 0.66
+    },
+    {
+      "text": "Si",
+      "start": 41.108,
+      "dur": 0.259
+    },
+    {
+      "text": "nadie",
+      "start": 41.379,
+      "dur": 0.248
+    },
+    {
+      "text": "me",
+      "start": 41.639,
+      "dur": 0.094
+    },
+    {
+      "text": "lo",
+      "start": 41.745,
+      "dur": 0.106
+    },
+    {
+      "text": "pidiera",
+      "start": 41.863,
+      "dur": 0.354
+    },
+    {
+      "text": "hoy",
+      "start": 42.228,
+      "dur": 0.224,
+      "highlight": "amber"
+    },
+    {
+      "text": "haría",
+      "start": 42.724,
+      "dur": 0.224
+    },
+    {
+      "text": "esto",
+      "start": 42.959,
+      "dur": 0.212
+    },
+    {
+      "text": "por",
+      "start": 43.183,
+      "dur": 0.141
+    },
+    {
+      "text": "decisión",
+      "start": 43.337,
+      "dur": 0.401,
+      "highlight": "amber"
+    },
+    {
+      "text": "propia",
+      "start": 43.749,
+      "dur": 0.472,
+      "highlight": "amber"
+    },
+    {
+      "text": "El",
+      "start": 44.401,
+      "dur": 0.2
+    },
+    {
+      "text": "expediente",
+      "start": 44.613,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "completo",
+      "start": 45.132,
+      "dur": 0.436,
+      "highlight": "cyan"
+    },
+    {
+      "text": "está",
+      "start": 45.58,
+      "dur": 0.2
+    },
+    {
+      "text": "abajo",
+      "start": 45.793,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "por",
+      "start": 46.508,
+      "dur": 0.224
+    },
+    {
+      "text": "si",
+      "start": 46.743,
+      "dur": 0.13
+    },
+    {
+      "text": "hoy",
+      "start": 46.885,
+      "dur": 0.141,
+      "highlight": "amber"
+    },
+    {
+      "text": "alguien",
+      "start": 47.038,
+      "dur": 0.236
+    },
+    {
+      "text": "intenta",
+      "start": 47.286,
+      "dur": 0.401
+    },
+    {
+      "text": "encender",
+      "start": 47.699,
+      "dur": 0.436,
+      "highlight": "red"
+    },
+    {
+      "text": "en",
+      "start": 48.147,
+      "dur": 0.106
+    },
+    {
+      "text": "tu",
+      "start": 48.265,
+      "dur": 0.083
+    },
+    {
+      "text": "cabeza",
+      "start": 48.359,
+      "dur": 0.354,
+      "highlight": "cyan"
+    }
+  ]
+}
