@@ -1,0 +1,1205 @@
+{
+  "code": "S-004",
+  "title": "La trampa del compromiso escalonado: por qué nadie empieza en 450 voltios",
+  "seamlessLoop": true,
+  "loopSeam": "...antes del primer paso -> Por qué nadie empieza en cuatrocientos cincuenta voltios cuando quiere manipularte.",
+  "voice": {
+    "name": "es-ES-AlvaroNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz"
+  },
+  "fps": 30,
+  "blenderFps": 24,
+  "totalDurSec": 50.216,
+  "totalFrames30": 1506,
+  "audio": {
+    "narration": "audio/s004/narration_master.wav",
+    "bgm": "audio/s004/bgm_dark_ambient.wav",
+    "bgmVolume": 0.12
+  },
+  "shots": [
+    {
+      "id": "01_hook_450v_open",
+      "act": 1,
+      "text": "Por qué nadie empieza en cuatrocientos cincuenta voltios cuando quiere manipularte.",
+      "startSec": 0,
+      "endSec": 3.94,
+      "durSec": 3.94,
+      "blenderFrames24": 97,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 118,
+      "videoStaticPath": "renders/s004/01_hook_450v_open.mp4",
+      "hudTag": "EXPEDIENTE #01 · TRAMPA GRADUAL",
+      "hudMetric": {
+        "label": "ESCALADA",
+        "value": "15V → 450V",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/sub_boom.wav",
+          "triggerSec": 0,
+          "triggerFrame30": 0,
+          "volume": 0.48
+        },
+        {
+          "file": "audio/s004/sfx/electrical_hum.wav",
+          "triggerSec": 0.2,
+          "triggerFrame30": 6,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "02_si_empezara_alto_rechazo",
+      "act": 1,
+      "text": "Si pedían la descarga máxima al inicio, todos habrían huido.",
+      "startSec": 3.94,
+      "endSec": 7.529,
+      "durSec": 3.589,
+      "blenderFrames24": 89,
+      "remotionStartFrame": 118,
+      "remotionDurFrames": 108,
+      "videoStaticPath": "renders/s004/02_si_empezara_alto_rechazo.mp4",
+      "hudTag": "REACCIÓN INSTANTÁNEA",
+      "hudMetric": {
+        "label": "RECHAZO INICIAL",
+        "value": "99%",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/whoosh_dark.wav",
+          "triggerSec": 3.94,
+          "triggerFrame30": 118,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "03_el_truco_de_los_15v",
+      "act": 1,
+      "text": "El truco oscuro de Milgram fue empezar en apenas quince voltios.",
+      "startSec": 7.529,
+      "endSec": 10.883,
+      "durSec": 3.354,
+      "blenderFrames24": 83,
+      "remotionStartFrame": 226,
+      "remotionDurFrames": 100,
+      "videoStaticPath": "renders/s004/03_el_truco_de_los_15v.mp4",
+      "hudTag": "ESCALÓN 01",
+      "hudMetric": {
+        "label": "INICIO",
+        "value": "15 VOLTIOS",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/switch_click.wav",
+          "triggerSec": 7.879,
+          "triggerFrame30": 236,
+          "volume": 0.48
+        },
+        {
+          "file": "audio/s004/sfx/ding_clinical.wav",
+          "triggerSec": 7.929,
+          "triggerFrame30": 238,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "04_cosquilleo_inofensivo",
+      "act": 1,
+      "text": "Un cosquilleo mínimo donde decir no parecía absurdo.",
+      "startSec": 10.883,
+      "endSec": 13.824,
+      "durSec": 2.941,
+      "blenderFrames24": 73,
+      "remotionStartFrame": 326,
+      "remotionDurFrames": 89,
+      "videoStaticPath": "renders/s004/04_cosquilleo_inofensivo.mp4",
+      "hudTag": "PERCEPCIÓN INICIAL",
+      "hudMetric": {
+        "label": "ALERTA",
+        "value": "INOFENSIVO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/ding_clinical.wav",
+          "triggerSec": 10.963,
+          "triggerFrame30": 329,
+          "volume": 0.3
+        }
+      ]
+    },
+    {
+      "id": "05_subida_de_15_en_15",
+      "act": 1,
+      "text": "Luego subía quince voltios por paso, treinta escalones idénticos.",
+      "startSec": 13.824,
+      "endSec": 17.612,
+      "durSec": 3.788,
+      "blenderFrames24": 93,
+      "remotionStartFrame": 415,
+      "remotionDurFrames": 113,
+      "videoStaticPath": "renders/s004/05_subida_de_15_en_15.mp4",
+      "hudTag": "PROGRESIÓN OCULTA",
+      "hudMetric": {
+        "label": "INCREMENTO",
+        "value": "+15V / PASO",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/switch_cascade.wav",
+          "triggerSec": 13.974,
+          "triggerFrame30": 419,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "06_compromiso_escalonado_nombre",
+      "act": 2,
+      "text": "Se llama compromiso escalonado o técnica del pie en la puerta.",
+      "startSec": 17.612,
+      "endSec": 20.931,
+      "durSec": 3.319,
+      "blenderFrames24": 82,
+      "remotionStartFrame": 528,
+      "remotionDurFrames": 100,
+      "videoStaticPath": "renders/s004/06_compromiso_escalonado_nombre.mp4",
+      "hudTag": "MECANISMO REAL",
+      "hudMetric": {
+        "label": "TÉCNICA",
+        "value": "PIE EN LA PUERTA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/sub_boom.wav",
+          "triggerSec": 17.662,
+          "triggerFrame30": 530,
+          "volume": 0.5
+        },
+        {
+          "file": "audio/s004/sfx/whoosh_dark.wav",
+          "triggerSec": 17.812,
+          "triggerFrame30": 534,
+          "volume": 0.36
+        }
+      ]
+    },
+    {
+      "id": "07_trampa_de_la_coherencia",
+      "act": 2,
+      "text": "Tu cerebro odia contradecirse: si ya aceptaste ciento veinte voltios,",
+      "startSec": 20.931,
+      "endSec": 24.772,
+      "durSec": 3.841,
+      "blenderFrames24": 95,
+      "remotionStartFrame": 628,
+      "remotionDurFrames": 115,
+      "videoStaticPath": "renders/s004/07_trampa_de_la_coherencia.mp4",
+      "hudTag": "SESGO DE COHERENCIA",
+      "hudMetric": {
+        "label": "INERCIA MENTAL",
+        "value": "ACTIVA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/switch_cascade.wav",
+          "triggerSec": 21.281,
+          "triggerFrame30": 638,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "08_justificar_el_siguiente",
+      "act": 2,
+      "text": "¿cómo justificas detenerte justo en ciento treinta y cinco?",
+      "startSec": 24.772,
+      "endSec": 27.805,
+      "durSec": 3.033,
+      "blenderFrames24": 75,
+      "remotionStartFrame": 743,
+      "remotionDurFrames": 91,
+      "videoStaticPath": "renders/s004/08_justificar_el_siguiente.mp4",
+      "hudTag": "PUNTO SIN RETORNO",
+      "hudMetric": {
+        "label": "SALTO MÍNIMO",
+        "value": "120V → 135V",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/heartbeat.wav",
+          "triggerSec": 24.872,
+          "triggerFrame30": 746,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "09_parar_es_admitir_error",
+      "act": 2,
+      "text": "Parar a mitad del camino te obliga a admitir que ya fallaste.",
+      "startSec": 27.805,
+      "endSec": 30.875,
+      "durSec": 3.07,
+      "blenderFrames24": 76,
+      "remotionStartFrame": 834,
+      "remotionDurFrames": 92,
+      "videoStaticPath": "renders/s004/09_parar_es_admitir_error.mp4",
+      "hudTag": "COSTO EMOCIONAL",
+      "hudMetric": {
+        "label": "EGO",
+        "value": "BLOQUEADO",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/sub_boom.wav",
+          "triggerSec": 27.885,
+          "triggerFrame30": 837,
+          "volume": 0.54
+        }
+      ]
+    },
+    {
+      "id": "10_cruce_de_linea_sin_notarlo",
+      "act": 2,
+      "text": "Y así, paso a paso, cruzas líneas que juraste nunca cruzar.",
+      "startSec": 30.875,
+      "endSec": 34.876,
+      "durSec": 4.001,
+      "blenderFrames24": 99,
+      "remotionStartFrame": 926,
+      "remotionDurFrames": 120,
+      "videoStaticPath": "renders/s004/10_cruce_de_linea_sin_notarlo.mp4",
+      "hudTag": "LÍMITE CRUZADO",
+      "hudMetric": {
+        "label": "NIVEL FINAL",
+        "value": "450V · XXX",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/electrical_hum.wav",
+          "triggerSec": 30.925,
+          "triggerFrame30": 928,
+          "volume": 0.28
+        },
+        {
+          "file": "audio/s004/sfx/sub_boom.wav",
+          "triggerSec": 31.225,
+          "triggerFrame30": 937,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "11_trampa_cotidiana_ejemplos",
+      "act": 3,
+      "text": "Así te atrapan relaciones tóxicas, estafas y trabajos abusivos hoy.",
+      "startSec": 34.876,
+      "endSec": 38.831,
+      "durSec": 3.955,
+      "blenderFrames24": 97,
+      "remotionStartFrame": 1046,
+      "remotionDurFrames": 119,
+      "videoStaticPath": "renders/s004/11_trampa_cotidiana_ejemplos.mp4",
+      "hudTag": "EN LA VIDA REAL",
+      "hudMetric": {
+        "label": "TRAMPA",
+        "value": "ACTIVA HOY",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/whoosh_dark.wav",
+          "triggerSec": 34.876,
+          "triggerFrame30": 1046,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "12_siempre_empieza_chico",
+      "act": 3,
+      "text": "Nunca empiezan con un abuso, empiezan con un favor diminuto.",
+      "startSec": 38.831,
+      "endSec": 42.255,
+      "durSec": 3.424,
+      "blenderFrames24": 85,
+      "remotionStartFrame": 1165,
+      "remotionDurFrames": 103,
+      "videoStaticPath": "renders/s004/12_siempre_empieza_chico.mp4",
+      "hudTag": "PRIMERA SEÑAL",
+      "hudMetric": {
+        "label": "ANZUELO",
+        "value": "FAVOR DIMINUTO",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/heartbeat.wav",
+          "triggerSec": 38.951,
+          "triggerFrame30": 1169,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "13_antidoto_cortar_en_15v",
+      "act": 3,
+      "text": "La regla de oro: corta el patrón en quince voltios, no al final.",
+      "startSec": 42.255,
+      "endSec": 46.067,
+      "durSec": 3.812,
+      "blenderFrames24": 94,
+      "remotionStartFrame": 1268,
+      "remotionDurFrames": 114,
+      "videoStaticPath": "renders/s004/13_antidoto_cortar_en_15v.mp4",
+      "hudTag": "REGLA DE ORO",
+      "hudMetric": {
+        "label": "ANTÍDOTO",
+        "value": "CORTA EN 15V",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/ding_clinical.wav",
+          "triggerSec": 42.335,
+          "triggerFrame30": 1270,
+          "volume": 0.42
+        },
+        {
+          "file": "audio/s004/sfx/sub_boom.wav",
+          "triggerSec": 42.505,
+          "triggerFrame30": 1275,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "14_cierre_loop_close",
+      "act": 3,
+      "text": "El expediente completo está abajo, para que reconozcas antes del primer paso",
+      "startSec": 46.067,
+      "endSec": 50.216,
+      "durSec": 4.149,
+      "blenderFrames24": 102,
+      "remotionStartFrame": 1382,
+      "remotionDurFrames": 124,
+      "videoStaticPath": "renders/s004/14_cierre_loop_close.mp4",
+      "hudTag": "EXPEDIENTE #01 COMPLETO",
+      "hudMetric": {
+        "label": "VER DOCUMENTAL",
+        "value": "VIDEO ABAJO ↓",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s004/sfx/whoosh_dark.wav",
+          "triggerSec": 46.067,
+          "triggerFrame30": 1382,
+          "volume": 0.36
+        },
+        {
+          "file": "audio/s004/sfx/ding_clinical.wav",
+          "triggerSec": 46.417,
+          "triggerFrame30": 1393,
+          "volume": 0.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Por",
+      "start": 0.01,
+      "dur": 0.224
+    },
+    {
+      "text": "qué",
+      "start": 0.246,
+      "dur": 0.094
+    },
+    {
+      "text": "nadie",
+      "start": 0.352,
+      "dur": 0.236
+    },
+    {
+      "text": "empieza",
+      "start": 0.6,
+      "dur": 0.354
+    },
+    {
+      "text": "en",
+      "start": 0.965,
+      "dur": 0.083
+    },
+    {
+      "text": "cuatrocientos",
+      "start": 1.06,
+      "dur": 0.601,
+      "highlight": "red"
+    },
+    {
+      "text": "cincuenta",
+      "start": 1.673,
+      "dur": 0.413,
+      "highlight": "red"
+    },
+    {
+      "text": "voltios",
+      "start": 2.097,
+      "dur": 0.425,
+      "highlight": "red"
+    },
+    {
+      "text": "cuando",
+      "start": 2.534,
+      "dur": 0.259
+    },
+    {
+      "text": "quiere",
+      "start": 2.805,
+      "dur": 0.189
+    },
+    {
+      "text": "manipularte",
+      "start": 3.005,
+      "dur": 0.79,
+      "highlight": "red"
+    },
+    {
+      "text": "Si",
+      "start": 3.965,
+      "dur": 0.248
+    },
+    {
+      "text": "pedían",
+      "start": 4.224,
+      "dur": 0.295
+    },
+    {
+      "text": "la",
+      "start": 4.531,
+      "dur": 0.071
+    },
+    {
+      "text": "descarga",
+      "start": 4.613,
+      "dur": 0.425,
+      "highlight": "red"
+    },
+    {
+      "text": "máxima",
+      "start": 5.049,
+      "dur": 0.401,
+      "highlight": "red"
+    },
+    {
+      "text": "al",
+      "start": 5.462,
+      "dur": 0.094
+    },
+    {
+      "text": "inicio",
+      "start": 5.568,
+      "dur": 0.46
+    },
+    {
+      "text": "todos",
+      "start": 6.241,
+      "dur": 0.283
+    },
+    {
+      "text": "habrían",
+      "start": 6.535,
+      "dur": 0.342
+    },
+    {
+      "text": "huido",
+      "start": 6.889,
+      "dur": 0.495,
+      "highlight": "cyan"
+    },
+    {
+      "text": "El",
+      "start": 7.554,
+      "dur": 0.2
+    },
+    {
+      "text": "truco",
+      "start": 7.766,
+      "dur": 0.248
+    },
+    {
+      "text": "oscuro",
+      "start": 8.025,
+      "dur": 0.33,
+      "highlight": "cyan"
+    },
+    {
+      "text": "de",
+      "start": 8.367,
+      "dur": 0.083
+    },
+    {
+      "text": "Milgram",
+      "start": 8.462,
+      "dur": 0.389,
+      "highlight": "cyan"
+    },
+    {
+      "text": "fue",
+      "start": 8.863,
+      "dur": 0.165
+    },
+    {
+      "text": "empezar",
+      "start": 9.039,
+      "dur": 0.354
+    },
+    {
+      "text": "en",
+      "start": 9.405,
+      "dur": 0.071
+    },
+    {
+      "text": "apenas",
+      "start": 9.488,
+      "dur": 0.366
+    },
+    {
+      "text": "quince",
+      "start": 9.865,
+      "dur": 0.271,
+      "highlight": "cyan"
+    },
+    {
+      "text": "voltios",
+      "start": 10.148,
+      "dur": 0.59,
+      "highlight": "red"
+    },
+    {
+      "text": "Un",
+      "start": 10.908,
+      "dur": 0.212
+    },
+    {
+      "text": "cosquilleo",
+      "start": 11.132,
+      "dur": 0.483
+    },
+    {
+      "text": "mínimo",
+      "start": 11.627,
+      "dur": 0.33
+    },
+    {
+      "text": "donde",
+      "start": 11.969,
+      "dur": 0.224
+    },
+    {
+      "text": "decir",
+      "start": 12.205,
+      "dur": 0.33
+    },
+    {
+      "text": "no",
+      "start": 12.547,
+      "dur": 0.13
+    },
+    {
+      "text": "parecía",
+      "start": 12.688,
+      "dur": 0.389
+    },
+    {
+      "text": "absurdo",
+      "start": 13.089,
+      "dur": 0.59
+    },
+    {
+      "text": "Luego",
+      "start": 13.849,
+      "dur": 0.354
+    },
+    {
+      "text": "subía",
+      "start": 14.214,
+      "dur": 0.33
+    },
+    {
+      "text": "quince",
+      "start": 14.556,
+      "dur": 0.307,
+      "highlight": "cyan"
+    },
+    {
+      "text": "voltios",
+      "start": 14.875,
+      "dur": 0.342,
+      "highlight": "red"
+    },
+    {
+      "text": "por",
+      "start": 15.228,
+      "dur": 0.165
+    },
+    {
+      "text": "paso",
+      "start": 15.405,
+      "dur": 0.366,
+      "highlight": "amber"
+    },
+    {
+      "text": "treinta",
+      "start": 15.995,
+      "dur": 0.283,
+      "highlight": "amber"
+    },
+    {
+      "text": "escalones",
+      "start": 16.29,
+      "dur": 0.46,
+      "highlight": "amber"
+    },
+    {
+      "text": "idénticos",
+      "start": 16.761,
+      "dur": 0.696
+    },
+    {
+      "text": "Se",
+      "start": 17.637,
+      "dur": 0.259
+    },
+    {
+      "text": "llama",
+      "start": 17.908,
+      "dur": 0.2
+    },
+    {
+      "text": "compromiso",
+      "start": 18.121,
+      "dur": 0.531,
+      "highlight": "amber"
+    },
+    {
+      "text": "escalonado",
+      "start": 18.663,
+      "dur": 0.542,
+      "highlight": "amber"
+    },
+    {
+      "text": "o",
+      "start": 19.217,
+      "dur": 0.071
+    },
+    {
+      "text": "técnica",
+      "start": 19.3,
+      "dur": 0.389
+    },
+    {
+      "text": "del",
+      "start": 19.701,
+      "dur": 0.177
+    },
+    {
+      "text": "pie",
+      "start": 19.889,
+      "dur": 0.165,
+      "highlight": "cyan"
+    },
+    {
+      "text": "en",
+      "start": 20.066,
+      "dur": 0.071
+    },
+    {
+      "text": "la",
+      "start": 20.149,
+      "dur": 0.106
+    },
+    {
+      "text": "puerta",
+      "start": 20.267,
+      "dur": 0.519,
+      "highlight": "amber"
+    },
+    {
+      "text": "Tu",
+      "start": 20.956,
+      "dur": 0.189
+    },
+    {
+      "text": "cerebro",
+      "start": 21.156,
+      "dur": 0.342,
+      "highlight": "amber"
+    },
+    {
+      "text": "odia",
+      "start": 21.51,
+      "dur": 0.189
+    },
+    {
+      "text": "contradecirse",
+      "start": 21.711,
+      "dur": 0.802,
+      "highlight": "amber"
+    },
+    {
+      "text": "si",
+      "start": 22.748,
+      "dur": 0.13
+    },
+    {
+      "text": "ya",
+      "start": 22.89,
+      "dur": 0.118
+    },
+    {
+      "text": "aceptaste",
+      "start": 23.02,
+      "dur": 0.531
+    },
+    {
+      "text": "ciento",
+      "start": 23.562,
+      "dur": 0.259
+    },
+    {
+      "text": "veinte",
+      "start": 23.833,
+      "dur": 0.248
+    },
+    {
+      "text": "voltios",
+      "start": 24.093,
+      "dur": 0.554,
+      "highlight": "red"
+    },
+    {
+      "text": "cómo",
+      "start": 24.797,
+      "dur": 0.283
+    },
+    {
+      "text": "justificas",
+      "start": 25.08,
+      "dur": 0.566
+    },
+    {
+      "text": "detenerte",
+      "start": 25.658,
+      "dur": 0.448
+    },
+    {
+      "text": "justo",
+      "start": 26.118,
+      "dur": 0.318
+    },
+    {
+      "text": "en",
+      "start": 26.448,
+      "dur": 0.106
+    },
+    {
+      "text": "ciento",
+      "start": 26.566,
+      "dur": 0.259
+    },
+    {
+      "text": "treinta",
+      "start": 26.837,
+      "dur": 0.248,
+      "highlight": "amber"
+    },
+    {
+      "text": "y",
+      "start": 27.097,
+      "dur": 0.047
+    },
+    {
+      "text": "cinco",
+      "start": 27.155,
+      "dur": 0.495
+    },
+    {
+      "text": "Parar",
+      "start": 27.83,
+      "dur": 0.283
+    },
+    {
+      "text": "a",
+      "start": 28.124,
+      "dur": 0.035
+    },
+    {
+      "text": "mitad",
+      "start": 28.172,
+      "dur": 0.271
+    },
+    {
+      "text": "del",
+      "start": 28.455,
+      "dur": 0.13
+    },
+    {
+      "text": "camino",
+      "start": 28.596,
+      "dur": 0.354
+    },
+    {
+      "text": "te",
+      "start": 28.962,
+      "dur": 0.094
+    },
+    {
+      "text": "obliga",
+      "start": 29.068,
+      "dur": 0.307
+    },
+    {
+      "text": "a",
+      "start": 29.386,
+      "dur": 0.035
+    },
+    {
+      "text": "admitir",
+      "start": 29.433,
+      "dur": 0.425
+    },
+    {
+      "text": "que",
+      "start": 29.87,
+      "dur": 0.118
+    },
+    {
+      "text": "ya",
+      "start": 29.999,
+      "dur": 0.118
+    },
+    {
+      "text": "fallaste",
+      "start": 30.129,
+      "dur": 0.601,
+      "highlight": "red"
+    },
+    {
+      "text": "Y",
+      "start": 30.9,
+      "dur": 0.177
+    },
+    {
+      "text": "así",
+      "start": 31.089,
+      "dur": 0.318
+    },
+    {
+      "text": "paso",
+      "start": 31.737,
+      "dur": 0.271,
+      "highlight": "amber"
+    },
+    {
+      "text": "a",
+      "start": 32.02,
+      "dur": 0.035
+    },
+    {
+      "text": "paso",
+      "start": 32.067,
+      "dur": 0.413,
+      "highlight": "amber"
+    },
+    {
+      "text": "cruzas",
+      "start": 32.692,
+      "dur": 0.342,
+      "highlight": "red"
+    },
+    {
+      "text": "líneas",
+      "start": 33.046,
+      "dur": 0.33,
+      "highlight": "red"
+    },
+    {
+      "text": "que",
+      "start": 33.388,
+      "dur": 0.094
+    },
+    {
+      "text": "juraste",
+      "start": 33.494,
+      "dur": 0.401
+    },
+    {
+      "text": "nunca",
+      "start": 33.907,
+      "dur": 0.283
+    },
+    {
+      "text": "cruzar",
+      "start": 34.202,
+      "dur": 0.519
+    },
+    {
+      "text": "Así",
+      "start": 34.901,
+      "dur": 0.307
+    },
+    {
+      "text": "te",
+      "start": 35.219,
+      "dur": 0.083
+    },
+    {
+      "text": "atrapan",
+      "start": 35.313,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "relaciones",
+      "start": 35.702,
+      "dur": 0.507
+    },
+    {
+      "text": "tóxicas",
+      "start": 36.221,
+      "dur": 0.519,
+      "highlight": "red"
+    },
+    {
+      "text": "estafas",
+      "start": 36.941,
+      "dur": 0.448,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 37.401,
+      "dur": 0.047
+    },
+    {
+      "text": "trabajos",
+      "start": 37.46,
+      "dur": 0.436
+    },
+    {
+      "text": "abusivos",
+      "start": 37.908,
+      "dur": 0.483,
+      "highlight": "red"
+    },
+    {
+      "text": "hoy",
+      "start": 38.403,
+      "dur": 0.283
+    },
+    {
+      "text": "Nunca",
+      "start": 38.856,
+      "dur": 0.366
+    },
+    {
+      "text": "empiezan",
+      "start": 39.233,
+      "dur": 0.401
+    },
+    {
+      "text": "con",
+      "start": 39.646,
+      "dur": 0.13
+    },
+    {
+      "text": "un",
+      "start": 39.787,
+      "dur": 0.083
+    },
+    {
+      "text": "abuso",
+      "start": 39.882,
+      "dur": 0.401,
+      "highlight": "red"
+    },
+    {
+      "text": "empiezan",
+      "start": 40.495,
+      "dur": 0.436
+    },
+    {
+      "text": "con",
+      "start": 40.943,
+      "dur": 0.141
+    },
+    {
+      "text": "un",
+      "start": 41.096,
+      "dur": 0.094
+    },
+    {
+      "text": "favor",
+      "start": 41.202,
+      "dur": 0.283,
+      "highlight": "amber"
+    },
+    {
+      "text": "diminuto",
+      "start": 41.497,
+      "dur": 0.613,
+      "highlight": "amber"
+    },
+    {
+      "text": "La",
+      "start": 42.28,
+      "dur": 0.248
+    },
+    {
+      "text": "regla",
+      "start": 42.539,
+      "dur": 0.248
+    },
+    {
+      "text": "de",
+      "start": 42.799,
+      "dur": 0.106
+    },
+    {
+      "text": "oro",
+      "start": 42.917,
+      "dur": 0.259,
+      "highlight": "amber"
+    },
+    {
+      "text": "corta",
+      "start": 43.4,
+      "dur": 0.271,
+      "highlight": "cyan"
+    },
+    {
+      "text": "el",
+      "start": 43.683,
+      "dur": 0.083
+    },
+    {
+      "text": "patrón",
+      "start": 43.778,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "en",
+      "start": 44.072,
+      "dur": 0.106
+    },
+    {
+      "text": "quince",
+      "start": 44.19,
+      "dur": 0.295,
+      "highlight": "cyan"
+    },
+    {
+      "text": "voltios",
+      "start": 44.497,
+      "dur": 0.472,
+      "highlight": "red"
+    },
+    {
+      "text": "no",
+      "start": 45.157,
+      "dur": 0.153
+    },
+    {
+      "text": "al",
+      "start": 45.322,
+      "dur": 0.094
+    },
+    {
+      "text": "final",
+      "start": 45.429,
+      "dur": 0.483,
+      "highlight": "red"
+    },
+    {
+      "text": "El",
+      "start": 46.092,
+      "dur": 0.2
+    },
+    {
+      "text": "expediente",
+      "start": 46.304,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "completo",
+      "start": 46.823,
+      "dur": 0.436,
+      "highlight": "cyan"
+    },
+    {
+      "text": "está",
+      "start": 47.271,
+      "dur": 0.2
+    },
+    {
+      "text": "abajo",
+      "start": 47.484,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "para",
+      "start": 48.2,
+      "dur": 0.236
+    },
+    {
+      "text": "que",
+      "start": 48.448,
+      "dur": 0.094
+    },
+    {
+      "text": "reconozcas",
+      "start": 48.554,
+      "dur": 0.578
+    },
+    {
+      "text": "antes",
+      "start": 49.143,
+      "dur": 0.259
+    },
+    {
+      "text": "del",
+      "start": 49.415,
+      "dur": 0.118
+    },
+    {
+      "text": "primer",
+      "start": 49.544,
+      "dur": 0.295
+    },
+    {
+      "text": "paso",
+      "start": 49.851,
+      "dur": 0.33,
+      "highlight": "amber"
+    }
+  ]
+}

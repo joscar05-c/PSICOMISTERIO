@@ -8,6 +8,7 @@ import {
 } from "./branding/ChannelBranding";
 import { FacebookCardTemplate } from "./facebook/FacebookCardTemplate";
 import { FacebookCarouselSlide } from "./facebook/FacebookCarouselSlide";
+import { FacebookShockCard } from "./facebook/FacebookShockCard";
 import { ShortS001Milgram } from "./shorts/s001/ShortS001Milgram";
 import { CoverS001 } from "./shorts/s001/CoverS001";
 import s001Manifest from "./shorts/s001/s001_manifest.json";
@@ -17,6 +18,12 @@ import s002Manifest from "./shorts/s002/s002_manifest.json";
 import { ShortS003Agentico } from "./shorts/s003/ShortS003Agentico";
 import { CoverS003 } from "./shorts/s003/CoverS003";
 import s003Manifest from "./shorts/s003/s003_manifest.json";
+import { ShortS004Escalonado } from "./shorts/s004/ShortS004Escalonado";
+import { CoverS004 } from "./shorts/s004/CoverS004";
+import s004Manifest from "./shorts/s004/s004_manifest.json";
+import { ShortS005BataBlanca } from "./shorts/s005/ShortS005BataBlanca";
+import { CoverS005 } from "./shorts/s005/CoverS005";
+import s005Manifest from "./shorts/s005/s005_manifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -167,6 +174,26 @@ export const RemotionRoot: React.FC = () => {
             imageStaticPath: "renders/fb002/fb002_raw_05.jpg",
           }}
         />
+
+        {/* FB-003: Placa 4:5 Dato Shock hiperrealista (40 psiquiatras <1% vs 65%) */}
+        <Still
+          id="FB003-Milgram-40Psiquiatras"
+          component={FacebookShockCard}
+          width={1080}
+          height={1350}
+          defaultProps={{
+            expediente: "EXPEDIENTE #01 · DATO SHOCK · YALE 1961",
+            statLeftLabel: "40 PSIQUIATRAS JURARON",
+            statLeftValue: "<1%",
+            statRightLabel: "REALIDAD EN YALE",
+            statRightValue: "65%",
+            headlineTop: "40 PSIQUIATRAS JURARON QUE MENOS DEL 1% LLEGARÍA AL FINAL.",
+            headlineHighlight: "FALLARON POR 64 PUNTOS PORCENTUALES.",
+            questionFooter:
+              "¿Por qué crees que ni 40 expertos en conducta humana vieron venir el 65%? Te leo 👇",
+            imageStaticPath: "renders/fb003/fb003_raw_yale1961.jpg",
+          }}
+        />
       </Folder>
 
       <Folder name="02-Shorts-3D-Blender">
@@ -209,6 +236,34 @@ export const RemotionRoot: React.FC = () => {
         <Still
           id="S003-Cover-9x16"
           component={CoverS003}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="S004-Compromiso-Escalonado"
+          component={ShortS004Escalonado}
+          durationInFrames={s004Manifest.totalFrames30}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="S004-Cover-9x16"
+          component={CoverS004}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="S005-Bata-Blanca"
+          component={ShortS005BataBlanca}
+          durationInFrames={s005Manifest.totalFrames30}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="S005-Cover-9x16"
+          component={CoverS005}
           width={1080}
           height={1920}
         />

@@ -56,3 +56,28 @@
   - **BGM circular (`seamlessLoop: true`):** pista Dark Ambient al 12% (0% copyright) + 6 SFX procedurales.
 - **Entregables finales en `out/shorts/s003_estado_agentico/`:** `S003_Estado_Agentico_1080x1920.mp4` (`48.75 s`, `1080×1920 @ 30fps`), `portada_9x16.png`, `descripcion_redes.txt` (6 secciones), `qa/tira_fotogramas_s003.png` y `qa/verificacion_bucle_14_vs_01.png`.
 - **Siguiente entregable del Plan V2:** Short 3D `S-004` (*"La trampa del compromiso escalonado: por qué nadie empieza en 450 voltios"*) + Placa 4:5 realista `FB-003` para completar el impulso de `L-01`.
+
+## 2026-12-11 — Producción Completa de Short 3D `S-004` (Compromiso Escalonado 15V → 450V) en Bucle Infinito (`14 → 01`)
+- **Tiempo de render 3D (`23.41 min` para 14 planos + portada HD, con 1 ajuste rápido de 65 s en plano 11):** 5 sets Noir originales (Escalera Monumental de Voltaje `15V → 450V` con gradiente cian→ámbar→rojo, Laboratorio Yale 1961 con palanca inicial 15V y gesto de rechazo, Bóveda *"Pie en la Puerta"* con cuña ámbar, Cadena de 12 Dominós Monolíticos Crecientes y Trampa de 4 Muros Concéntricos con salida en 15V).
+- **Bucle infinito real (`14 → 01`):**
+  - **Voz (`generar_s004_audio.mjs`):** cierre en `"antes del primer paso"` (recortado con `WordBoundary` sin caída tonal, `pauseAfter: 0.02 s`) enlazando directo al segundo `0.0`: `"Por qué nadie empieza en cuatrocientos cincuenta voltios cuando quiere manipularte."` (`50.22 s` totales).
+  - **Cámara 3D (`render_s004_escalonado.py`):** ancla exacta `LOOP_CAM_LOC / LOOP_CAM_TGT / LOOP_LENS` al pie de la Escalera de Voltaje `15V → 450V`.
+  - **BGM circular (`seamlessLoop: true`):** pista Dark Ambient al 12% (0% copyright) + 7 SFX procedurales.
+- **Entregables finales en `out/shorts/s004_compromiso_escalonado/`:** `S004_Compromiso_Escalonado_1080x1920.mp4` (`50.22 s`, `1080×1920 @ 30fps`), `portada_9x16.png`, `descripcion_redes.txt` (6 secciones), `qa/tira_fotogramas_s004.png` y `qa/verificacion_bucle_14_vs_01.png`.
+- **Siguiente entregable del Plan V2:** Placa 4:5 hiperrealista `FB-003` (*"40 psiquiatras juraron que menos del 1% llegaría al final. Fallaron por 64 puntos porcentuales"*) y Short 3D `S-005` (*"El truco de la bata blanca que duplicó la obediencia"*) para cerrar el Bloque 1 (`L-01`).
+
+## 2026-12-11 — Producción Completa de Placa Facebook 4:5 `FB-003` (Dato Shock Hiperrealista Yale 1961)
+- **Nueva plantilla reutilizable creada:** `src/facebook/FacebookShockCard.tsx` (`1080×1350`, comparativa superior de 2 cajas `<1% VS 65%`, fotografía cinematográfica hiperrealista 35mm sin texto incrustado, titular editorial y caja roja de debate).
+- **Entregables finales en `out/facebook/FB003_Milgram_40Psiquiatras/`:** `FB003_Milgram_40Psiquiatras_4x5.png` (aprobada 10/10 al primer intento en QA visual) + `FB003_post_facebook.txt` (copy sin enlace externo + 1er comentario fijado con enlace a `L-01`).
+- **Siguiente entregable del Plan V2:** Short 3D `S-005` (*"El truco de la bata blanca que duplicó la obediencia (y sigue activo hoy)"*, en bucle infinito `14 → 01`) para completar al 100% todo el **Bloque 1 de Milgram (`L-01`)**.
+
+## 2026-12-11 — Producción Completa de Short 3D `S-005` (El Truco de la Bata Blanca) en Bucle Infinito (`14 → 01`) — ¡BLOQUE 1 MILGRAM 100% COMPLETO!
+- **Tiempo de render 3D (`22.51 min` para 14 planos + portada HD, más `2.53 min` de re-encuadre selectivo en planos `04`, `06` y `12` detectado en Pre-QA):** 5 sets Noir originales (Galería del Pedestal de la Bata Blanca con aro holográfico, Laboratorio Yale 1961 Variación #13, Comparativa Vestuario Bata vs Ropa Común con divisor luminoso y orbe dorado `"el mensaje"`, Gráfica 3D de Desplome `65% → 20%`, y Galería de Símbolos Modernos con aro de luz).
+- **Regla matemática 9:16 confirmada en Pre-QA:** En formato vertical `720×1280` (`sensor_fit="AUTO"`), el ancho horizontal del sensor es solo `20.25 mm`, por lo que escenas de doble personaje separados `±1.05 m` requieren distancia `Y ≈ -4.8..-5.4 m` con lente `30–32 mm` para dar aire limpio a ambos lados.
+- **Bucle infinito real (`14 → 01`):**
+  - **Voz (`generar_s005_audio.mjs`):** cierre en `"detectes al instante"` (recortado con `WordBoundary` sin caída tonal, `pauseAfter: 0.02 s`) enlazando directo al segundo `0.0`: `"El truco de la bata blanca que triplicó la obediencia en Yale."` (`49.36 s` totales, `1481 frames @ 30fps`, `155` palabras).
+  - **Cámara 3D (`render_s005_bata_blanca.py`):** ancla exacta `LOOP_CAM_LOC = (-1.12, -2.18, 1.38)` en la Galería del Pedestal de la Bata Blanca (`verificacion_bucle_14_vs_01.png` verificada al píxel).
+  - **BGM circular (`seamlessLoop: true`):** pista Dark Ambient al 12% (0% copyright) + 6 SFX procedurales.
+- **Entregables finales en `out/shorts/s005_bata_blanca/`:** `S005_Bata_Blanca_1080x1920.mp4` (`49.39 s`, `29.6 MB`, `1080×1920 @ 30fps`), `portada_9x16.png`, `descripcion_redes.txt` (6 secciones obligatorias), `qa/tira_fotogramas_s005.png`, `qa/qa_strip_act1_shots_01_07.png`, `qa/qa_strip_act2_3_shots_08_14.png` y `qa/verificacion_bucle_14_vs_01.png`.
+- **Hito cumplido:** **Bloque 1 completo al 100%** (`L-01` publicado + `S-001`, `S-002`, `S-003`, `S-004`, `S-005` + `FB-001`, `FB-002`, `FB-003`).
+- **Siguiente bloque del Plan V2:** **Bloque 2 — Video Largo `L-02`** (*"Expediente #02: El Experimento de Asch, 1951 — Por Qué el 75% Miente Para No Quedarse Solo"*), seguido de sus Shorts `S-006..S-010` y piezas Facebook `FB-004..FB-006`.

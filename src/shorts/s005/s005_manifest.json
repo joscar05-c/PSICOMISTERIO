@@ -1,0 +1,1236 @@
+{
+  "code": "S-005",
+  "title": "El truco de la bata blanca que duplicó la obediencia (y sigue activo hoy)",
+  "seamlessLoop": true,
+  "loopSeam": "...detectes al instante -> El truco de la bata blanca que triplicó la obediencia en Yale.",
+  "voice": {
+    "name": "es-ES-AlvaroNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz"
+  },
+  "fps": 30,
+  "blenderFps": 24,
+  "totalDurSec": 49.359,
+  "totalFrames30": 1481,
+  "audio": {
+    "narration": "audio/s005/narration_master.wav",
+    "bgm": "audio/s005/bgm_dark_ambient.wav",
+    "bgmVolume": 0.12
+  },
+  "shots": [
+    {
+      "id": "01_hook_bata_open",
+      "act": 1,
+      "text": "El truco de la bata blanca que triplicó la obediencia en Yale.",
+      "startSec": 0,
+      "endSec": 3.138,
+      "durSec": 3.138,
+      "blenderFrames24": 78,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 94,
+      "videoStaticPath": "renders/s005/01_hook_bata_open.mp4",
+      "hudTag": "EXPEDIENTE #01 · SÍMBOLO OCULTO",
+      "hudMetric": {
+        "label": "IMPACTO BATA",
+        "value": "3× OBEDIENCIA",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/sub_boom.wav",
+          "triggerSec": 0,
+          "triggerFrame30": 0,
+          "volume": 0.48
+        },
+        {
+          "file": "audio/s005/sfx/ding_clinical.wav",
+          "triggerSec": 0.25,
+          "triggerFrame30": 8,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "02_variacion_secreta_milgram",
+      "act": 1,
+      "text": "Pocos conocen la variación más reveladora del experimento de Milgram.",
+      "startSec": 3.138,
+      "endSec": 6.492,
+      "durSec": 3.354,
+      "blenderFrames24": 83,
+      "remotionStartFrame": 94,
+      "remotionDurFrames": 101,
+      "videoStaticPath": "renders/s005/02_variacion_secreta_milgram.mp4",
+      "hudTag": "VARIACIÓN #13 · YALE",
+      "hudMetric": {
+        "label": "PRUEBA OCULTA",
+        "value": "EXP. #13",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/whoosh_dark.wav",
+          "triggerSec": 3.138,
+          "triggerFrame30": 94,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "03_con_bata_65pct",
+      "act": 1,
+      "text": "Con un investigador en bata blanca, el sesenta y cinco por ciento obedeció.",
+      "startSec": 6.492,
+      "endSec": 10.589,
+      "durSec": 4.097,
+      "blenderFrames24": 101,
+      "remotionStartFrame": 195,
+      "remotionDurFrames": 123,
+      "videoStaticPath": "renders/s005/03_con_bata_65pct.mp4",
+      "hudTag": "CON BATA BLANCA",
+      "hudMetric": {
+        "label": "OBEDIENCIA",
+        "value": "65%",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/sub_boom.wav",
+          "triggerSec": 6.642,
+          "triggerFrame30": 199,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "04_cambio_de_ropa_comun",
+      "act": 1,
+      "text": "Pero Milgram hizo un cambio mínimo: quitó la bata y el título.",
+      "startSec": 10.589,
+      "endSec": 13.896,
+      "durSec": 3.307,
+      "blenderFrames24": 82,
+      "remotionStartFrame": 318,
+      "remotionDurFrames": 99,
+      "videoStaticPath": "renders/s005/04_cambio_de_ropa_comun.mp4",
+      "hudTag": "VARIABLE AISLADA",
+      "hudMetric": {
+        "label": "CAMBIO",
+        "value": "SIN BATA",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/switch_click.wav",
+          "triggerSec": 11.989,
+          "triggerFrame30": 360,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "05_mismas_ordenes_sin_bata",
+      "act": 1,
+      "text": "Un hombre común con ropa normal dio exactamente las mismas órdenes.",
+      "startSec": 13.896,
+      "endSec": 17.639,
+      "durSec": 3.743,
+      "blenderFrames24": 92,
+      "remotionStartFrame": 417,
+      "remotionDurFrames": 112,
+      "videoStaticPath": "renders/s005/05_mismas_ordenes_sin_bata.mp4",
+      "hudTag": "MISMO GUION",
+      "hudMetric": {
+        "label": "AUTORIDAD",
+        "value": "NINGUNA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/heartbeat.wav",
+          "triggerSec": 13.996,
+          "triggerFrame30": 420,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "06_desplome_65_a_20",
+      "act": 2,
+      "text": "La obediencia se desplomó del sesenta y cinco al veinte por ciento.",
+      "startSec": 17.639,
+      "endSec": 21.073,
+      "durSec": 3.434,
+      "blenderFrames24": 85,
+      "remotionStartFrame": 529,
+      "remotionDurFrames": 103,
+      "videoStaticPath": "renders/s005/06_desplome_65_a_20.mp4",
+      "hudTag": "CAÍDA BRUTAL",
+      "hudMetric": {
+        "label": "DESPLOME",
+        "value": "65% → 20%",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/whoosh_dark.wav",
+          "triggerSec": 17.639,
+          "triggerFrame30": 529,
+          "volume": 0.46
+        },
+        {
+          "file": "audio/s005/sfx/sub_boom.wav",
+          "triggerSec": 18.089,
+          "triggerFrame30": 543,
+          "volume": 0.56
+        }
+      ]
+    },
+    {
+      "id": "07_no_obedecian_razon",
+      "act": 2,
+      "text": "No obedecían el argumento, obedecían el disfraz de autoridad.",
+      "startSec": 21.073,
+      "endSec": 24.485,
+      "durSec": 3.412,
+      "blenderFrames24": 84,
+      "remotionStartFrame": 632,
+      "remotionDurFrames": 103,
+      "videoStaticPath": "renders/s005/07_no_obedecian_razon.mp4",
+      "hudTag": "REVELACIÓN",
+      "hudMetric": {
+        "label": "CONTROL REAL",
+        "value": "EL DISFRAZ",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/ding_clinical.wav",
+          "triggerSec": 21.173,
+          "triggerFrame30": 635,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "08_atajo_cerebral_evolutivo",
+      "act": 2,
+      "text": "Tu cerebro usa un atajo llamado sesgo de autoridad.",
+      "startSec": 24.485,
+      "endSec": 27.261,
+      "durSec": 2.776,
+      "blenderFrames24": 69,
+      "remotionStartFrame": 735,
+      "remotionDurFrames": 83,
+      "videoStaticPath": "renders/s005/08_atajo_cerebral_evolutivo.mp4",
+      "hudTag": "ATAJO MENTAL",
+      "hudMetric": {
+        "label": "SESGO",
+        "value": "AUTORIDAD",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/whoosh_dark.wav",
+          "triggerSec": 24.485,
+          "triggerFrame30": 735,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_traje_uniforme_insignia",
+      "act": 2,
+      "text": "Ante una bata, un uniforme o un título, tu sentido crítico baja.",
+      "startSec": 27.261,
+      "endSec": 31.133,
+      "durSec": 3.872,
+      "blenderFrames24": 95,
+      "remotionStartFrame": 818,
+      "remotionDurFrames": 116,
+      "videoStaticPath": "renders/s005/09_traje_uniforme_insignia.mp4",
+      "hudTag": "SEÑALES DE PODER",
+      "hudMetric": {
+        "label": "SENTIDO CRÍTICO",
+        "value": "EN PAUSA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/heartbeat.wav",
+          "triggerSec": 27.411,
+          "triggerFrame30": 822,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "10_donde_esta_hoy",
+      "act": 2,
+      "text": "Hoy esa bata blanca sigue viva en anuncios, redes y gurús.",
+      "startSec": 31.133,
+      "endSec": 34.687,
+      "durSec": 3.554,
+      "blenderFrames24": 88,
+      "remotionStartFrame": 934,
+      "remotionDurFrames": 107,
+      "videoStaticPath": "renders/s005/10_donde_esta_hoy.mp4",
+      "hudTag": "HOY EN DÍA",
+      "hudMetric": {
+        "label": "ACTIVO EN",
+        "value": "REDES Y TV",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/sub_boom.wav",
+          "triggerSec": 31.213,
+          "triggerFrame30": 936,
+          "volume": 0.5
+        },
+        {
+          "file": "audio/s005/sfx/electrical_hum.wav",
+          "triggerSec": 31.383,
+          "triggerFrame30": 941,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "11_ejemplo_cotidiano_falso_experto",
+      "act": 3,
+      "text": "Basta un fondo elegante, traje caro o jerga técnica para convencerte.",
+      "startSec": 34.687,
+      "endSec": 38.642,
+      "durSec": 3.955,
+      "blenderFrames24": 97,
+      "remotionStartFrame": 1041,
+      "remotionDurFrames": 118,
+      "videoStaticPath": "renders/s005/11_ejemplo_cotidiano_falso_experto.mp4",
+      "hudTag": "EFECTO HALO",
+      "hudMetric": {
+        "label": "TRAMPA",
+        "value": "IMAGEN > DATOS",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/whoosh_dark.wav",
+          "triggerSec": 34.687,
+          "triggerFrame30": 1041,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "12_como_protegerte_separa",
+      "act": 3,
+      "text": "Para blindarte, separa siempre el mensaje de quien lo dice.",
+      "startSec": 38.642,
+      "endSec": 41.737,
+      "durSec": 3.095,
+      "blenderFrames24": 77,
+      "remotionStartFrame": 1159,
+      "remotionDurFrames": 93,
+      "videoStaticPath": "renders/s005/12_como_protegerte_separa.mp4",
+      "hudTag": "ANTÍDOTO MENTAL",
+      "hudMetric": {
+        "label": "REGLA",
+        "value": "SEPARA EL MENSAJE",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/ding_clinical.wav",
+          "triggerSec": 38.722,
+          "triggerFrame30": 1162,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "13_pregunta_sin_disfraz",
+      "act": 3,
+      "text": "Pregúntate: si lo dijera un extraño sin título, ¿lo creería?",
+      "startSec": 41.737,
+      "endSec": 45.431,
+      "durSec": 3.694,
+      "blenderFrames24": 91,
+      "remotionStartFrame": 1252,
+      "remotionDurFrames": 111,
+      "videoStaticPath": "renders/s005/13_pregunta_sin_disfraz.mp4",
+      "hudTag": "FILTRO CRÍTICO",
+      "hudMetric": {
+        "label": "TEST",
+        "value": "¿SIN TÍTULO VALE?",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/sub_boom.wav",
+          "triggerSec": 41.837,
+          "triggerFrame30": 1255,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "14_cierre_loop_close",
+      "act": 3,
+      "text": "El expediente completo está abajo, para que la próxima vez detectes al instante",
+      "startSec": 45.431,
+      "endSec": 49.359,
+      "durSec": 3.928,
+      "blenderFrames24": 97,
+      "remotionStartFrame": 1363,
+      "remotionDurFrames": 118,
+      "videoStaticPath": "renders/s005/14_cierre_loop_close.mp4",
+      "hudTag": "EXPEDIENTE #01 COMPLETO",
+      "hudMetric": {
+        "label": "VER DOCUMENTAL",
+        "value": "VIDEO ABAJO ↓",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s005/sfx/whoosh_dark.wav",
+          "triggerSec": 45.431,
+          "triggerFrame30": 1363,
+          "volume": 0.36
+        },
+        {
+          "file": "audio/s005/sfx/ding_clinical.wav",
+          "triggerSec": 45.781,
+          "triggerFrame30": 1373,
+          "volume": 0.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "El",
+      "start": 0.01,
+      "dur": 0.224
+    },
+    {
+      "text": "truco",
+      "start": 0.245,
+      "dur": 0.248,
+      "highlight": "amber"
+    },
+    {
+      "text": "de",
+      "start": 0.505,
+      "dur": 0.071
+    },
+    {
+      "text": "la",
+      "start": 0.587,
+      "dur": 0.083
+    },
+    {
+      "text": "bata",
+      "start": 0.682,
+      "dur": 0.236,
+      "highlight": "amber"
+    },
+    {
+      "text": "blanca",
+      "start": 0.929,
+      "dur": 0.366,
+      "highlight": "amber"
+    },
+    {
+      "text": "que",
+      "start": 1.307,
+      "dur": 0.13
+    },
+    {
+      "text": "triplicó",
+      "start": 1.448,
+      "dur": 0.401,
+      "highlight": "red"
+    },
+    {
+      "text": "la",
+      "start": 1.861,
+      "dur": 0.094
+    },
+    {
+      "text": "obediencia",
+      "start": 1.967,
+      "dur": 0.472,
+      "highlight": "cyan"
+    },
+    {
+      "text": "en",
+      "start": 2.451,
+      "dur": 0.094
+    },
+    {
+      "text": "Yale",
+      "start": 2.557,
+      "dur": 0.436,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Pocos",
+      "start": 3.163,
+      "dur": 0.377
+    },
+    {
+      "text": "conocen",
+      "start": 3.552,
+      "dur": 0.377
+    },
+    {
+      "text": "la",
+      "start": 3.941,
+      "dur": 0.071
+    },
+    {
+      "text": "variación",
+      "start": 4.024,
+      "dur": 0.436
+    },
+    {
+      "text": "más",
+      "start": 4.472,
+      "dur": 0.153
+    },
+    {
+      "text": "reveladora",
+      "start": 4.637,
+      "dur": 0.448
+    },
+    {
+      "text": "del",
+      "start": 5.097,
+      "dur": 0.118
+    },
+    {
+      "text": "experimento",
+      "start": 5.227,
+      "dur": 0.531,
+      "highlight": "cyan"
+    },
+    {
+      "text": "de",
+      "start": 5.769,
+      "dur": 0.071
+    },
+    {
+      "text": "Milgram",
+      "start": 5.852,
+      "dur": 0.495,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Con",
+      "start": 6.517,
+      "dur": 0.224
+    },
+    {
+      "text": "un",
+      "start": 6.753,
+      "dur": 0.094
+    },
+    {
+      "text": "investigador",
+      "start": 6.859,
+      "dur": 0.601
+    },
+    {
+      "text": "en",
+      "start": 7.472,
+      "dur": 0.094
+    },
+    {
+      "text": "bata",
+      "start": 7.578,
+      "dur": 0.212,
+      "highlight": "amber"
+    },
+    {
+      "text": "blanca",
+      "start": 7.802,
+      "dur": 0.425,
+      "highlight": "amber"
+    },
+    {
+      "text": "el",
+      "start": 8.463,
+      "dur": 0.083
+    },
+    {
+      "text": "sesenta",
+      "start": 8.557,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 8.946,
+      "dur": 0.047
+    },
+    {
+      "text": "cinco",
+      "start": 9.005,
+      "dur": 0.295,
+      "highlight": "red"
+    },
+    {
+      "text": "por",
+      "start": 9.312,
+      "dur": 0.177
+    },
+    {
+      "text": "ciento",
+      "start": 9.5,
+      "dur": 0.295
+    },
+    {
+      "text": "obedeció",
+      "start": 9.807,
+      "dur": 0.637,
+      "highlight": "red"
+    },
+    {
+      "text": "Pero",
+      "start": 10.614,
+      "dur": 0.236
+    },
+    {
+      "text": "Milgram",
+      "start": 10.862,
+      "dur": 0.342,
+      "highlight": "cyan"
+    },
+    {
+      "text": "hizo",
+      "start": 11.215,
+      "dur": 0.177
+    },
+    {
+      "text": "un",
+      "start": 11.404,
+      "dur": 0.094
+    },
+    {
+      "text": "cambio",
+      "start": 11.51,
+      "dur": 0.307
+    },
+    {
+      "text": "mínimo",
+      "start": 11.829,
+      "dur": 0.413
+    },
+    {
+      "text": "quitó",
+      "start": 12.442,
+      "dur": 0.236
+    },
+    {
+      "text": "la",
+      "start": 12.689,
+      "dur": 0.094
+    },
+    {
+      "text": "bata",
+      "start": 12.796,
+      "dur": 0.248,
+      "highlight": "amber"
+    },
+    {
+      "text": "y",
+      "start": 13.055,
+      "dur": 0.059
+    },
+    {
+      "text": "el",
+      "start": 13.126,
+      "dur": 0.106
+    },
+    {
+      "text": "título",
+      "start": 13.244,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "Un",
+      "start": 13.921,
+      "dur": 0.224
+    },
+    {
+      "text": "hombre",
+      "start": 14.156,
+      "dur": 0.224
+    },
+    {
+      "text": "común",
+      "start": 14.392,
+      "dur": 0.307
+    },
+    {
+      "text": "con",
+      "start": 14.711,
+      "dur": 0.177
+    },
+    {
+      "text": "ropa",
+      "start": 14.899,
+      "dur": 0.248
+    },
+    {
+      "text": "normal",
+      "start": 15.159,
+      "dur": 0.377
+    },
+    {
+      "text": "dio",
+      "start": 15.548,
+      "dur": 0.153
+    },
+    {
+      "text": "exactamente",
+      "start": 15.713,
+      "dur": 0.66
+    },
+    {
+      "text": "las",
+      "start": 16.385,
+      "dur": 0.165
+    },
+    {
+      "text": "mismas",
+      "start": 16.562,
+      "dur": 0.342
+    },
+    {
+      "text": "órdenes",
+      "start": 16.916,
+      "dur": 0.578,
+      "highlight": "red"
+    },
+    {
+      "text": "La",
+      "start": 17.664,
+      "dur": 0.236
+    },
+    {
+      "text": "obediencia",
+      "start": 17.912,
+      "dur": 0.495,
+      "highlight": "cyan"
+    },
+    {
+      "text": "se",
+      "start": 18.419,
+      "dur": 0.106
+    },
+    {
+      "text": "desplomó",
+      "start": 18.537,
+      "dur": 0.401,
+      "highlight": "red"
+    },
+    {
+      "text": "del",
+      "start": 18.949,
+      "dur": 0.13
+    },
+    {
+      "text": "sesenta",
+      "start": 19.091,
+      "dur": 0.354,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 19.456,
+      "dur": 0.047
+    },
+    {
+      "text": "cinco",
+      "start": 19.515,
+      "dur": 0.295,
+      "highlight": "red"
+    },
+    {
+      "text": "al",
+      "start": 19.822,
+      "dur": 0.071
+    },
+    {
+      "text": "veinte",
+      "start": 19.905,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "por",
+      "start": 20.199,
+      "dur": 0.165
+    },
+    {
+      "text": "ciento",
+      "start": 20.376,
+      "dur": 0.542
+    },
+    {
+      "text": "No",
+      "start": 21.098,
+      "dur": 0.248
+    },
+    {
+      "text": "obedecían",
+      "start": 21.357,
+      "dur": 0.483
+    },
+    {
+      "text": "el",
+      "start": 21.852,
+      "dur": 0.083
+    },
+    {
+      "text": "argumento",
+      "start": 21.947,
+      "dur": 0.542
+    },
+    {
+      "text": "obedecían",
+      "start": 22.725,
+      "dur": 0.472
+    },
+    {
+      "text": "el",
+      "start": 23.208,
+      "dur": 0.083
+    },
+    {
+      "text": "disfraz",
+      "start": 23.303,
+      "dur": 0.389,
+      "highlight": "red"
+    },
+    {
+      "text": "de",
+      "start": 23.704,
+      "dur": 0.071
+    },
+    {
+      "text": "autoridad",
+      "start": 23.786,
+      "dur": 0.554,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Tu",
+      "start": 24.51,
+      "dur": 0.2
+    },
+    {
+      "text": "cerebro",
+      "start": 24.722,
+      "dur": 0.354,
+      "highlight": "cyan"
+    },
+    {
+      "text": "usa",
+      "start": 25.088,
+      "dur": 0.236
+    },
+    {
+      "text": "un",
+      "start": 25.335,
+      "dur": 0.118
+    },
+    {
+      "text": "atajo",
+      "start": 25.465,
+      "dur": 0.342
+    },
+    {
+      "text": "llamado",
+      "start": 25.819,
+      "dur": 0.366
+    },
+    {
+      "text": "sesgo",
+      "start": 26.196,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "de",
+      "start": 26.491,
+      "dur": 0.071
+    },
+    {
+      "text": "autoridad",
+      "start": 26.574,
+      "dur": 0.542,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Ante",
+      "start": 27.286,
+      "dur": 0.307
+    },
+    {
+      "text": "una",
+      "start": 27.604,
+      "dur": 0.153
+    },
+    {
+      "text": "bata",
+      "start": 27.769,
+      "dur": 0.307,
+      "highlight": "amber"
+    },
+    {
+      "text": "un",
+      "start": 28.276,
+      "dur": 0.083
+    },
+    {
+      "text": "uniforme",
+      "start": 28.37,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "o",
+      "start": 28.819,
+      "dur": 0.059
+    },
+    {
+      "text": "un",
+      "start": 28.889,
+      "dur": 0.118
+    },
+    {
+      "text": "título",
+      "start": 29.019,
+      "dur": 0.425,
+      "highlight": "amber"
+    },
+    {
+      "text": "tu",
+      "start": 29.632,
+      "dur": 0.083
+    },
+    {
+      "text": "sentido",
+      "start": 29.727,
+      "dur": 0.401
+    },
+    {
+      "text": "crítico",
+      "start": 30.139,
+      "dur": 0.354,
+      "highlight": "amber"
+    },
+    {
+      "text": "baja",
+      "start": 30.505,
+      "dur": 0.483
+    },
+    {
+      "text": "Hoy",
+      "start": 31.158,
+      "dur": 0.271,
+      "highlight": "amber"
+    },
+    {
+      "text": "esa",
+      "start": 31.441,
+      "dur": 0.189
+    },
+    {
+      "text": "bata",
+      "start": 31.642,
+      "dur": 0.236,
+      "highlight": "amber"
+    },
+    {
+      "text": "blanca",
+      "start": 31.889,
+      "dur": 0.377,
+      "highlight": "amber"
+    },
+    {
+      "text": "sigue",
+      "start": 32.278,
+      "dur": 0.271
+    },
+    {
+      "text": "viva",
+      "start": 32.561,
+      "dur": 0.224
+    },
+    {
+      "text": "en",
+      "start": 32.797,
+      "dur": 0.071
+    },
+    {
+      "text": "anuncios",
+      "start": 32.88,
+      "dur": 0.542,
+      "highlight": "red"
+    },
+    {
+      "text": "redes",
+      "start": 33.634,
+      "dur": 0.342
+    },
+    {
+      "text": "y",
+      "start": 33.988,
+      "dur": 0.035
+    },
+    {
+      "text": "gurús",
+      "start": 34.035,
+      "dur": 0.507,
+      "highlight": "red"
+    },
+    {
+      "text": "Basta",
+      "start": 34.712,
+      "dur": 0.377
+    },
+    {
+      "text": "un",
+      "start": 35.101,
+      "dur": 0.13
+    },
+    {
+      "text": "fondo",
+      "start": 35.242,
+      "dur": 0.224
+    },
+    {
+      "text": "elegante",
+      "start": 35.478,
+      "dur": 0.507
+    },
+    {
+      "text": "traje",
+      "start": 36.186,
+      "dur": 0.307,
+      "highlight": "red"
+    },
+    {
+      "text": "caro",
+      "start": 36.504,
+      "dur": 0.236,
+      "highlight": "red"
+    },
+    {
+      "text": "o",
+      "start": 36.752,
+      "dur": 0.035
+    },
+    {
+      "text": "jerga",
+      "start": 36.799,
+      "dur": 0.307
+    },
+    {
+      "text": "técnica",
+      "start": 37.117,
+      "dur": 0.401
+    },
+    {
+      "text": "para",
+      "start": 37.53,
+      "dur": 0.177
+    },
+    {
+      "text": "convencerte",
+      "start": 37.719,
+      "dur": 0.778,
+      "highlight": "red"
+    },
+    {
+      "text": "Para",
+      "start": 38.667,
+      "dur": 0.212
+    },
+    {
+      "text": "blindarte",
+      "start": 38.891,
+      "dur": 0.554,
+      "highlight": "amber"
+    },
+    {
+      "text": "separa",
+      "start": 39.622,
+      "dur": 0.342,
+      "highlight": "amber"
+    },
+    {
+      "text": "siempre",
+      "start": 39.976,
+      "dur": 0.307
+    },
+    {
+      "text": "el",
+      "start": 40.294,
+      "dur": 0.071
+    },
+    {
+      "text": "mensaje",
+      "start": 40.377,
+      "dur": 0.413,
+      "highlight": "amber"
+    },
+    {
+      "text": "de",
+      "start": 40.801,
+      "dur": 0.083
+    },
+    {
+      "text": "quien",
+      "start": 40.896,
+      "dur": 0.165
+    },
+    {
+      "text": "lo",
+      "start": 41.073,
+      "dur": 0.083
+    },
+    {
+      "text": "dice",
+      "start": 41.167,
+      "dur": 0.425
+    },
+    {
+      "text": "Pregúntate",
+      "start": 41.762,
+      "dur": 0.672
+    },
+    {
+      "text": "si",
+      "start": 42.67,
+      "dur": 0.118
+    },
+    {
+      "text": "lo",
+      "start": 42.8,
+      "dur": 0.094
+    },
+    {
+      "text": "dijera",
+      "start": 42.906,
+      "dur": 0.33
+    },
+    {
+      "text": "un",
+      "start": 43.248,
+      "dur": 0.094
+    },
+    {
+      "text": "extraño",
+      "start": 43.354,
+      "dur": 0.425,
+      "highlight": "cyan"
+    },
+    {
+      "text": "sin",
+      "start": 43.79,
+      "dur": 0.177
+    },
+    {
+      "text": "título",
+      "start": 43.979,
+      "dur": 0.377,
+      "highlight": "amber"
+    },
+    {
+      "text": "lo",
+      "start": 44.616,
+      "dur": 0.083
+    },
+    {
+      "text": "creería",
+      "start": 44.71,
+      "dur": 0.566,
+      "highlight": "cyan"
+    },
+    {
+      "text": "El",
+      "start": 45.456,
+      "dur": 0.189
+    },
+    {
+      "text": "expediente",
+      "start": 45.656,
+      "dur": 0.495,
+      "highlight": "amber"
+    },
+    {
+      "text": "completo",
+      "start": 46.164,
+      "dur": 0.425,
+      "highlight": "cyan"
+    },
+    {
+      "text": "está",
+      "start": 46.6,
+      "dur": 0.189
+    },
+    {
+      "text": "abajo",
+      "start": 46.8,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "para",
+      "start": 47.484,
+      "dur": 0.153
+    },
+    {
+      "text": "que",
+      "start": 47.649,
+      "dur": 0.083
+    },
+    {
+      "text": "la",
+      "start": 47.744,
+      "dur": 0.083
+    },
+    {
+      "text": "próxima",
+      "start": 47.838,
+      "dur": 0.366
+    },
+    {
+      "text": "vez",
+      "start": 48.215,
+      "dur": 0.141
+    },
+    {
+      "text": "detectes",
+      "start": 48.369,
+      "dur": 0.436
+    },
+    {
+      "text": "al",
+      "start": 48.817,
+      "dur": 0.083
+    },
+    {
+      "text": "instante",
+      "start": 48.911,
+      "dur": 0.413,
+      "highlight": "cyan"
+    }
+  ]
+}
