@@ -99,3 +99,12 @@
   - `descripcion_youtube.txt` (6 secciones obligatorias + 7 capítulos automáticos exactos + puente a `L-01` Milgram y teaser a `L-03`).
   - `qa/qa_l02_bloque1_prologo_cap1.png`, `qa/qa_l02_bloque2_cap2_cap4.png`, `qa/qa_l02_bloque3_cap4_cap6.png`, `qa/tira_fotogramas_l02.png`.
 - **Siguiente paso del Plan V2:** Publicar `L-02` en YouTube (ancla del Bloque 2) y producir sus satélites conectados al Video Relacionado: **Short 3D `S-006`** (*"Cómo 7 actores hicieron que gente inteligente negara la longitud obvia de una línea"*), **Placa 4:5 realista `FB-004`** (*Test Visual de Asch*) y `S-007..S-010` + `FB-005`.
+
+## 2026-12-14 — Producción Completa de Short 3D `S-006` (7 Actores vs 1 Persona — Asch 1951) en Bucle Infinito (`14 → 01`)
+- **Tiempo récord de render 3D (`14.57 min` para los 14 planos + portada HD, más `58 s` de ajuste de cámara en Plano 13):** Aplicando el preset Fast EEVEE optimizado (`720×1280 @ 24fps`, `6 samples`, `use_soft_shadows = False`, `SSR = False`) sobre 4 sets Noir 9:16 (Galería Monumental de Líneas con pivote láser, Sala Semicircular Swarthmore 1951, Gráfica 3D `75% / 36.8%` + Escáner Cerebral fMRI y Círculo de Unanimidad Moderno).
+- **Bucle infinito real (`14 → 01`):**
+  - **Voz (`generar_s006_audio.mjs`):** cierre sin caída tonal en *«...y así descubres en segundos»* (`pauseAfter: 0.02 s`) enlazando en un solo respiro con el segundo `0.0`: *«Cómo siete actores hicieron que gente inteligente negara una línea obvia.»* (`53.67 s`, `1,610` frames @ 30fps, `165` palabras).
+  - **Cámara 3D (`render_s006_asch_7actores.py`):** ancla exacta `LOOP_CAM_LOC = (-0.55, -5.55, 1.58)` (`verificacion_bucle_14_vs_01.png` verificada al píxel).
+  - **BGM circular (`seamlessLoop: true`):** pista Dark Ambient al 12% (0% copyright) + 6 SFX procedurales.
+- **Entregables finales en `out/shorts/s006_asch_7actores/`:** `S006_Asch_7Actores_1080x1920.mp4` (`53.68 s`, `35.8 MB`, `1080×1920 @ 30fps`), `portada_9x16.png`, `descripcion_redes.txt` (6 secciones empujando a `L-02`), `qa/tira_fotogramas_s006.png`, `qa/qa_strip_act1_shots_01_07.png`, `qa/qa_strip_act2_3_shots_08_14.png` y `qa/verificacion_bucle_14_vs_01.png`.
+- **Siguiente entregable del Plan V2:** Placa Facebook 4:5 hiperrealista **`FB-004`** (*"Test de Asch: si 7 personas en una sala juran que la línea A mide igual que la C, ¿callarías o discutirías?"*) seguida del Short 3D **`S-007`** (*"El número mágico de personas que necesita un grupo para doblegar tu criterio"*).

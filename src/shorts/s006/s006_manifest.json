@@ -1,0 +1,1275 @@
+{
+  "code": "S-006",
+  "title": "Cómo 7 actores hicieron que gente inteligente negara la longitud obvia de una línea",
+  "seamlessLoop": true,
+  "loopSeam": "...y así descubres en segundos -> Cómo siete actores hicieron que gente inteligente negara una línea obvia.",
+  "voice": {
+    "name": "es-ES-AlvaroNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz"
+  },
+  "fps": 30,
+  "blenderFps": 24,
+  "totalDurSec": 53.672,
+  "totalFrames30": 1610,
+  "audio": {
+    "narration": "audio/s006/narration_master.wav",
+    "bgm": "audio/s006/bgm_dark_ambient.wav",
+    "bgmVolume": 0.12
+  },
+  "shots": [
+    {
+      "id": "01_hook_7actores_open",
+      "act": 1,
+      "text": "Cómo siete actores hicieron que gente inteligente negara una línea obvia.",
+      "startSec": 0,
+      "endSec": 3.752,
+      "durSec": 3.752,
+      "blenderFrames24": 93,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 113,
+      "videoStaticPath": "renders/s006/01_hook_7actores_open.mp4",
+      "hudTag": "EXPEDIENTE #02 · ASCH 1951",
+      "hudMetric": {
+        "label": "CONFORMIDAD",
+        "value": "75% CEDIÓ",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/sub_boom.wav",
+          "triggerSec": 0,
+          "triggerFrame30": 0,
+          "volume": 0.5
+        },
+        {
+          "file": "audio/s006/sfx/ding_clinical.wav",
+          "triggerSec": 0.22,
+          "triggerFrame30": 7,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "02_swarthmore_1951",
+      "act": 1,
+      "text": "En 1951, Solomon Asch diseñó una prueba visual imposible de fallar.",
+      "startSec": 3.752,
+      "endSec": 8.438,
+      "durSec": 4.686,
+      "blenderFrames24": 115,
+      "remotionStartFrame": 113,
+      "remotionDurFrames": 140,
+      "videoStaticPath": "renders/s006/02_swarthmore_1951.mp4",
+      "hudTag": "SWARTHMORE · 1951",
+      "hudMetric": {
+        "label": "ERROR A SOLAS",
+        "value": "< 1%",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/whoosh_dark.wav",
+          "triggerSec": 3.752,
+          "triggerFrame30": 113,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "03_lineas_obvias",
+      "act": 1,
+      "text": "Solo debías decir cuál de tres líneas medía igual que la muestra.",
+      "startSec": 8.438,
+      "endSec": 11.826,
+      "durSec": 3.388,
+      "blenderFrames24": 84,
+      "remotionStartFrame": 253,
+      "remotionDurFrames": 102,
+      "videoStaticPath": "renders/s006/03_lineas_obvias.mp4",
+      "hudTag": "PRUEBA DE PERCEPCIÓN",
+      "hudMetric": {
+        "label": "RESPUESTA OBVIA",
+        "value": "LÍNEA B",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/switch_click.wav",
+          "triggerSec": 8.688,
+          "triggerFrame30": 261,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "04_la_trampa_silla7",
+      "act": 1,
+      "text": "Pero había una trampa: los otros siete en la mesa eran actores.",
+      "startSec": 11.826,
+      "endSec": 15.262,
+      "durSec": 3.436,
+      "blenderFrames24": 85,
+      "remotionStartFrame": 355,
+      "remotionDurFrames": 103,
+      "videoStaticPath": "renders/s006/04_la_trampa_silla7.mp4",
+      "hudTag": "7 CÓMPLICES OCULTOS",
+      "hudMetric": {
+        "label": "TU ASIENTO",
+        "value": "SILLA #7",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/sub_boom.wav",
+          "triggerSec": 11.946,
+          "triggerFrame30": 358,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "05_seis_mienten_c",
+      "act": 1,
+      "text": "Uno tras otro, los seis primeros señalaron con total calma una línea falsa.",
+      "startSec": 15.262,
+      "endSec": 19.429,
+      "durSec": 4.167,
+      "blenderFrames24": 103,
+      "remotionStartFrame": 458,
+      "remotionDurFrames": 125,
+      "videoStaticPath": "renders/s006/05_seis_mienten_c.mp4",
+      "hudTag": "UNANIMIDAD ARTIFICIAL",
+      "hudMetric": {
+        "label": "EL GRUPO DICE",
+        "value": "«LÍNEA C»",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/heartbeat.wav",
+          "triggerSec": 15.412,
+          "triggerFrame30": 462,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "06_silencio_miradas",
+      "act": 2,
+      "text": "Luego todos giraron la cabeza en silencio hacia la silla número siete.",
+      "startSec": 19.429,
+      "endSec": 23.183,
+      "durSec": 3.754,
+      "blenderFrames24": 93,
+      "remotionStartFrame": 583,
+      "remotionDurFrames": 112,
+      "videoStaticPath": "renders/s006/06_silencio_miradas.mp4",
+      "hudTag": "PRESIÓN SOCIAL",
+      "hudMetric": {
+        "label": "SIN AMENAZAS",
+        "value": "SOLO MIRADAS",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/heartbeat.wav",
+          "triggerSec": 19.529,
+          "triggerFrame30": 586,
+          "volume": 0.56
+        }
+      ]
+    },
+    {
+      "id": "07_sin_castigo_ni_premio",
+      "act": 2,
+      "text": "Nadie los amenazó ni les pagó nada; eran siete completos desconocidos.",
+      "startSec": 23.183,
+      "endSec": 27.197,
+      "durSec": 4.014,
+      "blenderFrames24": 99,
+      "remotionStartFrame": 695,
+      "remotionDurFrames": 121,
+      "videoStaticPath": "renders/s006/07_sin_castigo_ni_premio.mp4",
+      "hudTag": "CERO COACCIÓN",
+      "hudMetric": {
+        "label": "AUTORIDAD",
+        "value": "NINGUNA",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/whoosh_dark.wav",
+          "triggerSec": 23.183,
+          "triggerFrame30": 695,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "08_el_dato_75pct",
+      "act": 2,
+      "text": "Aun así, el setenta y cinco por ciento mintió contra sus propios ojos.",
+      "startSec": 27.197,
+      "endSec": 31.233,
+      "durSec": 4.036,
+      "blenderFrames24": 99,
+      "remotionStartFrame": 816,
+      "remotionDurFrames": 121,
+      "videoStaticPath": "renders/s006/08_el_dato_75pct.mp4",
+      "hudTag": "VEREDICTO HISTÓRICO",
+      "hudMetric": {
+        "label": "CEDIÓ AL GRUPO",
+        "value": "75% (3 DE 4)",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/sub_boom.wav",
+          "triggerSec": 27.347,
+          "triggerFrame30": 820,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "09_uno_de_cada_tres",
+      "act": 2,
+      "text": "Más de una de cada tres respuestas totales fue una mentira evidente.",
+      "startSec": 31.233,
+      "endSec": 34.74,
+      "durSec": 3.507,
+      "blenderFrames24": 87,
+      "remotionStartFrame": 937,
+      "remotionDurFrames": 105,
+      "videoStaticPath": "renders/s006/09_uno_de_cada_tres.mp4",
+      "hudTag": "TASA GLOBAL",
+      "hudMetric": {
+        "label": "ERRORES FALSOS",
+        "value": "36.8%",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/ding_clinical.wav",
+          "triggerSec": 31.353,
+          "triggerFrame30": 941,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "10_giro_fmri_2005",
+      "act": 2,
+      "text": "Y lo más aterrador: un escáner cerebral demostró que muchos dejaron de verla.",
+      "startSec": 34.74,
+      "endSec": 38.919,
+      "durSec": 4.179,
+      "blenderFrames24": 103,
+      "remotionStartFrame": 1042,
+      "remotionDurFrames": 126,
+      "videoStaticPath": "renders/s006/10_giro_fmri_2005.mp4",
+      "hudTag": "RESONANCIA · 2005",
+      "hudMetric": {
+        "label": "CEREBRO",
+        "value": "CORTEZA VISUAL",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/sub_boom.wav",
+          "triggerSec": 34.84,
+          "triggerFrame30": 1045,
+          "volume": 0.52
+        },
+        {
+          "file": "audio/s006/sfx/electrical_hum.wav",
+          "triggerSec": 34.96,
+          "triggerFrame30": 1049,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "11_amigdala_miedo",
+      "act": 3,
+      "text": "Contradecir al grupo enciende tu amígdala como si corrieras peligro real.",
+      "startSec": 38.919,
+      "endSec": 42.686,
+      "durSec": 3.767,
+      "blenderFrames24": 93,
+      "remotionStartFrame": 1168,
+      "remotionDurFrames": 113,
+      "videoStaticPath": "renders/s006/11_amigdala_miedo.mp4",
+      "hudTag": "ALARMA EVOLUTIVA",
+      "hudMetric": {
+        "label": "ACTIVA",
+        "value": "AMÍGDALA",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/heartbeat.wav",
+          "triggerSec": 39.039,
+          "triggerFrame30": 1171,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "12_hoy_redes_reuniones",
+      "act": 3,
+      "text": "Hoy esa misma trampa ocurre en reuniones y en los comentarios virales.",
+      "startSec": 42.686,
+      "endSec": 46.464,
+      "durSec": 3.778,
+      "blenderFrames24": 93,
+      "remotionStartFrame": 1281,
+      "remotionDurFrames": 113,
+      "videoStaticPath": "renders/s006/12_hoy_redes_reuniones.mp4",
+      "hudTag": "HOY EN DÍA",
+      "hudMetric": {
+        "label": "TU SILLA #7",
+        "value": "REDES Y OFICINA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/whoosh_dark.wav",
+          "triggerSec": 42.686,
+          "triggerFrame30": 1281,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "13_antidoto_rapido",
+      "act": 3,
+      "text": "La próxima vez, decide en silencio antes de escuchar a la multitud.",
+      "startSec": 46.464,
+      "endSec": 50.054,
+      "durSec": 3.59,
+      "blenderFrames24": 89,
+      "remotionStartFrame": 1394,
+      "remotionDurFrames": 108,
+      "videoStaticPath": "renders/s006/13_antidoto_rapido.mp4",
+      "hudTag": "ANTÍDOTO MENTAL",
+      "hudMetric": {
+        "label": "REGLA",
+        "value": "ANCLA TU JUICIO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/ding_clinical.wav",
+          "triggerSec": 46.564,
+          "triggerFrame30": 1397,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "14_cierre_loop_close",
+      "act": 3,
+      "text": "El expediente completo está abajo, y así descubres en segundos",
+      "startSec": 50.054,
+      "endSec": 53.672,
+      "durSec": 3.618,
+      "blenderFrames24": 89,
+      "remotionStartFrame": 1502,
+      "remotionDurFrames": 108,
+      "videoStaticPath": "renders/s006/14_cierre_loop_close.mp4",
+      "hudTag": "EXPEDIENTE #02 COMPLETO",
+      "hudMetric": {
+        "label": "VER DOCUMENTAL",
+        "value": "VIDEO ABAJO ↓",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s006/sfx/whoosh_dark.wav",
+          "triggerSec": 50.054,
+          "triggerFrame30": 1502,
+          "volume": 0.36
+        },
+        {
+          "file": "audio/s006/sfx/ding_clinical.wav",
+          "triggerSec": 50.374,
+          "triggerFrame30": 1511,
+          "volume": 0.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cómo",
+      "start": 0.01,
+      "dur": 0.307
+    },
+    {
+      "text": "siete",
+      "start": 0.328,
+      "dur": 0.236,
+      "highlight": "amber"
+    },
+    {
+      "text": "actores",
+      "start": 0.576,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "hicieron",
+      "start": 0.965,
+      "dur": 0.377
+    },
+    {
+      "text": "que",
+      "start": 1.354,
+      "dur": 0.106
+    },
+    {
+      "text": "gente",
+      "start": 1.472,
+      "dur": 0.271
+    },
+    {
+      "text": "inteligente",
+      "start": 1.755,
+      "dur": 0.59,
+      "highlight": "cyan"
+    },
+    {
+      "text": "negara",
+      "start": 2.357,
+      "dur": 0.33,
+      "highlight": "red"
+    },
+    {
+      "text": "una",
+      "start": 2.699,
+      "dur": 0.165
+    },
+    {
+      "text": "línea",
+      "start": 2.876,
+      "dur": 0.295,
+      "highlight": "amber"
+    },
+    {
+      "text": "obvia",
+      "start": 3.182,
+      "dur": 0.425,
+      "highlight": "amber"
+    },
+    {
+      "text": "En",
+      "start": 3.777,
+      "dur": 0.2
+    },
+    {
+      "text": "1951",
+      "start": 3.989,
+      "dur": 1.439,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Solomon",
+      "start": 5.687,
+      "dur": 0.354
+    },
+    {
+      "text": "Asch",
+      "start": 6.053,
+      "dur": 0.13,
+      "highlight": "cyan"
+    },
+    {
+      "text": "diseñó",
+      "start": 6.194,
+      "dur": 0.33
+    },
+    {
+      "text": "una",
+      "start": 6.536,
+      "dur": 0.153
+    },
+    {
+      "text": "prueba",
+      "start": 6.701,
+      "dur": 0.248
+    },
+    {
+      "text": "visual",
+      "start": 6.961,
+      "dur": 0.307,
+      "highlight": "cyan"
+    },
+    {
+      "text": "imposible",
+      "start": 7.279,
+      "dur": 0.436
+    },
+    {
+      "text": "de",
+      "start": 7.727,
+      "dur": 0.094
+    },
+    {
+      "text": "fallar",
+      "start": 7.833,
+      "dur": 0.46
+    },
+    {
+      "text": "Solo",
+      "start": 8.463,
+      "dur": 0.342
+    },
+    {
+      "text": "debías",
+      "start": 8.816,
+      "dur": 0.342
+    },
+    {
+      "text": "decir",
+      "start": 9.17,
+      "dur": 0.318
+    },
+    {
+      "text": "cuál",
+      "start": 9.5,
+      "dur": 0.2
+    },
+    {
+      "text": "de",
+      "start": 9.713,
+      "dur": 0.094
+    },
+    {
+      "text": "tres",
+      "start": 9.819,
+      "dur": 0.212,
+      "highlight": "amber"
+    },
+    {
+      "text": "líneas",
+      "start": 10.043,
+      "dur": 0.354
+    },
+    {
+      "text": "medía",
+      "start": 10.408,
+      "dur": 0.271
+    },
+    {
+      "text": "igual",
+      "start": 10.691,
+      "dur": 0.248
+    },
+    {
+      "text": "que",
+      "start": 10.951,
+      "dur": 0.083
+    },
+    {
+      "text": "la",
+      "start": 11.045,
+      "dur": 0.083
+    },
+    {
+      "text": "muestra",
+      "start": 11.139,
+      "dur": 0.542,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Pero",
+      "start": 11.851,
+      "dur": 0.248
+    },
+    {
+      "text": "había",
+      "start": 12.11,
+      "dur": 0.2
+    },
+    {
+      "text": "una",
+      "start": 12.323,
+      "dur": 0.153
+    },
+    {
+      "text": "trampa",
+      "start": 12.488,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "los",
+      "start": 13.148,
+      "dur": 0.153
+    },
+    {
+      "text": "otros",
+      "start": 13.313,
+      "dur": 0.248
+    },
+    {
+      "text": "siete",
+      "start": 13.573,
+      "dur": 0.259,
+      "highlight": "amber"
+    },
+    {
+      "text": "en",
+      "start": 13.844,
+      "dur": 0.059
+    },
+    {
+      "text": "la",
+      "start": 13.915,
+      "dur": 0.083
+    },
+    {
+      "text": "mesa",
+      "start": 14.009,
+      "dur": 0.318
+    },
+    {
+      "text": "eran",
+      "start": 14.339,
+      "dur": 0.153
+    },
+    {
+      "text": "actores",
+      "start": 14.504,
+      "dur": 0.613,
+      "highlight": "red"
+    },
+    {
+      "text": "Uno",
+      "start": 15.287,
+      "dur": 0.248
+    },
+    {
+      "text": "tras",
+      "start": 15.546,
+      "dur": 0.212
+    },
+    {
+      "text": "otro",
+      "start": 15.77,
+      "dur": 0.271
+    },
+    {
+      "text": "los",
+      "start": 16.289,
+      "dur": 0.13
+    },
+    {
+      "text": "seis",
+      "start": 16.43,
+      "dur": 0.189
+    },
+    {
+      "text": "primeros",
+      "start": 16.631,
+      "dur": 0.366
+    },
+    {
+      "text": "señalaron",
+      "start": 17.008,
+      "dur": 0.436
+    },
+    {
+      "text": "con",
+      "start": 17.456,
+      "dur": 0.165
+    },
+    {
+      "text": "total",
+      "start": 17.633,
+      "dur": 0.33
+    },
+    {
+      "text": "calma",
+      "start": 17.975,
+      "dur": 0.307
+    },
+    {
+      "text": "una",
+      "start": 18.294,
+      "dur": 0.177
+    },
+    {
+      "text": "línea",
+      "start": 18.482,
+      "dur": 0.271,
+      "highlight": "amber"
+    },
+    {
+      "text": "falsa",
+      "start": 18.765,
+      "dur": 0.519,
+      "highlight": "red"
+    },
+    {
+      "text": "Luego",
+      "start": 19.454,
+      "dur": 0.366
+    },
+    {
+      "text": "todos",
+      "start": 19.831,
+      "dur": 0.318
+    },
+    {
+      "text": "giraron",
+      "start": 20.162,
+      "dur": 0.342
+    },
+    {
+      "text": "la",
+      "start": 20.515,
+      "dur": 0.083
+    },
+    {
+      "text": "cabeza",
+      "start": 20.61,
+      "dur": 0.342
+    },
+    {
+      "text": "en",
+      "start": 20.963,
+      "dur": 0.083
+    },
+    {
+      "text": "silencio",
+      "start": 21.058,
+      "dur": 0.495,
+      "highlight": "amber"
+    },
+    {
+      "text": "hacia",
+      "start": 21.565,
+      "dur": 0.224
+    },
+    {
+      "text": "la",
+      "start": 21.801,
+      "dur": 0.094
+    },
+    {
+      "text": "silla",
+      "start": 21.907,
+      "dur": 0.283,
+      "highlight": "amber"
+    },
+    {
+      "text": "número",
+      "start": 22.202,
+      "dur": 0.342
+    },
+    {
+      "text": "siete",
+      "start": 22.555,
+      "dur": 0.483,
+      "highlight": "amber"
+    },
+    {
+      "text": "Nadie",
+      "start": 23.208,
+      "dur": 0.401
+    },
+    {
+      "text": "los",
+      "start": 23.621,
+      "dur": 0.153
+    },
+    {
+      "text": "amenazó",
+      "start": 23.786,
+      "dur": 0.377
+    },
+    {
+      "text": "ni",
+      "start": 24.175,
+      "dur": 0.094
+    },
+    {
+      "text": "les",
+      "start": 24.281,
+      "dur": 0.153
+    },
+    {
+      "text": "pagó",
+      "start": 24.446,
+      "dur": 0.212
+    },
+    {
+      "text": "nada",
+      "start": 24.67,
+      "dur": 0.318
+    },
+    {
+      "text": "eran",
+      "start": 25.236,
+      "dur": 0.236
+    },
+    {
+      "text": "siete",
+      "start": 25.484,
+      "dur": 0.248,
+      "highlight": "amber"
+    },
+    {
+      "text": "completos",
+      "start": 25.743,
+      "dur": 0.472
+    },
+    {
+      "text": "desconocidos",
+      "start": 26.227,
+      "dur": 0.825,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Aun",
+      "start": 27.222,
+      "dur": 0.271
+    },
+    {
+      "text": "así",
+      "start": 27.505,
+      "dur": 0.307
+    },
+    {
+      "text": "el",
+      "start": 28.094,
+      "dur": 0.071
+    },
+    {
+      "text": "setenta",
+      "start": 28.177,
+      "dur": 0.366,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 28.554,
+      "dur": 0.047
+    },
+    {
+      "text": "cinco",
+      "start": 28.613,
+      "dur": 0.283,
+      "highlight": "red"
+    },
+    {
+      "text": "por",
+      "start": 28.908,
+      "dur": 0.177
+    },
+    {
+      "text": "ciento",
+      "start": 29.097,
+      "dur": 0.307
+    },
+    {
+      "text": "mintió",
+      "start": 29.415,
+      "dur": 0.33,
+      "highlight": "red"
+    },
+    {
+      "text": "contra",
+      "start": 29.757,
+      "dur": 0.259
+    },
+    {
+      "text": "sus",
+      "start": 30.028,
+      "dur": 0.165
+    },
+    {
+      "text": "propios",
+      "start": 30.205,
+      "dur": 0.342
+    },
+    {
+      "text": "ojos",
+      "start": 30.559,
+      "dur": 0.519,
+      "highlight": "amber"
+    },
+    {
+      "text": "Más",
+      "start": 31.258,
+      "dur": 0.295
+    },
+    {
+      "text": "de",
+      "start": 31.564,
+      "dur": 0.083
+    },
+    {
+      "text": "una",
+      "start": 31.659,
+      "dur": 0.165
+    },
+    {
+      "text": "de",
+      "start": 31.835,
+      "dur": 0.083
+    },
+    {
+      "text": "cada",
+      "start": 31.93,
+      "dur": 0.224
+    },
+    {
+      "text": "tres",
+      "start": 32.166,
+      "dur": 0.2,
+      "highlight": "amber"
+    },
+    {
+      "text": "respuestas",
+      "start": 32.378,
+      "dur": 0.472
+    },
+    {
+      "text": "totales",
+      "start": 32.861,
+      "dur": 0.472
+    },
+    {
+      "text": "fue",
+      "start": 33.345,
+      "dur": 0.141
+    },
+    {
+      "text": "una",
+      "start": 33.498,
+      "dur": 0.13
+    },
+    {
+      "text": "mentira",
+      "start": 33.64,
+      "dur": 0.366,
+      "highlight": "red"
+    },
+    {
+      "text": "evidente",
+      "start": 34.017,
+      "dur": 0.578
+    },
+    {
+      "text": "Y",
+      "start": 34.765,
+      "dur": 0.141
+    },
+    {
+      "text": "lo",
+      "start": 34.918,
+      "dur": 0.106
+    },
+    {
+      "text": "más",
+      "start": 35.036,
+      "dur": 0.189
+    },
+    {
+      "text": "aterrador",
+      "start": 35.236,
+      "dur": 0.495,
+      "highlight": "red"
+    },
+    {
+      "text": "un",
+      "start": 35.991,
+      "dur": 0.083
+    },
+    {
+      "text": "escáner",
+      "start": 36.085,
+      "dur": 0.413,
+      "highlight": "cyan"
+    },
+    {
+      "text": "cerebral",
+      "start": 36.51,
+      "dur": 0.401,
+      "highlight": "cyan"
+    },
+    {
+      "text": "demostró",
+      "start": 36.923,
+      "dur": 0.448
+    },
+    {
+      "text": "que",
+      "start": 37.382,
+      "dur": 0.118
+    },
+    {
+      "text": "muchos",
+      "start": 37.512,
+      "dur": 0.33
+    },
+    {
+      "text": "dejaron",
+      "start": 37.854,
+      "dur": 0.354
+    },
+    {
+      "text": "de",
+      "start": 38.22,
+      "dur": 0.071
+    },
+    {
+      "text": "verla",
+      "start": 38.302,
+      "dur": 0.472
+    },
+    {
+      "text": "Contradecir",
+      "start": 38.944,
+      "dur": 0.613
+    },
+    {
+      "text": "al",
+      "start": 39.569,
+      "dur": 0.083
+    },
+    {
+      "text": "grupo",
+      "start": 39.663,
+      "dur": 0.271,
+      "highlight": "cyan"
+    },
+    {
+      "text": "enciende",
+      "start": 39.946,
+      "dur": 0.413
+    },
+    {
+      "text": "tu",
+      "start": 40.371,
+      "dur": 0.118
+    },
+    {
+      "text": "amígdala",
+      "start": 40.501,
+      "dur": 0.401,
+      "highlight": "red"
+    },
+    {
+      "text": "como",
+      "start": 40.913,
+      "dur": 0.212
+    },
+    {
+      "text": "si",
+      "start": 41.137,
+      "dur": 0.118
+    },
+    {
+      "text": "corrieras",
+      "start": 41.267,
+      "dur": 0.448
+    },
+    {
+      "text": "peligro",
+      "start": 41.727,
+      "dur": 0.354,
+      "highlight": "red"
+    },
+    {
+      "text": "real",
+      "start": 42.093,
+      "dur": 0.448
+    },
+    {
+      "text": "Hoy",
+      "start": 42.711,
+      "dur": 0.283
+    },
+    {
+      "text": "esa",
+      "start": 43.006,
+      "dur": 0.189
+    },
+    {
+      "text": "misma",
+      "start": 43.206,
+      "dur": 0.295
+    },
+    {
+      "text": "trampa",
+      "start": 43.513,
+      "dur": 0.33,
+      "highlight": "red"
+    },
+    {
+      "text": "ocurre",
+      "start": 43.855,
+      "dur": 0.318
+    },
+    {
+      "text": "en",
+      "start": 44.185,
+      "dur": 0.106
+    },
+    {
+      "text": "reuniones",
+      "start": 44.303,
+      "dur": 0.542,
+      "highlight": "amber"
+    },
+    {
+      "text": "y",
+      "start": 44.857,
+      "dur": 0.047
+    },
+    {
+      "text": "en",
+      "start": 44.916,
+      "dur": 0.059
+    },
+    {
+      "text": "los",
+      "start": 44.987,
+      "dur": 0.141
+    },
+    {
+      "text": "comentarios",
+      "start": 45.14,
+      "dur": 0.542
+    },
+    {
+      "text": "virales",
+      "start": 45.694,
+      "dur": 0.625,
+      "highlight": "amber"
+    },
+    {
+      "text": "La",
+      "start": 46.489,
+      "dur": 0.236
+    },
+    {
+      "text": "próxima",
+      "start": 46.737,
+      "dur": 0.401
+    },
+    {
+      "text": "vez",
+      "start": 47.149,
+      "dur": 0.248
+    },
+    {
+      "text": "decide",
+      "start": 47.645,
+      "dur": 0.33,
+      "highlight": "cyan"
+    },
+    {
+      "text": "en",
+      "start": 47.987,
+      "dur": 0.094
+    },
+    {
+      "text": "silencio",
+      "start": 48.093,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "antes",
+      "start": 48.541,
+      "dur": 0.248
+    },
+    {
+      "text": "de",
+      "start": 48.8,
+      "dur": 0.047
+    },
+    {
+      "text": "escuchar",
+      "start": 48.859,
+      "dur": 0.389
+    },
+    {
+      "text": "a",
+      "start": 49.26,
+      "dur": 0.024
+    },
+    {
+      "text": "la",
+      "start": 49.296,
+      "dur": 0.083
+    },
+    {
+      "text": "multitud",
+      "start": 49.39,
+      "dur": 0.519,
+      "highlight": "red"
+    },
+    {
+      "text": "El",
+      "start": 50.079,
+      "dur": 0.2
+    },
+    {
+      "text": "expediente",
+      "start": 50.291,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "completo",
+      "start": 50.81,
+      "dur": 0.436,
+      "highlight": "cyan"
+    },
+    {
+      "text": "está",
+      "start": 51.258,
+      "dur": 0.2
+    },
+    {
+      "text": "abajo",
+      "start": 51.471,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "y",
+      "start": 52.187,
+      "dur": 0.177
+    },
+    {
+      "text": "así",
+      "start": 52.376,
+      "dur": 0.2
+    },
+    {
+      "text": "descubres",
+      "start": 52.588,
+      "dur": 0.495,
+      "highlight": "cyan"
+    },
+    {
+      "text": "en",
+      "start": 53.095,
+      "dur": 0.094
+    },
+    {
+      "text": "segundos",
+      "start": 53.201,
+      "dur": 0.436,
+      "highlight": "amber"
+    }
+  ]
+}
