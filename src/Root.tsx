@@ -225,6 +225,137 @@ export const RemotionRoot: React.FC = () => {
             imageStaticPath: "renders/fb004/fb004_raw_asch1951.jpg",
           }}
         />
+
+        {/* FB-005: Carrusel 4:5 (6 laminas hiperrealistas Noir — Conformidad Social / Asch 1951) */}
+        <Still
+          id="FB005-01-Portada"
+          component={FacebookCarouselSlide}
+          width={1080}
+          height={1350}
+          defaultProps={{
+            slideNumber: 1,
+            totalSlides: 6,
+            badgeText: "EXPEDIENTE #02 · PSICOLOGÍA SOCIAL",
+            accent: "amber",
+            headlineTop: "5 SEÑALES DE QUE ESTÁS CEDIENDO A LA",
+            headlineHighlight: "CONFORMIDAD SOCIAL SIN DARTE CUENTA",
+            bodyText:
+              "En 1951 Solomon Asch probó que el 75% niega lo evidente para no quedar solo en una sala. Hoy no hace falta un laboratorio: ocurre a diario.",
+            footerCtaText: "Desliza para detectar las 5 señales invisibles →",
+            isCover: true,
+            imageStaticPath: "renders/fb005/fb005_raw_01.jpg",
+            imageObjectPosition: "50% 35%",
+          }}
+        />
+        <Still
+          id="FB005-02-Senal01-Autoeditar"
+          component={FacebookCarouselSlide}
+          width={1080}
+          height={1350}
+          defaultProps={{
+            slideNumber: 2,
+            totalSlides: 6,
+            badgeText: "SEÑAL 01 / 05 · AUTOCENSURA PREVENTIVA",
+            accent: "cyan",
+            headlineTop: "SUAVIZAS TU OPINIÓN",
+            headlineHighlight: "ANTES DE TERMINAR LA FRASE",
+            bodyText:
+              "Empiezas con un punto válido, notas dos cejas levantadas en la mesa y al instante añades: «aunque bueno, quizá exagero». Editas tu verdad en vivo.",
+            workExampleLabel: "EN TU DÍA A DÍA",
+            workExampleText:
+              "Retirar un argumento sólido en una reunión o cena apenas percibes el primer silencio incómodo.",
+            footerCtaText: "Señal 02: el instante en que escaneas al grupo →",
+            imageStaticPath: "renders/fb005/fb005_raw_02.jpg",
+            imageObjectPosition: "50% 30%",
+          }}
+        />
+        <Still
+          id="FB005-03-Senal02-MirarAlGrupo"
+          component={FacebookCarouselSlide}
+          width={1080}
+          height={1350}
+          defaultProps={{
+            slideNumber: 3,
+            totalSlides: 6,
+            badgeText: "SEÑAL 02 / 05 · INFLUENCIA INFORMATIVA",
+            accent: "amber",
+            headlineTop: "BUSCAS REACCIONES AJENAS",
+            headlineHighlight: "ANTES DE DECIDIR QUÉ OPINAS",
+            bodyText:
+              "Antes de votar, reírte o aprobar algo, miras los rostros cercanos. Tu cerebro confunde «todos coinciden» con «tienen razón», incluso ante un error obvio.",
+            workExampleLabel: "EN TU DÍA A DÍA",
+            workExampleText:
+              "Esperar a ver qué responden los primeros tres en el chat de trabajo antes de escribir tu propia postura.",
+            footerCtaText: "Señal 03: por qué dices «sí» pensando «no» →",
+            imageStaticPath: "renders/fb005/fb005_raw_03.jpg",
+            imageObjectPosition: "50% 25%",
+          }}
+        />
+        <Still
+          id="FB005-04-Senal03-AsentirEnSilencio"
+          component={FacebookCarouselSlide}
+          width={1080}
+          height={1350}
+          defaultProps={{
+            slideNumber: 4,
+            totalSlides: 6,
+            badgeText: "SEÑAL 03 / 05 · INFLUENCIA NORMATIVA",
+            accent: "red",
+            headlineTop: "ASIENTES EN SILENCIO",
+            headlineHighlight: "PARA NO SER «EL INCÓMODO»",
+            bodyText:
+              "En las entrevistas de Asch, la mayoría sabía que el grupo mentía… pero cedió por miedo al rechazo. La amígdala procesa la exclusión como dolor físico real.",
+            workExampleLabel: "EN TU DÍA A DÍA",
+            workExampleText:
+              "Aprobar una mala idea en sala y desahogarte diez minutos después en el pasillo: «yo sabía que saldría mal».",
+            footerCtaText: "Señal 04: cuando la presión altera hasta tus ojos →",
+            imageStaticPath: "renders/fb005/fb005_raw_04.jpg",
+            imageObjectPosition: "50% 28%",
+          }}
+        />
+        <Still
+          id="FB005-05-Senal04-DudarDeTusOjos"
+          component={FacebookCarouselSlide}
+          width={1080}
+          height={1350}
+          defaultProps={{
+            slideNumber: 5,
+            totalSlides: 6,
+            badgeText: "SEÑAL 04 / 05 · DISTORSIÓN PERCEPTIVA",
+            accent: "cyan",
+            headlineTop: "EMPIEZAS A DUDAR",
+            headlineHighlight: "DE LO QUE VISTE CON TUS OJOS",
+            bodyText:
+              "Escáneres fMRI demostraron que la unanimidad del grupo no solo cambia lo que dices: activa áreas visuales para convencerte de que tú te equivocaste.",
+            workExampleLabel: "EN TU DÍA A DÍA",
+            workExampleText:
+              "Releer un mensaje evidente tres veces porque todo el grupo insiste en que «lo interpretaste mal».",
+            footerCtaText: "Señal 05 y el antídoto de Asch para romper el muro →",
+            imageStaticPath: "renders/fb005/fb005_raw_05.jpg",
+            imageObjectPosition: "50% 35%",
+          }}
+        />
+        <Still
+          id="FB005-06-Senal05-EsperarAliado"
+          component={FacebookCarouselSlide}
+          width={1080}
+          height={1350}
+          defaultProps={{
+            slideNumber: 6,
+            totalSlides: 6,
+            badgeText: "SEÑAL 05 / 05 · EL EFECTO DEL PRIMER ALIADO",
+            accent: "emerald",
+            headlineTop: "ESPERAS A QUE OTRO",
+            headlineHighlight: "ROMPA EL SILENCIO PRIMERO",
+            bodyText:
+              "Casi todos piensan lo mismo que tú, pero nadie habla primero. Asch probó que basta UNA sola voz distinta para desplomar la presión social del 37% al 5.5%.",
+            footerCtaText:
+              "💬 Con total honestidad: ¿en cuál de estas 5 señales te has sorprendido cayendo últimamente? Te leo 👇 (Documental de Asch en el 1er comentario)",
+            isFinalDebate: true,
+            imageStaticPath: "renders/fb005/fb005_raw_06.jpg",
+            imageObjectPosition: "50% 30%",
+          }}
+        />
       </Folder>
 
       <Folder name="02-Shorts-3D-Blender">

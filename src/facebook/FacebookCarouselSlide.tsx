@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { PSICO_BRAND } from "../branding/ChannelBranding";
 
-export type AccentKind = "amber" | "cyan" | "red";
+export type AccentKind = "amber" | "cyan" | "red" | "emerald";
 
 export type FacebookCarouselSlideProps = {
   slideNumber: number;
@@ -18,12 +18,14 @@ export type FacebookCarouselSlideProps = {
   isCover?: boolean;
   isFinalDebate?: boolean;
   imageStaticPath: string;
+  imageObjectPosition?: string;
 };
 
 const ACCENT_COLORS: Record<AccentKind, string> = {
   amber: PSICO_BRAND.accentAmber,
   cyan: PSICO_BRAND.accentCyan,
   red: PSICO_BRAND.accentRed,
+  emerald: "#10B981",
 };
 
 /**
@@ -44,6 +46,7 @@ export const FacebookCarouselSlide: React.FC<FacebookCarouselSlideProps> = ({
   isCover = false,
   isFinalDebate = false,
   imageStaticPath,
+  imageObjectPosition = "50% 50%",
 }) => {
   const accentColor = ACCENT_COLORS[accent];
 
@@ -62,6 +65,7 @@ export const FacebookCarouselSlide: React.FC<FacebookCarouselSlideProps> = ({
           width: "100%",
           height: "100%",
           objectFit: "cover",
+          objectPosition: imageObjectPosition,
           filter: "contrast(1.06) saturate(1.04)",
         }}
       />
