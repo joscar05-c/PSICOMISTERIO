@@ -1,0 +1,1317 @@
+{
+  "code": "S-007",
+  "title": "El número mágico de personas que necesita un grupo para doblegar tu criterio",
+  "seamlessLoop": true,
+  "loopSeam": "...y nunca olvidarás por qué -> El número mágico de personas que rompe tu criterio no es diez.",
+  "voice": {
+    "name": "es-ES-AlvaroNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz"
+  },
+  "fps": 30,
+  "blenderFps": 24,
+  "totalDurSec": 54.719,
+  "totalFrames30": 1642,
+  "audio": {
+    "narration": "audio/s007/narration_master.wav",
+    "bgm": "audio/s007/bgm_dark_ambient.wav",
+    "bgmVolume": 0.12
+  },
+  "shots": [
+    {
+      "id": "01_hook_numero_magico_open",
+      "act": 1,
+      "text": "El número mágico de personas que rompe tu criterio no es diez.",
+      "startSec": 0,
+      "endSec": 3.268,
+      "durSec": 3.268,
+      "blenderFrames24": 81,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 98,
+      "videoStaticPath": "renders/s007/01_hook_numero_magico_open.mp4",
+      "hudTag": "EXPEDIENTE #02 · ASCH 1951",
+      "hudMetric": {
+        "label": "PUNTO DE QUIEBRE",
+        "value": "NO SON 10",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/sub_boom.wav",
+          "triggerSec": 0,
+          "triggerFrame30": 0,
+          "volume": 0.5
+        },
+        {
+          "file": "audio/s007/sfx/ding_clinical.wav",
+          "triggerSec": 0.24,
+          "triggerFrame30": 7,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "02_asch_escala_1_a_15",
+      "act": 1,
+      "text": "Solomon Asch probó desde un solo actor hasta quince en la sala.",
+      "startSec": 3.268,
+      "endSec": 6.374,
+      "durSec": 3.106,
+      "blenderFrames24": 77,
+      "remotionStartFrame": 98,
+      "remotionDurFrames": 93,
+      "videoStaticPath": "renders/s007/02_asch_escala_1_a_15.mp4",
+      "hudTag": "VARIABLE · TAMAÑO DEL GRUPO",
+      "hudMetric": {
+        "label": "RANGO PROBADO",
+        "value": "1 → 15 ACTORES",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/whoosh_dark.wav",
+          "triggerSec": 3.268,
+          "triggerFrame30": 98,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "03_un_actor_3pct",
+      "act": 1,
+      "text": "Frente a un solo actor mintiendo, casi nadie cedió: apenas tres por ciento.",
+      "startSec": 6.374,
+      "endSec": 10.848,
+      "durSec": 4.474,
+      "blenderFrames24": 110,
+      "remotionStartFrame": 191,
+      "remotionDurFrames": 134,
+      "videoStaticPath": "renders/s007/03_un_actor_3pct.mp4",
+      "hudTag": "1 CÓMPLICE VS TÚ",
+      "hudMetric": {
+        "label": "CONFORMIDAD",
+        "value": "3%",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/switch_click.wav",
+          "triggerSec": 6.574,
+          "triggerFrame30": 197,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "04_dos_actores_13pct",
+      "act": 1,
+      "text": "Con dos personas de acuerdo en la mentira, la presión saltó al trece por ciento.",
+      "startSec": 10.848,
+      "endSec": 15.122,
+      "durSec": 4.274,
+      "blenderFrames24": 105,
+      "remotionStartFrame": 325,
+      "remotionDurFrames": 129,
+      "videoStaticPath": "renders/s007/04_dos_actores_13pct.mp4",
+      "hudTag": "2 CÓMPLICES UNÁNIMES",
+      "hudMetric": {
+        "label": "CONFORMIDAD",
+        "value": "13%",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/switch_click.wav",
+          "triggerSec": 11.028,
+          "triggerFrame30": 331,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "05_tres_actores_32pct",
+      "act": 1,
+      "text": "Pero al entrar la tercera persona, la conformidad explotó al treinta y dos por ciento.",
+      "startSec": 15.122,
+      "endSec": 19.665,
+      "durSec": 4.543,
+      "blenderFrames24": 112,
+      "remotionStartFrame": 454,
+      "remotionDurFrames": 136,
+      "videoStaticPath": "renders/s007/05_tres_actores_32pct.mp4",
+      "hudTag": "EL NÚMERO MÁGICO · 3",
+      "hudMetric": {
+        "label": "EXPLOSIÓN",
+        "value": "3 = 32%",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/sub_boom.wav",
+          "triggerSec": 15.262,
+          "triggerFrame30": 458,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "06_meseta_4_a_15",
+      "act": 2,
+      "text": "Lo más brutal: con cuatro, ocho o quince actores casi no subió más.",
+      "startSec": 19.665,
+      "endSec": 23.844,
+      "durSec": 4.179,
+      "blenderFrames24": 103,
+      "remotionStartFrame": 590,
+      "remotionDurFrames": 125,
+      "videoStaticPath": "renders/s007/06_meseta_4_a_15.mp4",
+      "hudTag": "EFECTO MESETA",
+      "hudMetric": {
+        "label": "TECHO MENTAL",
+        "value": "3 → 15 IGUAL",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/ding_clinical.wav",
+          "triggerSec": 19.805,
+          "triggerFrame30": 594,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "07_tres_voces_bastan",
+      "act": 2,
+      "text": "Tu cerebro no necesita un estadio entero; tres voces unánimes bastan.",
+      "startSec": 23.844,
+      "endSec": 27.752,
+      "durSec": 3.908,
+      "blenderFrames24": 96,
+      "remotionStartFrame": 715,
+      "remotionDurFrames": 118,
+      "videoStaticPath": "renders/s007/07_tres_voces_bastan.mp4",
+      "hudTag": "UMBRAL PSICOLÓGICO",
+      "hudMetric": {
+        "label": "MÍNIMO LETAL",
+        "value": "3 VOCES",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/heartbeat.wav",
+          "triggerSec": 23.964,
+          "triggerFrame30": 719,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "08_uno_error_dos_azar",
+      "act": 2,
+      "text": "¿Por qué tres? Porque una voz parece error y dos parecen casualidad.",
+      "startSec": 27.752,
+      "endSec": 32.141,
+      "durSec": 4.389,
+      "blenderFrames24": 108,
+      "remotionStartFrame": 833,
+      "remotionDurFrames": 131,
+      "videoStaticPath": "renders/s007/08_uno_error_dos_azar.mp4",
+      "hudTag": "LÓGICA DEL CEREBRO",
+      "hudMetric": {
+        "label": "1 ERROR · 2 AZAR",
+        "value": "3 = PATRÓN",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/whoosh_dark.wav",
+          "triggerSec": 27.752,
+          "triggerFrame30": 833,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "09_senal_consenso_tribal",
+      "act": 2,
+      "text": "Pero tres personas diciendo lo mismo encienden tu alarma de consenso tribal.",
+      "startSec": 32.141,
+      "endSec": 35.978,
+      "durSec": 3.837,
+      "blenderFrames24": 95,
+      "remotionStartFrame": 964,
+      "remotionDurFrames": 115,
+      "videoStaticPath": "renders/s007/09_senal_consenso_tribal.mp4",
+      "hudTag": "CIRCUITO ANCESTRAL",
+      "hudMetric": {
+        "label": "ACTIVA",
+        "value": "CONSENSO TRIBAL",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/sub_boom.wav",
+          "triggerSec": 32.261,
+          "triggerFrame30": 968,
+          "volume": 0.52
+        },
+        {
+          "file": "audio/s007/sfx/electrical_hum.wav",
+          "triggerSec": 32.391,
+          "triggerFrame30": 972,
+          "volume": 0.22
+        }
+      ]
+    },
+    {
+      "id": "10_dudar_ojos_antes_grupo",
+      "act": 2,
+      "text": "Y tu mente prefiere dudar de tus ojos antes que quedar aislada.",
+      "startSec": 35.978,
+      "endSec": 39.249,
+      "durSec": 3.271,
+      "blenderFrames24": 81,
+      "remotionStartFrame": 1079,
+      "remotionDurFrames": 98,
+      "videoStaticPath": "renders/s007/10_dudar_ojos_antes_grupo.mp4",
+      "hudTag": "AMÍGDALA ACTIVA",
+      "hudMetric": {
+        "label": "PRIORIDAD",
+        "value": "TRIBU > VERDAD",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/heartbeat.wav",
+          "triggerSec": 36.128,
+          "triggerFrame30": 1084,
+          "volume": 0.54
+        }
+      ]
+    },
+    {
+      "id": "11_tres_comentarios_redes",
+      "act": 3,
+      "text": "Por eso bastan tres comentarios iguales en redes para arrastrar a miles.",
+      "startSec": 39.249,
+      "endSec": 43.157,
+      "durSec": 3.908,
+      "blenderFrames24": 96,
+      "remotionStartFrame": 1177,
+      "remotionDurFrames": 118,
+      "videoStaticPath": "renders/s007/11_tres_comentarios_redes.mp4",
+      "hudTag": "HOY EN REDES",
+      "hudMetric": {
+        "label": "EFECTO CASCADA",
+        "value": "3 → MILES",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/whoosh_dark.wav",
+          "triggerSec": 39.249,
+          "triggerFrame30": 1177,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "12_tres_colegas_reunion",
+      "act": 3,
+      "text": "O tres colegas asintiendo en una junta para callar tu mejor idea.",
+      "startSec": 43.157,
+      "endSec": 46.675,
+      "durSec": 3.518,
+      "blenderFrames24": 87,
+      "remotionStartFrame": 1295,
+      "remotionDurFrames": 105,
+      "videoStaticPath": "renders/s007/12_tres_colegas_reunion.mp4",
+      "hudTag": "EN TU TRABAJO",
+      "hudMetric": {
+        "label": "GROUPTHINK",
+        "value": "3 ASINTIENDO",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/heartbeat.wav",
+          "triggerSec": 43.277,
+          "triggerFrame30": 1298,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "13_pausa_volumen_no_verdad",
+      "act": 3,
+      "text": "Cuando escuches tres voces idénticas, pausa: el volumen nunca garantiza la verdad.",
+      "startSec": 46.675,
+      "endSec": 51.338,
+      "durSec": 4.663,
+      "blenderFrames24": 114,
+      "remotionStartFrame": 1400,
+      "remotionDurFrames": 140,
+      "videoStaticPath": "renders/s007/13_pausa_volumen_no_verdad.mp4",
+      "hudTag": "ANTÍDOTO MENTAL",
+      "hudMetric": {
+        "label": "REGLA",
+        "value": "VOLUMEN ≠ VERDAD",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/ding_clinical.wav",
+          "triggerSec": 46.795,
+          "triggerFrame30": 1404,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "14_cierre_loop_close",
+      "act": 3,
+      "text": "El expediente completo está abajo, y nunca olvidarás por qué",
+      "startSec": 51.338,
+      "endSec": 54.719,
+      "durSec": 3.381,
+      "blenderFrames24": 84,
+      "remotionStartFrame": 1540,
+      "remotionDurFrames": 102,
+      "videoStaticPath": "renders/s007/14_cierre_loop_close.mp4",
+      "hudTag": "EXPEDIENTE #02 COMPLETO",
+      "hudMetric": {
+        "label": "VER DOCUMENTAL",
+        "value": "VIDEO ABAJO ↓",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s007/sfx/whoosh_dark.wav",
+          "triggerSec": 51.338,
+          "triggerFrame30": 1540,
+          "volume": 0.36
+        },
+        {
+          "file": "audio/s007/sfx/ding_clinical.wav",
+          "triggerSec": 51.658,
+          "triggerFrame30": 1550,
+          "volume": 0.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "El",
+      "start": 0.01,
+      "dur": 0.189
+    },
+    {
+      "text": "número",
+      "start": 0.21,
+      "dur": 0.271,
+      "highlight": "amber"
+    },
+    {
+      "text": "mágico",
+      "start": 0.493,
+      "dur": 0.354,
+      "highlight": "amber"
+    },
+    {
+      "text": "de",
+      "start": 0.859,
+      "dur": 0.094
+    },
+    {
+      "text": "personas",
+      "start": 0.965,
+      "dur": 0.448
+    },
+    {
+      "text": "que",
+      "start": 1.425,
+      "dur": 0.094
+    },
+    {
+      "text": "rompe",
+      "start": 1.531,
+      "dur": 0.295,
+      "highlight": "red"
+    },
+    {
+      "text": "tu",
+      "start": 1.837,
+      "dur": 0.106
+    },
+    {
+      "text": "criterio",
+      "start": 1.955,
+      "dur": 0.425,
+      "highlight": "cyan"
+    },
+    {
+      "text": "no",
+      "start": 2.392,
+      "dur": 0.2
+    },
+    {
+      "text": "es",
+      "start": 2.604,
+      "dur": 0.106
+    },
+    {
+      "text": "diez",
+      "start": 2.722,
+      "dur": 0.401,
+      "highlight": "amber"
+    },
+    {
+      "text": "Solomon",
+      "start": 3.293,
+      "dur": 0.483
+    },
+    {
+      "text": "Asch",
+      "start": 3.788,
+      "dur": 0.165,
+      "highlight": "cyan"
+    },
+    {
+      "text": "probó",
+      "start": 3.965,
+      "dur": 0.236
+    },
+    {
+      "text": "desde",
+      "start": 4.212,
+      "dur": 0.236
+    },
+    {
+      "text": "un",
+      "start": 4.46,
+      "dur": 0.13
+    },
+    {
+      "text": "solo",
+      "start": 4.602,
+      "dur": 0.212
+    },
+    {
+      "text": "actor",
+      "start": 4.826,
+      "dur": 0.259,
+      "highlight": "cyan"
+    },
+    {
+      "text": "hasta",
+      "start": 5.097,
+      "dur": 0.189
+    },
+    {
+      "text": "quince",
+      "start": 5.297,
+      "dur": 0.283,
+      "highlight": "red"
+    },
+    {
+      "text": "en",
+      "start": 5.592,
+      "dur": 0.059
+    },
+    {
+      "text": "la",
+      "start": 5.663,
+      "dur": 0.094
+    },
+    {
+      "text": "sala",
+      "start": 5.769,
+      "dur": 0.46
+    },
+    {
+      "text": "Frente",
+      "start": 6.399,
+      "dur": 0.401
+    },
+    {
+      "text": "a",
+      "start": 6.812,
+      "dur": 0.024
+    },
+    {
+      "text": "un",
+      "start": 6.847,
+      "dur": 0.141
+    },
+    {
+      "text": "solo",
+      "start": 7,
+      "dur": 0.224
+    },
+    {
+      "text": "actor",
+      "start": 7.236,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "mintiendo",
+      "start": 7.531,
+      "dur": 0.554
+    },
+    {
+      "text": "casi",
+      "start": 8.309,
+      "dur": 0.271
+    },
+    {
+      "text": "nadie",
+      "start": 8.592,
+      "dur": 0.248
+    },
+    {
+      "text": "cedió",
+      "start": 8.852,
+      "dur": 0.354
+    },
+    {
+      "text": "apenas",
+      "start": 9.394,
+      "dur": 0.377
+    },
+    {
+      "text": "tres",
+      "start": 9.783,
+      "dur": 0.224,
+      "highlight": "amber"
+    },
+    {
+      "text": "por",
+      "start": 10.019,
+      "dur": 0.165
+    },
+    {
+      "text": "ciento",
+      "start": 10.196,
+      "dur": 0.507
+    },
+    {
+      "text": "Con",
+      "start": 10.873,
+      "dur": 0.248
+    },
+    {
+      "text": "dos",
+      "start": 11.132,
+      "dur": 0.165
+    },
+    {
+      "text": "personas",
+      "start": 11.309,
+      "dur": 0.401
+    },
+    {
+      "text": "de",
+      "start": 11.722,
+      "dur": 0.047
+    },
+    {
+      "text": "acuerdo",
+      "start": 11.781,
+      "dur": 0.318
+    },
+    {
+      "text": "en",
+      "start": 12.111,
+      "dur": 0.059
+    },
+    {
+      "text": "la",
+      "start": 12.182,
+      "dur": 0.083
+    },
+    {
+      "text": "mentira",
+      "start": 12.276,
+      "dur": 0.448,
+      "highlight": "red"
+    },
+    {
+      "text": "la",
+      "start": 13.019,
+      "dur": 0.094
+    },
+    {
+      "text": "presión",
+      "start": 13.125,
+      "dur": 0.377
+    },
+    {
+      "text": "saltó",
+      "start": 13.514,
+      "dur": 0.318
+    },
+    {
+      "text": "al",
+      "start": 13.845,
+      "dur": 0.106
+    },
+    {
+      "text": "trece",
+      "start": 13.963,
+      "dur": 0.259,
+      "highlight": "amber"
+    },
+    {
+      "text": "por",
+      "start": 14.234,
+      "dur": 0.153
+    },
+    {
+      "text": "ciento",
+      "start": 14.399,
+      "dur": 0.578
+    },
+    {
+      "text": "Pero",
+      "start": 15.147,
+      "dur": 0.248
+    },
+    {
+      "text": "al",
+      "start": 15.406,
+      "dur": 0.071
+    },
+    {
+      "text": "entrar",
+      "start": 15.489,
+      "dur": 0.283
+    },
+    {
+      "text": "la",
+      "start": 15.783,
+      "dur": 0.094
+    },
+    {
+      "text": "tercera",
+      "start": 15.89,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "persona",
+      "start": 16.279,
+      "dur": 0.436
+    },
+    {
+      "text": "la",
+      "start": 16.974,
+      "dur": 0.083
+    },
+    {
+      "text": "conformidad",
+      "start": 17.069,
+      "dur": 0.601
+    },
+    {
+      "text": "explotó",
+      "start": 17.682,
+      "dur": 0.448,
+      "highlight": "red"
+    },
+    {
+      "text": "al",
+      "start": 18.142,
+      "dur": 0.106
+    },
+    {
+      "text": "treinta",
+      "start": 18.26,
+      "dur": 0.271,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 18.543,
+      "dur": 0.047
+    },
+    {
+      "text": "dos",
+      "start": 18.602,
+      "dur": 0.2
+    },
+    {
+      "text": "por",
+      "start": 18.814,
+      "dur": 0.165
+    },
+    {
+      "text": "ciento",
+      "start": 18.991,
+      "dur": 0.519
+    },
+    {
+      "text": "Lo",
+      "start": 19.69,
+      "dur": 0.212
+    },
+    {
+      "text": "más",
+      "start": 19.914,
+      "dur": 0.177
+    },
+    {
+      "text": "brutal",
+      "start": 20.102,
+      "dur": 0.413,
+      "highlight": "red"
+    },
+    {
+      "text": "con",
+      "start": 20.716,
+      "dur": 0.177
+    },
+    {
+      "text": "cuatro",
+      "start": 20.904,
+      "dur": 0.377
+    },
+    {
+      "text": "ocho",
+      "start": 21.541,
+      "dur": 0.236
+    },
+    {
+      "text": "o",
+      "start": 21.789,
+      "dur": 0.047
+    },
+    {
+      "text": "quince",
+      "start": 21.848,
+      "dur": 0.295,
+      "highlight": "red"
+    },
+    {
+      "text": "actores",
+      "start": 22.154,
+      "dur": 0.401
+    },
+    {
+      "text": "casi",
+      "start": 22.567,
+      "dur": 0.259
+    },
+    {
+      "text": "no",
+      "start": 22.838,
+      "dur": 0.13
+    },
+    {
+      "text": "subió",
+      "start": 22.98,
+      "dur": 0.283
+    },
+    {
+      "text": "más",
+      "start": 23.274,
+      "dur": 0.425
+    },
+    {
+      "text": "Tu",
+      "start": 23.869,
+      "dur": 0.2
+    },
+    {
+      "text": "cerebro",
+      "start": 24.081,
+      "dur": 0.354,
+      "highlight": "cyan"
+    },
+    {
+      "text": "no",
+      "start": 24.447,
+      "dur": 0.106
+    },
+    {
+      "text": "necesita",
+      "start": 24.565,
+      "dur": 0.472
+    },
+    {
+      "text": "un",
+      "start": 25.048,
+      "dur": 0.106
+    },
+    {
+      "text": "estadio",
+      "start": 25.166,
+      "dur": 0.342
+    },
+    {
+      "text": "entero",
+      "start": 25.52,
+      "dur": 0.401
+    },
+    {
+      "text": "tres",
+      "start": 26.121,
+      "dur": 0.212,
+      "highlight": "amber"
+    },
+    {
+      "text": "voces",
+      "start": 26.345,
+      "dur": 0.318,
+      "highlight": "amber"
+    },
+    {
+      "text": "unánimes",
+      "start": 26.676,
+      "dur": 0.413
+    },
+    {
+      "text": "bastan",
+      "start": 27.1,
+      "dur": 0.507
+    },
+    {
+      "text": "Por",
+      "start": 27.777,
+      "dur": 0.212
+    },
+    {
+      "text": "qué",
+      "start": 28.001,
+      "dur": 0.106,
+      "highlight": "amber"
+    },
+    {
+      "text": "tres",
+      "start": 28.119,
+      "dur": 0.425,
+      "highlight": "amber"
+    },
+    {
+      "text": "Porque",
+      "start": 29.354,
+      "dur": 0.33
+    },
+    {
+      "text": "una",
+      "start": 29.696,
+      "dur": 0.13
+    },
+    {
+      "text": "voz",
+      "start": 29.838,
+      "dur": 0.224
+    },
+    {
+      "text": "parece",
+      "start": 30.074,
+      "dur": 0.318
+    },
+    {
+      "text": "error",
+      "start": 30.404,
+      "dur": 0.295,
+      "highlight": "cyan"
+    },
+    {
+      "text": "y",
+      "start": 30.711,
+      "dur": 0.035
+    },
+    {
+      "text": "dos",
+      "start": 30.758,
+      "dur": 0.212
+    },
+    {
+      "text": "parecen",
+      "start": 30.982,
+      "dur": 0.377
+    },
+    {
+      "text": "casualidad",
+      "start": 31.371,
+      "dur": 0.625,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Pero",
+      "start": 32.166,
+      "dur": 0.259
+    },
+    {
+      "text": "tres",
+      "start": 32.437,
+      "dur": 0.212,
+      "highlight": "amber"
+    },
+    {
+      "text": "personas",
+      "start": 32.661,
+      "dur": 0.436
+    },
+    {
+      "text": "diciendo",
+      "start": 33.109,
+      "dur": 0.354
+    },
+    {
+      "text": "lo",
+      "start": 33.475,
+      "dur": 0.094
+    },
+    {
+      "text": "mismo",
+      "start": 33.581,
+      "dur": 0.271
+    },
+    {
+      "text": "encienden",
+      "start": 33.864,
+      "dur": 0.472
+    },
+    {
+      "text": "tu",
+      "start": 34.348,
+      "dur": 0.083
+    },
+    {
+      "text": "alarma",
+      "start": 34.442,
+      "dur": 0.283,
+      "highlight": "red"
+    },
+    {
+      "text": "de",
+      "start": 34.737,
+      "dur": 0.083
+    },
+    {
+      "text": "consenso",
+      "start": 34.831,
+      "dur": 0.483,
+      "highlight": "cyan"
+    },
+    {
+      "text": "tribal",
+      "start": 35.326,
+      "dur": 0.507,
+      "highlight": "red"
+    },
+    {
+      "text": "Y",
+      "start": 36.003,
+      "dur": 0.153
+    },
+    {
+      "text": "tu",
+      "start": 36.168,
+      "dur": 0.118
+    },
+    {
+      "text": "mente",
+      "start": 36.297,
+      "dur": 0.271
+    },
+    {
+      "text": "prefiere",
+      "start": 36.58,
+      "dur": 0.366
+    },
+    {
+      "text": "dudar",
+      "start": 36.958,
+      "dur": 0.271
+    },
+    {
+      "text": "de",
+      "start": 37.241,
+      "dur": 0.094
+    },
+    {
+      "text": "tus",
+      "start": 37.347,
+      "dur": 0.2
+    },
+    {
+      "text": "ojos",
+      "start": 37.559,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "antes",
+      "start": 37.854,
+      "dur": 0.307
+    },
+    {
+      "text": "que",
+      "start": 38.172,
+      "dur": 0.094
+    },
+    {
+      "text": "quedar",
+      "start": 38.279,
+      "dur": 0.224
+    },
+    {
+      "text": "aislada",
+      "start": 38.514,
+      "dur": 0.59,
+      "highlight": "red"
+    },
+    {
+      "text": "Por",
+      "start": 39.274,
+      "dur": 0.2
+    },
+    {
+      "text": "eso",
+      "start": 39.486,
+      "dur": 0.189
+    },
+    {
+      "text": "bastan",
+      "start": 39.687,
+      "dur": 0.389
+    },
+    {
+      "text": "tres",
+      "start": 40.088,
+      "dur": 0.236,
+      "highlight": "amber"
+    },
+    {
+      "text": "comentarios",
+      "start": 40.335,
+      "dur": 0.554,
+      "highlight": "amber"
+    },
+    {
+      "text": "iguales",
+      "start": 40.901,
+      "dur": 0.401
+    },
+    {
+      "text": "en",
+      "start": 41.314,
+      "dur": 0.118
+    },
+    {
+      "text": "redes",
+      "start": 41.444,
+      "dur": 0.33,
+      "highlight": "amber"
+    },
+    {
+      "text": "para",
+      "start": 41.786,
+      "dur": 0.189
+    },
+    {
+      "text": "arrastrar",
+      "start": 41.986,
+      "dur": 0.413
+    },
+    {
+      "text": "a",
+      "start": 42.411,
+      "dur": 0.035
+    },
+    {
+      "text": "miles",
+      "start": 42.458,
+      "dur": 0.554,
+      "highlight": "amber"
+    },
+    {
+      "text": "O",
+      "start": 43.182,
+      "dur": 0.177
+    },
+    {
+      "text": "tres",
+      "start": 43.37,
+      "dur": 0.224,
+      "highlight": "amber"
+    },
+    {
+      "text": "colegas",
+      "start": 43.606,
+      "dur": 0.389
+    },
+    {
+      "text": "asintiendo",
+      "start": 44.007,
+      "dur": 0.542
+    },
+    {
+      "text": "en",
+      "start": 44.561,
+      "dur": 0.083
+    },
+    {
+      "text": "una",
+      "start": 44.656,
+      "dur": 0.153
+    },
+    {
+      "text": "junta",
+      "start": 44.821,
+      "dur": 0.342,
+      "highlight": "amber"
+    },
+    {
+      "text": "para",
+      "start": 45.174,
+      "dur": 0.177
+    },
+    {
+      "text": "callar",
+      "start": 45.363,
+      "dur": 0.295,
+      "highlight": "red"
+    },
+    {
+      "text": "tu",
+      "start": 45.67,
+      "dur": 0.094
+    },
+    {
+      "text": "mejor",
+      "start": 45.776,
+      "dur": 0.307
+    },
+    {
+      "text": "idea",
+      "start": 46.094,
+      "dur": 0.436
+    },
+    {
+      "text": "Cuando",
+      "start": 46.7,
+      "dur": 0.318
+    },
+    {
+      "text": "escuches",
+      "start": 47.03,
+      "dur": 0.413
+    },
+    {
+      "text": "tres",
+      "start": 47.455,
+      "dur": 0.212,
+      "highlight": "amber"
+    },
+    {
+      "text": "voces",
+      "start": 47.679,
+      "dur": 0.307,
+      "highlight": "amber"
+    },
+    {
+      "text": "idénticas",
+      "start": 47.997,
+      "dur": 0.566
+    },
+    {
+      "text": "pausa",
+      "start": 48.799,
+      "dur": 0.425,
+      "highlight": "cyan"
+    },
+    {
+      "text": "el",
+      "start": 49.471,
+      "dur": 0.106
+    },
+    {
+      "text": "volumen",
+      "start": 49.589,
+      "dur": 0.354,
+      "highlight": "cyan"
+    },
+    {
+      "text": "nunca",
+      "start": 49.955,
+      "dur": 0.248
+    },
+    {
+      "text": "garantiza",
+      "start": 50.214,
+      "dur": 0.472
+    },
+    {
+      "text": "la",
+      "start": 50.698,
+      "dur": 0.071
+    },
+    {
+      "text": "verdad",
+      "start": 50.78,
+      "dur": 0.413,
+      "highlight": "cyan"
+    },
+    {
+      "text": "El",
+      "start": 51.363,
+      "dur": 0.2
+    },
+    {
+      "text": "expediente",
+      "start": 51.575,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "completo",
+      "start": 52.094,
+      "dur": 0.436,
+      "highlight": "cyan"
+    },
+    {
+      "text": "está",
+      "start": 52.542,
+      "dur": 0.2
+    },
+    {
+      "text": "abajo",
+      "start": 52.755,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "y",
+      "start": 53.47,
+      "dur": 0.165
+    },
+    {
+      "text": "nunca",
+      "start": 53.647,
+      "dur": 0.259
+    },
+    {
+      "text": "olvidarás",
+      "start": 53.918,
+      "dur": 0.483
+    },
+    {
+      "text": "por",
+      "start": 54.413,
+      "dur": 0.165
+    },
+    {
+      "text": "qué",
+      "start": 54.59,
+      "dur": 0.094,
+      "highlight": "amber"
+    }
+  ]
+}

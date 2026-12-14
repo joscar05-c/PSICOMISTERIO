@@ -1,0 +1,381 @@
+/**
+ * generar_s007_audio.mjs — Produce el paquete completo de audio + manifiesto sincronizado
+ * en BUCLE INFINITO (Seamless Loop) para el Short 3D S-007 (Satelite #2 de L-02):
+ * "El número mágico de personas que necesita un grupo para doblegar tu criterio"
+ *
+ * REGLAS CRITICAS:
+ * 1. Todo se escribe al disco real desde Node.js (ffmpeg siempre via pipe:1 -> fs.writeFileSync).
+ * 2. Bucle narrativo exacto: Beat 14 se sintetiza con continuacion real ("...y nunca olvidarás por qué el número mágico...")
+ *    y se recorta justo tras "qué" via WordBoundary para enlazar en un solo respiro con Beat 01!
+ * 3. BGM Dark Ambient en bucle circular (seamlessLoop: true, 12%, 0% copyright).
+ */
+
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+import { synthesizeToDisk } from "./tts_engine.mjs";
+import {
+  generateDarkAmbientBgm,
+  generateDingClinical,
+  generateElectricalHum,
+  generateHeartbeat,
+  generateSubBoom,
+  generateSwitchClick,
+  generateWhooshDark,
+} from "./sound_designer.mjs";
+
+const ROOT = "C:\\laragon\\www\\PSICOMISTERIO";
+const AUDIO_DIR = path.join(ROOT, "public", "audio", "s007");
+const BEATS_DIR = path.join(AUDIO_DIR, "beats");
+const SFX_DIR = path.join(AUDIO_DIR, "sfx");
+const MANIFEST_PATH = path.join(ROOT, "src", "shorts", "s007", "s007_manifest.json");
+
+for (const d of [AUDIO_DIR, BEATS_DIR, SFX_DIR, path.dirname(MANIFEST_PATH)]) {
+  fs.mkdirSync(d, { recursive: true });
+}
+
+const VOICE = "es-ES-AlvaroNeural";
+const RATE = "+6%";
+const PITCH = "-2Hz";
+
+const BEATS = [
+  {
+    id: "01_hook_numero_magico_open",
+    act: 1,
+    text: "El número mágico de personas que rompe tu criterio no es diez.",
+    hudTag: "EXPEDIENTE #02 · ASCH 1951",
+    hudMetric: { label: "PUNTO DE QUIEBRE", value: "NO SON 10", color: "amber" },
+    sfx: [
+      { file: "sub_boom.wav", offsetSec: 0.0, volume: 0.50 },
+      { file: "ding_clinical.wav", offsetSec: 0.24, volume: 0.34 },
+    ],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "02_asch_escala_1_a_15",
+    act: 1,
+    text: "Solomon Asch probó desde un solo actor hasta quince en la sala.",
+    hudTag: "VARIABLE · TAMAÑO DEL GRUPO",
+    hudMetric: { label: "RANGO PROBADO", value: "1 → 15 ACTORES", color: "cyan" },
+    sfx: [{ file: "whoosh_dark.wav", offsetSec: 0.0, volume: 0.38 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "03_un_actor_3pct",
+    act: 1,
+    text: "Frente a un solo actor mintiendo, casi nadie cedió: apenas tres por ciento.",
+    hudTag: "1 CÓMPLICE VS TÚ",
+    hudMetric: { label: "CONFORMIDAD", value: "3%", color: "cyan" },
+    sfx: [{ file: "switch_click.wav", offsetSec: 0.20, volume: 0.45 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "04_dos_actores_13pct",
+    act: 1,
+    text: "Con dos personas de acuerdo en la mentira, la presión saltó al trece por ciento.",
+    hudTag: "2 CÓMPLICES UNÁNIMES",
+    hudMetric: { label: "CONFORMIDAD", value: "13%", color: "amber" },
+    sfx: [{ file: "switch_click.wav", offsetSec: 0.18, volume: 0.48 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "05_tres_actores_32pct",
+    act: 1,
+    text: "Pero al entrar la tercera persona, la conformidad explotó al treinta y dos por ciento.",
+    hudTag: "EL NÚMERO MÁGICO · 3",
+    hudMetric: { label: "EXPLOSIÓN", value: "3 = 32%", color: "red" },
+    sfx: [{ file: "sub_boom.wav", offsetSec: 0.14, volume: 0.60 }],
+    pauseAfter: 0.09,
+  },
+  {
+    id: "06_meseta_4_a_15",
+    act: 2,
+    text: "Lo más brutal: con cuatro, ocho o quince actores casi no subió más.",
+    hudTag: "EFECTO MESETA",
+    hudMetric: { label: "TECHO MENTAL", value: "3 → 15 IGUAL", color: "red" },
+    sfx: [{ file: "ding_clinical.wav", offsetSec: 0.14, volume: 0.40 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "07_tres_voces_bastan",
+    act: 2,
+    text: "Tu cerebro no necesita un estadio entero; tres voces unánimes bastan.",
+    hudTag: "UMBRAL PSICOLÓGICO",
+    hudMetric: { label: "MÍNIMO LETAL", value: "3 VOCES", color: "amber" },
+    sfx: [{ file: "heartbeat.wav", offsetSec: 0.12, volume: 0.50 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "08_uno_error_dos_azar",
+    act: 2,
+    text: "¿Por qué tres? Porque una voz parece error y dos parecen casualidad.",
+    hudTag: "LÓGICA DEL CEREBRO",
+    hudMetric: { label: "1 ERROR · 2 AZAR", value: "3 = PATRÓN", color: "cyan" },
+    sfx: [{ file: "whoosh_dark.wav", offsetSec: 0.0, volume: 0.40 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "09_senal_consenso_tribal",
+    act: 2,
+    text: "Pero tres personas diciendo lo mismo encienden tu alarma de consenso tribal.",
+    hudTag: "CIRCUITO ANCESTRAL",
+    hudMetric: { label: "ACTIVA", value: "CONSENSO TRIBAL", color: "red" },
+    sfx: [
+      { file: "sub_boom.wav", offsetSec: 0.12, volume: 0.52 },
+      { file: "electrical_hum.wav", offsetSec: 0.25, volume: 0.22 },
+    ],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "10_dudar_ojos_antes_grupo",
+    act: 2,
+    text: "Y tu mente prefiere dudar de tus ojos antes que quedar aislada.",
+    hudTag: "AMÍGDALA ACTIVA",
+    hudMetric: { label: "PRIORIDAD", value: "TRIBU > VERDAD", color: "red" },
+    sfx: [{ file: "heartbeat.wav", offsetSec: 0.15, volume: 0.54 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "11_tres_comentarios_redes",
+    act: 3,
+    text: "Por eso bastan tres comentarios iguales en redes para arrastrar a miles.",
+    hudTag: "HOY EN REDES",
+    hudMetric: { label: "EFECTO CASCADA", value: "3 → MILES", color: "amber" },
+    sfx: [{ file: "whoosh_dark.wav", offsetSec: 0.0, volume: 0.42 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "12_tres_colegas_reunion",
+    act: 3,
+    text: "O tres colegas asintiendo en una junta para callar tu mejor idea.",
+    hudTag: "EN TU TRABAJO",
+    hudMetric: { label: "GROUPTHINK", value: "3 ASINTIENDO", color: "red" },
+    sfx: [{ file: "heartbeat.wav", offsetSec: 0.12, volume: 0.46 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "13_pausa_volumen_no_verdad",
+    act: 3,
+    text: "Cuando escuches tres voces idénticas, pausa: el volumen nunca garantiza la verdad.",
+    hudTag: "ANTÍDOTO MENTAL",
+    hudMetric: { label: "REGLA", value: "VOLUMEN ≠ VERDAD", color: "cyan" },
+    sfx: [{ file: "ding_clinical.wav", offsetSec: 0.12, volume: 0.42 }],
+    pauseAfter: 0.08,
+  },
+  {
+    id: "14_cierre_loop_close",
+    act: 3,
+    text: "El expediente completo está abajo, y nunca olvidarás por qué",
+    ttsOverrideText:
+      "El expediente completo está abajo, y nunca olvidarás por qué el número mágico de personas que rompe tu criterio no es diez.",
+    keepWordCount: 10,
+    hudTag: "EXPEDIENTE #02 COMPLETO",
+    hudMetric: { label: "VER DOCUMENTAL", value: "VIDEO ABAJO ↓", color: "amber" },
+    sfx: [
+      { file: "whoosh_dark.wav", offsetSec: 0.0, volume: 0.36 },
+      { file: "ding_clinical.wav", offsetSec: 0.32, volume: 0.34 },
+    ],
+    pauseAfter: 0.02,
+  },
+];
+
+const RED_WORDS = new Set([
+  "rompe", "mentira", "explotó", "treinta", "brutal", "alarma",
+  "tribal", "aislada", "callar", "quince", "tercera",
+]);
+const AMBER_WORDS = new Set([
+  "número", "mágico", "diez", "trece", "tres", "voces", "comentarios",
+  "redes", "miles", "junta", "expediente", "abajo", "qué",
+]);
+const CYAN_WORDS = new Set([
+  "criterio", "asch", "actor", "cerebro", "error", "casualidad",
+  "pausa", "volumen", "verdad", "completo", "consenso", "ojos",
+]);
+
+function getHighlight(wordText) {
+  const clean = wordText.toLowerCase().replace(/[.,;:!?¿¡"()…«»]/g, "");
+  if (RED_WORDS.has(clean)) return "red";
+  if (AMBER_WORDS.has(clean)) return "amber";
+  if (CYAN_WORDS.has(clean)) return "cyan";
+  return undefined;
+}
+
+function getAudioDurationSec(filePath) {
+  const out = execFileSync(
+    "ffprobe",
+    ["-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", filePath],
+    { encoding: "utf8" }
+  ).trim();
+  return parseFloat(out);
+}
+
+console.log("=== 1/3 Generando locuciones WordBoundary en BUCLE S-007 (es-ES-AlvaroNeural) ===");
+const trimmedPaths = [];
+const shots = [];
+const allWords = [];
+let cursorSec = 0;
+
+for (let idx = 0; idx < BEATS.length; idx++) {
+  const beat = BEATS[idx];
+  const ttsText = beat.ttsOverrideText || beat.text;
+  const rawMp3 = path.join(BEATS_DIR, `${beat.id}_raw.mp3`);
+  const metaJson = path.join(BEATS_DIR, `${beat.id}_raw.json`);
+
+  let res;
+  if (fs.existsSync(rawMp3) && fs.existsSync(metaJson)) {
+    const cached = JSON.parse(fs.readFileSync(metaJson, "utf8"));
+    if (cached.ttsText === ttsText && cached.voice === VOICE && cached.rate === RATE && cached.pitch === PITCH) {
+      res = { words: cached.words };
+    }
+  }
+  if (!res) {
+    res = synthesizeToDisk({
+      text: ttsText,
+      voice: VOICE,
+      rate: RATE,
+      pitch: PITCH,
+      outMp3Path: rawMp3,
+    });
+    fs.writeFileSync(
+      metaJson,
+      JSON.stringify({ ttsText, voice: VOICE, rate: RATE, pitch: PITCH, words: res.words }, null, 2),
+      "utf8"
+    );
+  }
+
+  const rawDur = getAudioDurationSec(rawMp3);
+  const keptWords = beat.keepWordCount ? res.words.slice(0, beat.keepWordCount) : res.words;
+  const firstW = keptWords[0];
+  const lastW = keptWords[keptWords.length - 1];
+
+  const leadPad = idx === 0 ? 0.01 : 0.025;
+  const tailPad = beat.keepWordCount ? 0.015 : 0.065;
+  const trimStart = Math.max(0, firstW.start - leadPad);
+  const trimEnd = Math.min(rawDur, lastW.start + lastW.dur + tailPad);
+
+  const trimmedWav = path.join(BEATS_DIR, `${beat.id}_trim.wav`);
+  const afParts = [
+    `atrim=start=${trimStart.toFixed(4)}:end=${trimEnd.toFixed(4)}`,
+    "asetpts=PTS-STARTPTS",
+  ];
+  if (beat.pauseAfter > 0.005) {
+    afParts.push(`apad=pad_dur=${beat.pauseAfter.toFixed(4)}`);
+  }
+  if (beat.keepWordCount) {
+    const durEst = trimEnd - trimStart;
+    afParts.push(`afade=t=out:st=${Math.max(0, durEst - 0.012).toFixed(4)}:d=0.012`);
+  }
+
+  const trimBuf = execFileSync(
+    "ffmpeg",
+    ["-loglevel", "error", "-i", rawMp3, "-af", afParts.join(","), "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le", "-f", "wav", "pipe:1"],
+    { maxBuffer: 50 * 1024 * 1024 }
+  );
+  fs.writeFileSync(trimmedWav, trimBuf);
+
+  const actualDur = getAudioDurationSec(trimmedWav);
+  const startSec = cursorSec;
+  const endSec = startSec + actualDur;
+
+  const beatWords = keptWords.map((w) => {
+    const start = Number((startSec + (w.start - trimStart)).toFixed(3));
+    const dur = Number(w.dur.toFixed(3));
+    const hl = getHighlight(w.text);
+    const obj = { text: w.text, start, dur };
+    if (hl) obj.highlight = hl;
+    return obj;
+  });
+  allWords.push(...beatWords);
+
+  shots.push({
+    id: beat.id,
+    act: beat.act,
+    text: beat.text,
+    startSec: Number(startSec.toFixed(3)),
+    endSec: Number(endSec.toFixed(3)),
+    durSec: Number(actualDur.toFixed(3)),
+    blenderFrames24: Math.max(24, Math.ceil(actualDur * 24) + 2),
+    remotionStartFrame: Math.round(startSec * 30),
+    remotionDurFrames: Math.round(endSec * 30) - Math.round(startSec * 30),
+    videoStaticPath: `renders/s007/${beat.id}.mp4`,
+    hudTag: beat.hudTag,
+    hudMetric: beat.hudMetric,
+    sfx: beat.sfx.map((s) => ({
+      file: `audio/s007/sfx/${s.file}`,
+      triggerSec: Number((startSec + s.offsetSec).toFixed(3)),
+      triggerFrame30: Math.round((startSec + s.offsetSec) * 30),
+      volume: s.volume,
+    })),
+  });
+
+  trimmedPaths.push(trimmedWav);
+  cursorSec = endSec;
+  console.log(`  OK ${beat.id} -> ${actualDur.toFixed(2)}s (${beatWords.length} palabras, ultima="${beatWords[beatWords.length - 1].text}") [${startSec.toFixed(2)}s..${endSec.toFixed(2)}s]`);
+}
+
+console.log("\n=== 2/3 Ensamblando pista maestra de locucion (disco real via pipe:1) ===");
+const concatListPath = path.join(BEATS_DIR, "concat_list.txt");
+fs.writeFileSync(
+  concatListPath,
+  trimmedPaths.map((p) => `file '${p.replace(/\\/g, "/")}'`).join("\n"),
+  "utf8"
+);
+
+const masterNarrationWav = path.join(AUDIO_DIR, "narration_master.wav");
+const masterBuf = execFileSync(
+  "ffmpeg",
+  [
+    "-loglevel", "error",
+    "-f", "concat",
+    "-safe", "0",
+    "-i", concatListPath,
+    "-af", "highpass=f=75,acompressor=threshold=-16dB:ratio=2.5:attack=8:release=120,loudnorm=I=-15:TP=-1.5:LRA=7",
+    "-ar", "44100",
+    "-ac", "2",
+    "-c:a", "pcm_s16le",
+    "-f", "wav",
+    "pipe:1",
+  ],
+  { maxBuffer: 120 * 1024 * 1024 }
+);
+fs.writeFileSync(masterNarrationWav, masterBuf);
+
+const totalDurSec = getAudioDurationSec(masterNarrationWav);
+const totalFrames30 = Math.round(totalDurSec * 30);
+const lastShot = shots[shots.length - 1];
+lastShot.remotionDurFrames = totalFrames30 - lastShot.remotionStartFrame;
+
+console.log(`  OK narration_master.wav -> ${totalDurSec.toFixed(2)}s (${totalFrames30} frames @ 30fps)`);
+
+console.log("\n=== 3/3 Sintetizando BGM Dark Ambient en BUCLE CIRCULAR (0% copyright) + SFX ===");
+generateDarkAmbientBgm(path.join(AUDIO_DIR, "bgm_dark_ambient.wav"), totalDurSec, { seamlessLoop: true });
+generateSubBoom(path.join(SFX_DIR, "sub_boom.wav"));
+generateSwitchClick(path.join(SFX_DIR, "switch_click.wav"), 1, 0.14);
+generateHeartbeat(path.join(SFX_DIR, "heartbeat.wav"));
+generateWhooshDark(path.join(SFX_DIR, "whoosh_dark.wav"));
+generateElectricalHum(path.join(SFX_DIR, "electrical_hum.wav"), 1.3);
+generateDingClinical(path.join(SFX_DIR, "ding_clinical.wav"));
+console.log("  OK BGM circular (seamlessLoop=true) + 6 SFX generados en disco real");
+
+const manifest = {
+  code: "S-007",
+  title: "El número mágico de personas que necesita un grupo para doblegar tu criterio",
+  seamlessLoop: true,
+  loopSeam: "...y nunca olvidarás por qué -> El número mágico de personas que rompe tu criterio no es diez.",
+  voice: { name: VOICE, rate: RATE, pitch: PITCH },
+  fps: 30,
+  blenderFps: 24,
+  totalDurSec: Number(totalDurSec.toFixed(3)),
+  totalFrames30,
+  audio: {
+    narration: "audio/s007/narration_master.wav",
+    bgm: "audio/s007/bgm_dark_ambient.wav",
+    bgmVolume: 0.12,
+  },
+  shots,
+  words: allWords,
+};
+
+fs.writeFileSync(MANIFEST_PATH, JSON.stringify(manifest, null, 2), "utf8");
+console.log(`\nOK Manifiesto guardado: ${MANIFEST_PATH}`);
+console.log(`   Total planos: ${shots.length} | Duracion total: ${totalDurSec.toFixed(2)}s | Palabras: ${allWords.length}`);

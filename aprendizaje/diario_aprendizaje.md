@@ -114,3 +114,12 @@
 - **Nueva plantilla reutilizable creada:** `src/facebook/FacebookVisualTestCard.tsx` (`1080×1350`, tarjeta visual interactiva `X` vs `A / B / C?` con badge de presión grupal en la banda superior, fotografía 35mm hiperrealista Noir al centro sin tapar rostros, titular editorial y caja roja de debate abajo).
 - **Entregables finales en `out/facebook/FB004_Asch_TestVisual/`:** `FB004_Asch_TestVisual_4x5.png` (QA visual 10/10, margen superior de la línea `C?` afinado) + `FB004_post_facebook.txt` (copy sin enlace externo + 1er comentario fijado con enlace a `L-02`).
 - **Siguiente entregable del Plan V2:** Short 3D **`S-007`** (*"El número mágico de personas que necesita un grupo para doblegar tu criterio"*, en bucle infinito `14 → 01` conectado a `L-02`).
+
+## 2026-12-14 — Producción Completa de Short 3D `S-007` (El Número Mágico: 3 Personas — Asch 1951) en Bucle Infinito (`14 → 01`)
+- **Nuevo récord de render 3D (`13.98 min` para los 14 planos + portada HD, más `55 s` de ajuste 3/4 en Plano 03):** 4 sets Noir 9:16 originales (Curva 3D de Meseta `1 → 2 → 3[halo] → 4 → 7 → 15`, Arena de Escala `1 vs 1 / 2 / 15`, Trío de Unanimidad con 3 pantallas sociales + anillo esmeralda de antídoto, y Escáner Cerebral fMRI).
+- **Bucle infinito real (`14 → 01`):**
+  - **Voz (`generar_s007_audio.mjs`):** cierre sin caída tonal en *«...y nunca olvidarás por qué»* (`pauseAfter: 0.02 s`) enlazando en un solo respiro con el segundo `0.0`: *«El número mágico de personas que rompe tu criterio no es diez.»* (`54.72 s`, `1,642` frames @ 30fps, `173` palabras).
+  - **Cámara 3D (`render_s007_numero_magico.py`):** ancla exacta `LOOP_CAM_LOC = (-0.85, -5.85, 1.75)` (`verificacion_bucle_14_vs_01.png` verificada al píxel).
+  - **BGM circular (`seamlessLoop: true`):** pista Dark Ambient al 12% (0% copyright) + 6 SFX procedurales.
+- **Entregables finales en `out/shorts/s007_numero_magico/`:** `S007_Numero_Magico_1080x1920.mp4` (`54.74 s`, `37.7 MB`, `1080×1920 @ 30fps`), `portada_9x16.png`, `descripcion_redes.txt` (6 secciones empujando a `L-02`), `qa/tira_fotogramas_s007.png`, `qa/qa_strip_act1_shots_01_07.png`, `qa/qa_strip_act2_3_shots_08_14.png` y `qa/verificacion_bucle_14_vs_01.png`.
+- **Siguiente entregable del Plan V2:** Short 3D **`S-008`** (*"Por qué UN solo aliado rompe casi por completo la presión social (Asch 1951)"*, en bucle infinito `14 → 01` conectado a `L-02`).
