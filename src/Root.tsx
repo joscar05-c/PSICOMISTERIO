@@ -24,6 +24,9 @@ import s004Manifest from "./shorts/s004/s004_manifest.json";
 import { ShortS005BataBlanca } from "./shorts/s005/ShortS005BataBlanca";
 import { CoverS005 } from "./shorts/s005/CoverS005";
 import s005Manifest from "./shorts/s005/s005_manifest.json";
+import { LargoL02Asch } from "./largos/l02/LargoL02Asch";
+import { ThumbL02 } from "./largos/l02/ThumbL02";
+import l02Manifest from "./largos/l02/l02_manifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -266,6 +269,23 @@ export const RemotionRoot: React.FC = () => {
           component={CoverS005}
           width={1080}
           height={1920}
+        />
+      </Folder>
+
+      <Folder name="03-Videos-Largos-16x9">
+        <Composition
+          id="L02-Experimento-Asch"
+          component={LargoL02Asch}
+          durationInFrames={l02Manifest.totalFrames30}
+          fps={30}
+          width={1920}
+          height={1080}
+        />
+        <Still
+          id="L02-Thumb-16x9"
+          component={ThumbL02}
+          width={1280}
+          height={720}
         />
       </Folder>
     </>

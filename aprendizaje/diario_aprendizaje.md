@@ -81,3 +81,21 @@
 - **Entregables finales en `out/shorts/s005_bata_blanca/`:** `S005_Bata_Blanca_1080x1920.mp4` (`49.39 s`, `29.6 MB`, `1080×1920 @ 30fps`), `portada_9x16.png`, `descripcion_redes.txt` (6 secciones obligatorias), `qa/tira_fotogramas_s005.png`, `qa/qa_strip_act1_shots_01_07.png`, `qa/qa_strip_act2_3_shots_08_14.png` y `qa/verificacion_bucle_14_vs_01.png`.
 - **Hito cumplido:** **Bloque 1 completo al 100%** (`L-01` publicado + `S-001`, `S-002`, `S-003`, `S-004`, `S-005` + `FB-001`, `FB-002`, `FB-003`).
 - **Siguiente bloque del Plan V2:** **Bloque 2 — Video Largo `L-02`** (*"Expediente #02: El Experimento de Asch, 1951 — Por Qué el 75% Miente Para No Quedarse Solo"*), seguido de sus Shorts `S-006..S-010` y piezas Facebook `FB-004..FB-006`.
+
+## 2026-12-14 — Producción Completa del Video Largo Documental 3D `L-02` (Expediente #02: El Experimento de Asch, 1951) — ¡VIDEO ANCLA DEL BLOQUE 2 LISTO!
+- **Formato y Estilo Confirmado para Videos Largos 16:9:**
+  - **100% clips 3D animados en Blender 3.6 LTS** (`96` planos animados, `7` mundos Noir Psicológico distintos, `1280×720 @ 24fps` escalados con nitidez a `1920×1080 @ 30fps` en Remotion, `15:01` totales, `2,606` palabras con `es-ES-AlvaroNeural`).
+  - **Documental limpio 16:9 sin subtítulos quemados** + archivo `subtitulos_es.srt` (`1,692` líneas) generado desde `WordBoundary` exacto para subir directo a YouTube Studio (CC opcionales), complementado con cintas de capítulo animadas, tarjetas interactivas de Asch (`X` vs `A/B/C`), cifras clave y citas editoriales.
+- **Aprendizajes técnicos críticos aplicados:**
+  1. **Pipeline 3D 100% reanudable por escenario y clip (`--stages`, `--shots`, `--preview-stages`, salto automático de `.mp4 > 10 KB` + auditoría `ffprobe`):** Permitió sobrevivir reinicios del equipo sin perder un solo clip renderizado y validar los 7 escenarios en 39 segundos antes de lanzar horas de GPU.
+  2. **Aceleración Fast EEVEE 16:9 (`6 samples`, `use_soft_shadows = False`, `shadow_cube_size = 512`, `SSR = False`):** Redujo el tiempo de render ~40% (`0.66–0.88 s/f`) manteniendo Bloom, GTAO y look Filmic impecables.
+  3. **Regla de pivotes en `psico_engine.add_box`:** `add_box` aplica `size` en `obj.scale`; si se anima escala en un eje (ej. láser de calibración), siempre montar el mesh bajo un `Empty` pivote para no deformar grosor en Y/Z.
+  4. **Regla de altura de cabeza en personajes sentados (`pose="seated"`):** La cabeza se ubica en `Z ≈ 1.44–1.50 m` (no `1.22 m`); detectado y corregido selectivamente en Pre-QA sobre los 7 primeros planos de la Silla #7.
+  5. **FFmpeg 9.1 rejillas QA:** Usar `hstack` + `vstack` encadenados en lugar de `xstack` con expresiones `w0*2` para evitar solapamientos.
+- **Entregables finales en `out/largos/l02_experimento_asch/`:**
+  - `L02_Experimento_Asch_1920x1080.mp4` (`15:01`, `556.5 MB`, `1920×1080 @ 30fps`, `H.264 CRF 18`, `AAC 48 kHz estéreo`, 0% copyright).
+  - `miniatura_youtube_1280x720.png` (Miniatura 16:9 de alto CTR aprobada en QA).
+  - `subtitulos_es.srt` (subtítulos sincronizados al milisegundo para YouTube Studio).
+  - `descripcion_youtube.txt` (6 secciones obligatorias + 7 capítulos automáticos exactos + puente a `L-01` Milgram y teaser a `L-03`).
+  - `qa/qa_l02_bloque1_prologo_cap1.png`, `qa/qa_l02_bloque2_cap2_cap4.png`, `qa/qa_l02_bloque3_cap4_cap6.png`, `qa/tira_fotogramas_l02.png`.
+- **Siguiente paso del Plan V2:** Publicar `L-02` en YouTube (ancla del Bloque 2) y producir sus satélites conectados al Video Relacionado: **Short 3D `S-006`** (*"Cómo 7 actores hicieron que gente inteligente negara la longitud obvia de una línea"*), **Placa 4:5 realista `FB-004`** (*Test Visual de Asch*) y `S-007..S-010` + `FB-005`.

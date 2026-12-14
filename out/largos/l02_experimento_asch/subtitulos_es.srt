@@ -1,0 +1,1691 @@
+1
+00:00:00,040 --> 00:00:02,502
+Mira estas tres líneas
+durante un segundo
+
+2
+00:00:03,233 --> 00:00:05,648
+Cuál de ellas tiene
+exactamente la misma longitud
+
+3
+00:00:05,580 --> 00:00:08,433
+que la línea de la
+izquierda Es obvio verdad
+
+4
+00:00:09,164 --> 00:00:11,579
+Hasta un niño de cinco
+años señalaría la respuesta
+
+5
+00:00:11,511 --> 00:00:15,828
+correcta sin dudar medio segundo
+Pero en 1951 en
+
+6
+00:00:15,759 --> 00:00:18,359
+un aula silenciosa de
+Pensilvania el psicólogo
+
+7
+00:00:18,290 --> 00:00:20,599
+Solomon Asch sentó a
+ciento veintitrés estudiantes
+
+8
+00:00:20,531 --> 00:00:23,644
+inteligentes frente a esas
+mismas tarjetas No los
+
+9
+00:00:23,576 --> 00:00:24,257
+amenazó
+
+10
+00:00:24,988 --> 00:00:26,425
+No les ofreció dinero
+
+11
+00:00:27,158 --> 00:00:29,762
+Ni siquiera había una
+bata blanca dando órdenes
+
+12
+00:00:30,497 --> 00:00:33,077
+Solo colocó a siete
+desconocidos alrededor de la
+
+13
+00:00:33,009 --> 00:00:36,027
+misma mesa El resultado
+sacudió a la psicología
+
+14
+00:00:35,959 --> 00:00:38,550
+moderna tres de cada
+cuatro personas negaron lo
+
+15
+00:00:38,481 --> 00:00:40,660
+que veían con sus propios
+ojos y repitieron en
+
+16
+00:00:40,592 --> 00:00:43,706
+voz alta una mentira evidente
+Pero lo más inquietante
+
+17
+00:00:43,638 --> 00:00:45,900
+no ocurrió en 1951
+
+18
+00:00:46,630 --> 00:00:49,529
+Cincuenta y cuatro años
+después un escáner cerebral
+
+19
+00:00:49,461 --> 00:00:52,334
+reveló algo escalofriante muchos
+de ellos no estaban
+
+20
+00:00:52,266 --> 00:00:55,733
+fingiendo Hoy abrimos el
+Expediente cero dos cómo
+
+21
+00:00:55,664 --> 00:00:57,973
+siete extraños pueden reescribir
+tu realidad en
+
+22
+00:00:57,905 --> 00:01:01,071
+segundos y la regla exacta
+para blindar tu criterio
+
+23
+00:01:01,801 --> 00:01:04,616
+Para entender por qué este
+experimento es tan perturbador
+
+24
+00:01:04,737 --> 00:01:07,198
+primero hay que desmontar
+un mito Solomon Asch
+
+25
+00:01:07,129 --> 00:01:09,344
+NO diseñó esta prueba
+para demostrar que somos
+
+26
+00:01:09,276 --> 00:01:12,990
+ovejas De hecho Asch
+creía exactamente lo contrario
+
+27
+00:01:13,720 --> 00:01:16,240
+Estaba convencido de que
+cuando la realidad física
+
+28
+00:01:16,173 --> 00:01:18,611
+es clara e indiscutible
+el ser humano defiende
+
+29
+00:01:18,543 --> 00:01:22,052
+la verdad Años antes
+otros psicólogos habían logrado
+
+30
+00:01:21,984 --> 00:01:24,646
+influir en personas usando
+ilusiones ópticas borrosas
+
+31
+00:01:24,578 --> 00:01:25,436
+en la oscuridad
+
+32
+00:01:26,170 --> 00:01:28,644
+Asch pensó que eso era
+fácil porque nadie sabía
+
+33
+00:01:28,576 --> 00:01:31,359
+la respuesta Así que creó
+la tarea más simple
+
+34
+00:01:31,291 --> 00:01:34,020
+del mundo comparar una
+línea negra de referencia
+
+35
+00:01:33,952 --> 00:01:36,484
+con tres líneas etiquetadas como
+A B y C.
+
+36
+00:01:36,416 --> 00:01:37,711
+Sin trucos ópticos
+
+37
+00:01:38,446 --> 00:01:41,523
+Sin ambigüedad Al participante
+real se le decía
+
+38
+00:01:41,455 --> 00:01:43,575
+que venía a una
+prueba rutinaria de percepción
+
+39
+00:01:43,507 --> 00:01:46,816
+visual junto a otros
+siete estudiantes universitarios
+
+40
+00:01:47,116 --> 00:01:49,295
+Lo que el voluntario ignoraba
+era que los otros
+
+41
+00:01:49,227 --> 00:01:51,878
+siete hombres sentados a su
+lado eran actores entrenados
+
+42
+00:01:51,809 --> 00:01:54,896
+en secreto por el propio
+Asch La posición en
+
+43
+00:01:54,827 --> 00:01:56,546
+la mesa tampoco era casualidad
+
+44
+00:01:57,279 --> 00:01:59,765
+Al sujeto real siempre se
+le asignaba el penúltimo
+
+45
+00:01:59,696 --> 00:02:02,950
+asiento la silla número
+siete Esa ubicación era
+
+46
+00:02:02,882 --> 00:02:05,930
+letal significaba que antes de
+abrir la boca debía
+
+47
+00:02:05,861 --> 00:02:08,417
+escuchar seis respuestas consecutivas
+en voz alta
+
+48
+00:02:08,562 --> 00:02:10,587
+y aún quedaba una última
+voz detrás de él
+
+49
+00:02:10,887 --> 00:02:12,369
+Comienza el experimento
+
+50
+00:02:13,102 --> 00:02:14,869
+Se muestra la primera tarjeta
+
+51
+00:02:15,602 --> 00:02:17,899
+Los seis primeros
+responden correctamente
+
+52
+00:02:18,631 --> 00:02:20,846
+El sujeto en la silla
+siete responde igual y
+
+53
+00:02:20,778 --> 00:02:23,077
+se relaja Segunda tarjeta
+
+54
+00:02:23,806 --> 00:02:26,539
+Otra vez todos aciertan
+en perfecta armonía
+
+55
+00:02:27,273 --> 00:02:30,018
+El cerebro del participante
+baja la guardia está
+
+56
+00:02:29,950 --> 00:02:33,156
+rodeado de gente normal con
+buena vista Y entonces
+
+57
+00:02:33,089 --> 00:02:34,773
+llega el ensayo número tres
+
+58
+00:02:35,506 --> 00:02:38,062
+La respuesta correcta es
+claramente la línea B.
+
+59
+00:02:38,796 --> 00:02:41,412
+Pero el primer actor con
+tono aburrido y seguro
+
+60
+00:02:41,626 --> 00:02:45,317
+dice Línea C El
+participante sonríe pensando que
+
+61
+00:02:45,249 --> 00:02:46,544
+el primero se distrajo
+
+62
+00:02:47,276 --> 00:02:50,174
+Pero el segundo actor
+responde sin parpadear C
+
+63
+00:02:50,907 --> 00:02:52,567
+El tercero dice C
+
+64
+00:02:53,300 --> 00:02:56,413
+El cuarto C El quinto
+y el sexto repiten
+
+65
+00:02:56,345 --> 00:02:58,984
+exactamente la misma letra
+con absoluta serenidad
+
+66
+00:02:59,715 --> 00:03:00,632
+Nadie duda
+
+67
+00:03:01,367 --> 00:03:02,391
+Nadie bromea
+
+68
+00:03:03,124 --> 00:03:05,268
+Todos miran la línea gigante
+y juran que es
+
+69
+00:03:05,200 --> 00:03:08,089
+igual a la mediana Se
+hace un silencio espeso
+
+70
+00:03:08,021 --> 00:03:08,962
+en la habitación
+
+71
+00:03:09,713 --> 00:03:11,786
+El experimentador anota en silencio
+
+72
+00:03:12,523 --> 00:03:15,126
+Seis cabezas giran despacio
+hacia la silla número
+
+73
+00:03:15,058 --> 00:03:17,971
+siete Tienes cinco segundos
+para hablar delante
+
+74
+00:03:17,902 --> 00:03:19,220
+de siete desconocidos
+
+75
+00:03:19,951 --> 00:03:22,237
+Tus ojos ven B pero
+toda la sala dijo
+
+76
+00:03:22,168 --> 00:03:22,568
+C.
+
+77
+00:03:22,369 --> 00:03:23,958
+Qué sale realmente de tu boca
+
+78
+00:03:24,688 --> 00:03:27,020
+Las notas originales de
+Asch describen escenas
+
+79
+00:03:26,952 --> 00:03:28,364
+casi cinematográficas
+
+80
+00:03:29,096 --> 00:03:31,829
+Al llegar su turno los
+estudiantes abrían los ojos
+
+81
+00:03:31,761 --> 00:03:34,176
+de par en par se
+inclinaban sobre la mesa
+
+82
+00:03:34,107 --> 00:03:37,173
+y entrecerraban la vista
+Algunos empezaban a sudar
+
+83
+00:03:37,105 --> 00:03:38,341
+en cuestión de segundos
+
+84
+00:03:39,071 --> 00:03:42,112
+Otros soltaban una risa
+nerviosa o murmuraban Estamos
+
+85
+00:03:42,043 --> 00:03:45,251
+mirando la misma tarjeta antes
+de ceder Para saber
+
+86
+00:03:45,183 --> 00:03:47,575
+si la prueba era difícil
+Asch evaluó primero a
+
+87
+00:03:47,506 --> 00:03:49,626
+un grupo de control
+respondiendo a solas
+
+88
+00:03:50,356 --> 00:03:52,865
+El margen de error fue
+ridículo menos del uno
+
+89
+00:03:52,797 --> 00:03:55,885
+por ciento De los dieciocho
+ensayos de cada sesión
+
+90
+00:03:56,065 --> 00:03:58,421
+doce eran pruebas críticas
+donde los siete actores
+
+91
+00:03:58,353 --> 00:03:59,565
+mentían al unísono
+
+92
+00:04:00,297 --> 00:04:03,635
+Doce asaltos psicológicos seguidos
+Cuando los actores
+
+93
+00:04:03,566 --> 00:04:06,179
+mintieron la tasa de error
+se disparó de casi
+
+94
+00:04:06,110 --> 00:04:08,159
+cero hasta un treinta y
+seis punto ocho por
+
+95
+00:04:08,092 --> 00:04:08,738
+ciento
+
+96
+00:04:09,470 --> 00:04:11,543
+Más de una de cada
+tres respuestas fue una
+
+97
+00:04:11,475 --> 00:04:14,542
+mentira Y al contar
+cuántos participantes cedieron
+
+98
+00:04:14,473 --> 00:04:17,062
+al menos una vez durante
+la sesión la cifra
+
+99
+00:04:16,994 --> 00:04:19,008
+alcanzó el setenta y
+cinco por ciento
+
+100
+00:04:19,742 --> 00:04:22,925
+Tres de cada cuatro
+humanos Aproximadamente un
+
+101
+00:04:22,857 --> 00:04:25,331
+cinco por ciento se
+rindió en absolutamente todas
+
+102
+00:04:25,263 --> 00:04:28,135
+las rondas negando doce
+veces seguidas líneas que
+
+103
+00:04:28,067 --> 00:04:31,192
+diferían por varios centímetros
+Solo el veinticinco
+
+104
+00:04:31,124 --> 00:04:33,409
+por ciento resistió de principio
+a fin sin dar
+
+105
+00:04:33,341 --> 00:04:34,836
+nunca una respuesta falsa
+
+106
+00:04:35,567 --> 00:04:38,206
+Pero cuidado tampoco fue
+un paseo tranquilo para
+
+107
+00:04:38,138 --> 00:04:41,535
+ellos Incluso los
+estudiantes independientes confesaron
+
+108
+00:04:41,466 --> 00:04:44,739
+después haberse sentido aislados
+ansiosos y convencidos
+
+109
+00:04:44,671 --> 00:04:46,484
+de que algo andaba mal
+con sus ojos o
+
+110
+00:04:46,416 --> 00:04:49,670
+con su mente El propio
+Solomon Asch quedó perplejo
+
+111
+00:04:50,403 --> 00:04:52,640
+Había entrado al
+laboratorio esperando celebrar
+
+112
+00:04:52,572 --> 00:04:54,798
+la independencia humana y salió
+con la prueba de
+
+113
+00:04:54,730 --> 00:04:58,574
+cuán frágil es nuestro
+criterio Piénsalo bien nadie
+
+114
+00:04:58,506 --> 00:05:00,060
+los castigaría por discrepar
+
+115
+00:05:00,791 --> 00:05:03,123
+No perderían un empleo
+ni una calificación
+
+116
+00:05:03,857 --> 00:05:06,248
+Eran siete desconocidos
+que probablemente jamás
+
+117
+00:05:06,180 --> 00:05:09,199
+volverían a ver Si siete
+extraños sin ningún poder
+
+118
+00:05:09,131 --> 00:05:11,251
+lograron doblar al setenta y
+cinco por ciento en
+
+119
+00:05:11,183 --> 00:05:13,749
+una línea de tinta qué
+sucede cuando la presión
+
+120
+00:05:13,680 --> 00:05:16,793
+viene de amigos jefes o
+redes sociales Pero Asch
+
+121
+00:05:16,725 --> 00:05:18,220
+no cerró el expediente aquí
+
+122
+00:05:18,949 --> 00:05:21,978
+Decidió desarmar el fenómeno
+pieza por pieza cambiando
+
+123
+00:05:21,909 --> 00:05:24,479
+una sola variable en cada
+sala nueva Y lo
+
+124
+00:05:24,411 --> 00:05:26,767
+que descubrió sobre el tamaño
+del grupo y sobre
+
+125
+00:05:26,699 --> 00:05:28,548
+el poder de una sola
+persona que se atreve
+
+126
+00:05:28,480 --> 00:05:31,328
+a hablar cambió la
+psicología social para siempre
+
+127
+00:05:32,058 --> 00:05:34,496
+Primera pregunta de Asch
+cuántas personas hacen
+
+128
+00:05:34,428 --> 00:05:36,761
+falta en una habitación
+para doblegar tu criterio
+
+129
+00:05:37,492 --> 00:05:38,055
+Diez
+
+130
+00:05:38,789 --> 00:05:39,411
+Veinte
+
+131
+00:05:40,145 --> 00:05:43,117
+Una multitud Cuando dejó
+al participante frente
+
+132
+00:05:43,048 --> 00:05:45,545
+a un solo actor
+mintiendo casi nadie cedió
+
+133
+00:05:46,275 --> 00:05:48,902
+La conformidad fue de apenas
+un tres por ciento
+
+134
+00:05:49,637 --> 00:05:52,751
+Uno contra uno confías en
+tus ojos Con dos
+
+135
+00:05:52,683 --> 00:05:55,224
+cómplices de acuerdo en la
+mentira la presión se
+
+136
+00:05:55,156 --> 00:05:57,135
+empezó a sentir y la
+tasa saltó de golpe
+
+137
+00:05:57,067 --> 00:05:59,790
+al trece por ciento Pero
+al añadir un tercer
+
+138
+00:05:59,722 --> 00:06:01,524
+cómplice ocurrió el punto de quiebre
+
+139
+00:06:02,253 --> 00:06:05,341
+Con apenas tres voces
+unánimes la conformidad explotó
+
+140
+00:06:05,272 --> 00:06:07,832
+hasta casi el treinta y
+dos por ciento Lo
+
+141
+00:06:07,763 --> 00:06:10,426
+más asombroso llegó después
+Asch subió la apuesta
+
+142
+00:06:10,358 --> 00:06:12,489
+a cuatro ocho y hasta
+quince actores en la
+
+143
+00:06:12,421 --> 00:06:12,949
+sala
+
+144
+00:06:13,679 --> 00:06:16,082
+El porcentaje apenas se movió
+de ese techo del
+
+145
+00:06:16,014 --> 00:06:19,209
+treinta y cinco por ciento
+Grábate este dato tu
+
+146
+00:06:19,141 --> 00:06:21,403
+cerebro no necesita un
+estadio entero para dudar
+
+147
+00:06:21,334 --> 00:06:22,133
+de sí mismo
+
+148
+00:06:22,866 --> 00:06:25,422
+Tres personas coordinadas
+activan prácticamente
+
+149
+00:06:25,354 --> 00:06:27,687
+toda la presión tribal que
+eres capaz de sentir
+
+150
+00:06:27,987 --> 00:06:30,886
+Pero entonces Asch hizo
+su variación más esperanzadora
+
+151
+00:06:31,616 --> 00:06:34,113
+Volvió a llenar la sala
+de cómplices salvo por
+
+152
+00:06:34,046 --> 00:06:36,624
+un detalle instruyó a UNO
+solo de ellos para
+
+153
+00:06:36,556 --> 00:06:39,092
+que dijera la verdad El
+hechizo se rompió al
+
+154
+00:06:39,023 --> 00:06:39,763
+instante
+
+155
+00:06:40,496 --> 00:06:42,991
+Con un único aliado en
+toda la habitación la
+
+156
+00:06:42,922 --> 00:06:45,090
+conformidad se desplomó desde
+el treinta y siete
+
+157
+00:06:45,022 --> 00:06:47,377
+por ciento hasta apenas un
+cinco punto cinco por
+
+158
+00:06:47,309 --> 00:06:49,856
+ciento Y aquí viene el
+giro más genial de
+
+159
+00:06:49,788 --> 00:06:52,368
+todo el estudio en otra
+sala el disidente NO
+
+160
+00:06:52,300 --> 00:06:55,454
+decía la respuesta correcta
+sino una tercera respuesta
+
+161
+00:06:55,387 --> 00:06:58,795
+también equivocada distinta a
+la mayoría Qué pasó
+
+162
+00:06:59,525 --> 00:07:01,929
+La conformidad volvió a
+derrumbarse hasta el nueve
+
+163
+00:07:01,860 --> 00:07:02,648
+por ciento
+
+164
+00:07:03,380 --> 00:07:05,819
+La clave no era tener
+respaldo para tu respuesta
+
+165
+00:07:06,010 --> 00:07:07,929
+la clave era que se
+había roto la unanimidad
+
+166
+00:07:08,229 --> 00:07:10,679
+Más aún cuando Asch hizo
+que ese único aliado
+
+167
+00:07:10,611 --> 00:07:12,893
+abandonara la sala a mitad
+de la prueba la
+
+168
+00:07:12,825 --> 00:07:15,181
+presión regresó de golpe
+y los sujetos volvieron
+
+169
+00:07:15,113 --> 00:07:17,896
+a ceder casi al nivel
+original En una última
+
+170
+00:07:17,827 --> 00:07:20,502
+variación brillante los siete
+actores seguían mintiendo
+
+171
+00:07:20,433 --> 00:07:22,657
+en voz alta pero el
+sujeto real ya no
+
+172
+00:07:22,589 --> 00:07:25,039
+hablaba escribía su respuesta
+en secreto en un
+
+173
+00:07:24,971 --> 00:07:28,108
+papel Al eliminar la mirada
+pública del grupo la
+
+174
+00:07:28,040 --> 00:07:30,266
+conformidad cayó dos
+tercios de inmediato
+
+175
+00:07:30,997 --> 00:07:33,730
+Cuando nadie puede juzgarte
+en voz alta recuperas
+
+176
+00:07:33,662 --> 00:07:36,917
+tus ojos casi por completo
+Sin embargo cuando Asch
+
+177
+00:07:36,849 --> 00:07:38,898
+entrevistó en privado a los
+que sí habían cedido
+
+178
+00:07:39,054 --> 00:07:41,524
+descubrió algo que lo dejó
+helado no todos lo
+
+179
+00:07:41,455 --> 00:07:44,534
+hacían por miedo a quedar
+mal Una minoría aseguraba
+
+180
+00:07:44,467 --> 00:07:47,270
+con sinceridad que al escuchar
+al grupo la línea
+
+181
+00:07:47,202 --> 00:07:49,098
+equivocada les había parecido igual
+
+182
+00:07:49,829 --> 00:07:52,256
+Durante décadas nadie supo
+si decían la verdad
+
+183
+00:07:52,459 --> 00:07:54,190
+hasta que llegó el escáner cerebral
+
+184
+00:07:54,920 --> 00:07:57,606
+La psicología social identificó
+dos fuerzas distintas
+
+185
+00:07:57,538 --> 00:07:59,493
+que secuestran tu criterio en
+una sala de Asch
+
+186
+00:07:59,727 --> 00:08:02,460
+la influencia normativa y
+la influencia informativa
+
+187
+00:08:02,760 --> 00:08:05,257
+La influencia normativa es
+el miedo al rechazo
+
+188
+00:08:05,987 --> 00:08:08,284
+Por dentro sabes perfectamente
+que la línea es
+
+189
+00:08:08,216 --> 00:08:11,185
+B pero dices C para
+no parecer extraño terco
+
+190
+00:08:11,117 --> 00:08:13,994
+o conflictivo La influencia
+informativa es más
+
+191
+00:08:13,926 --> 00:08:15,032
+sutil y peligrosa
+
+192
+00:08:15,763 --> 00:08:18,119
+Tu cerebro asume que si
+seis personas serias ven
+
+193
+00:08:18,051 --> 00:08:20,843
+C quizá tu perspectiva falla
+y ellas poseen mejor
+
+194
+00:08:20,775 --> 00:08:24,725
+información En el año
+2005 el neurocientífico Gregory
+
+195
+00:08:24,657 --> 00:08:27,670
+Berns de la Universidad
+de Emory decidió resolver
+
+196
+00:08:27,603 --> 00:08:30,112
+el enigma definitivo
+usando resonancia magnética
+
+197
+00:08:30,044 --> 00:08:33,145
+funcional en tiempo real
+Replicó el experimento
+
+198
+00:08:33,077 --> 00:08:35,079
+de Asch dentro de
+un escáner cerebral mientras
+
+199
+00:08:35,011 --> 00:08:37,824
+los voluntarios comparaban
+figuras geométricas
+
+200
+00:08:37,756 --> 00:08:40,253
+en tres dimensiones y
+escuchaban respuestas falsas
+
+201
+00:08:40,185 --> 00:08:42,696
+de un grupo Si la
+gente solo mentía por
+
+202
+00:08:42,629 --> 00:08:45,031
+educación el escáner debería
+haber iluminado la
+
+203
+00:08:44,963 --> 00:08:47,906
+corteza prefrontal la zona
+del cálculo consciente
+
+204
+00:08:48,086 --> 00:08:51,023
+la estrategia social y
+la decisión voluntaria Pero
+
+205
+00:08:50,955 --> 00:08:53,157
+la pantalla mostró
+un bombazo científico
+
+206
+00:08:53,888 --> 00:08:56,315
+Cuando los participantes cedían
+al error del grupo
+
+207
+00:08:56,518 --> 00:08:59,039
+la región que cambiaba
+drásticamente era la corteza
+
+208
+00:08:58,971 --> 00:09:02,108
+occipital y parietal Esas
+son las áreas encargadas
+
+209
+00:09:02,040 --> 00:09:04,443
+de la percepción visual
+y la rotación espacial
+
+210
+00:09:05,174 --> 00:09:08,155
+Dicho sin rodeos la presión
+social no solo modifica
+
+211
+00:09:08,087 --> 00:09:10,442
+lo que dices puede alterar
+lo que tu cerebro
+
+212
+00:09:10,374 --> 00:09:12,992
+procesa que está viendo Y
+espera a ver qué
+
+213
+00:09:12,923 --> 00:09:14,902
+ocurrió en el cerebro de
+los valientes que SÍ
+
+214
+00:09:14,834 --> 00:09:16,872
+se atrevieron a llevarle
+la contraria al grupo
+
+215
+00:09:16,803 --> 00:09:19,663
+y decir la verdad En
+el instante exacto de
+
+216
+00:09:19,594 --> 00:09:22,292
+disentir se encendió en
+rojo brillante la amígdala
+
+217
+00:09:22,425 --> 00:09:24,931
+el centro cerebral del miedo
+la alarma y el
+
+218
+00:09:24,863 --> 00:09:27,741
+dolor emocional ante una
+amenaza Para entender
+
+219
+00:09:27,672 --> 00:09:30,523
+por qué duele físicamente
+contradecir a siete desconocidos
+
+220
+00:09:30,632 --> 00:09:32,622
+tenemos que retroceder cien mil años
+
+221
+00:09:33,352 --> 00:09:36,109
+En la sabana ancestral contradecir
+a la tribu podía
+
+222
+00:09:36,041 --> 00:09:38,977
+significar el destierro Y
+el destierro equivalía
+
+223
+00:09:38,908 --> 00:09:40,663
+a morir solo en cuestión de días
+
+224
+00:09:41,395 --> 00:09:43,692
+Tu cerebro evolucionó bajo
+una ecuación brutal
+
+225
+00:09:43,801 --> 00:09:46,287
+equivocarse con el grupo
+es sobrevivible tener
+
+226
+00:09:46,218 --> 00:09:49,248
+razón solo puede ser mortal
+Hoy ya no vivimos
+
+227
+00:09:49,180 --> 00:09:51,666
+en la sabana pero
+seguimos cargando exactamente
+
+228
+00:09:51,598 --> 00:09:54,275
+el mismo hardware neuronal
+dentro del cráneo Y
+
+229
+00:09:54,207 --> 00:09:56,185
+aunque ya nadie te siente
+frente a tarjetas de
+
+230
+00:09:56,117 --> 00:09:59,815
+cartón en 1951 la sala
+de Solomon Asch nunca
+
+231
+00:09:59,746 --> 00:10:00,911
+cerró sus puertas
+
+232
+00:10:01,643 --> 00:10:03,151
+Solo cambió de mobiliario
+
+233
+00:10:03,881 --> 00:10:06,237
+Piensa en la última reunión
+de trabajo donde seis
+
+234
+00:10:06,169 --> 00:10:08,525
+personas asintieron con entusiasmo
+ante una mala
+
+235
+00:10:08,456 --> 00:10:11,508
+idea o un plazo imposible
+Tú viste el fallo
+
+236
+00:10:11,440 --> 00:10:12,204
+de inmediato
+
+237
+00:10:12,935 --> 00:10:15,102
+Sabías que la línea
+B era la correcta
+
+238
+00:10:15,836 --> 00:10:18,534
+Pero miraste seis rostros
+asintiendo sentiste el
+
+239
+00:10:18,466 --> 00:10:21,366
+pinchazo en la amígdala
+y preferiste callar En
+
+240
+00:10:21,298 --> 00:10:23,830
+psicología organizacional esto
+se llama pensamiento
+
+241
+00:10:23,762 --> 00:10:24,396
+grupal
+
+242
+00:10:25,127 --> 00:10:27,613
+Empresas multimillonarias han
+quebrado y desastres
+
+243
+00:10:27,545 --> 00:10:29,759
+históricos han ocurrido porque
+nadie quiso ser
+
+244
+00:10:29,691 --> 00:10:32,804
+el primero en romper la
+unanimidad Ahora mira la
+
+245
+00:10:32,736 --> 00:10:34,019
+pantalla de tu celular
+
+246
+00:10:34,749 --> 00:10:37,141
+Antes de leer una noticia
+o evaluar un producto
+
+247
+00:10:37,308 --> 00:10:39,534
+el algoritmo te muestra
+cincuenta mil me gusta
+
+248
+00:10:39,772 --> 00:10:42,234
+reseñas de cinco estrellas
+y comentarios todos
+
+249
+00:10:42,165 --> 00:10:45,395
+iguales Sin darte cuenta
+las redes sociales te
+
+250
+00:10:45,328 --> 00:10:47,986
+sientan cada mañana en la
+silla número siete te
+
+251
+00:10:47,918 --> 00:10:49,931
+obligan a escuchar el
+veredicto de la multitud
+
+252
+00:10:49,863 --> 00:10:52,564
+ANTES de formar el tuyo
+propio Y recuerda el
+
+253
+00:10:52,496 --> 00:10:55,437
+número mágico de Asch
+bastan tres comentarios seguros
+
+254
+00:10:55,369 --> 00:10:57,253
+en el mismo sentido al
+principio de un hilo
+
+255
+00:10:57,185 --> 00:10:59,977
+para que miles de lectores
+repitan la misma postura
+
+256
+00:10:59,909 --> 00:11:03,034
+sin verificar nada El
+marketing moderno lo explota
+
+257
+00:11:02,965 --> 00:11:05,805
+a diario con etiquetas de
+el más vendido colas
+
+258
+00:11:05,737 --> 00:11:08,585
+artificiales y risas
+grabadas diseñar consenso
+
+259
+00:11:08,517 --> 00:11:11,642
+visible apaga tu escepticismo
+en milisegundos Y
+
+260
+00:11:11,574 --> 00:11:13,717
+aquí viene una conexión
+histórica que casi nadie
+
+261
+00:11:13,649 --> 00:11:16,734
+conoce y que une
+directamente este Expediente cero
+
+262
+00:11:16,665 --> 00:11:19,896
+dos con nuestro Expediente
+cero uno Stanley Milgram
+
+263
+00:11:20,087 --> 00:11:22,385
+el famoso creador del
+experimento de las descargas
+
+264
+00:11:22,316 --> 00:11:25,520
+eléctricas en Yale fue alumno
+de doctorado y asistente
+
+265
+00:11:25,452 --> 00:11:28,341
+de investigación del propio
+Solomon Asch Milgram
+
+266
+00:11:28,273 --> 00:11:29,992
+observó las líneas de Asch
+y se hizo una
+
+267
+00:11:29,924 --> 00:11:32,631
+pregunta mucho más oscura si
+la gente cede ante
+
+268
+00:11:32,563 --> 00:11:35,072
+un grupo por una línea
+inofensiva qué haría si
+
+269
+00:11:35,004 --> 00:11:37,029
+el grupo o una autoridad
+le ordenara dañar a
+
+270
+00:11:36,961 --> 00:11:39,779
+otro ser humano Juntos
+dibujan las dos mitades
+
+271
+00:11:39,711 --> 00:11:42,076
+de nuestra vulnerabilidad Milgram
+probó cómo la
+
+272
+00:11:42,008 --> 00:11:44,586
+autoridad vertical apaga tu
+brújula moral Asch
+
+273
+00:11:44,518 --> 00:11:46,674
+probó cómo la presión
+horizontal de tus iguales
+
+274
+00:11:46,606 --> 00:11:49,399
+distorsiona tu realidad Cuando
+ambas fuerzas se
+
+275
+00:11:49,331 --> 00:11:52,050
+combinan en el mundo
+real un líder carismático
+
+276
+00:11:51,982 --> 00:11:54,514
+arriba y una mayoría aplaudiendo
+a los lados la
+
+277
+00:11:54,445 --> 00:11:57,344
+independencia individual casi
+desaparece por completo
+
+278
+00:11:57,644 --> 00:11:59,529
+Y si crees que hoy
+somos más rebeldes que
+
+279
+00:11:59,460 --> 00:12:02,144
+en los años cincuenta los
+metaanálisis en más de
+
+280
+00:12:02,075 --> 00:12:04,631
+diecisiete países confirman que
+aunque el porcentaje
+
+281
+00:12:04,563 --> 00:12:07,566
+varía según la cultura
+el mecanismo sigue intacto
+
+282
+00:12:07,866 --> 00:12:10,328
+La inteligencia académica
+tampoco te vacuna
+
+283
+00:12:11,060 --> 00:12:13,510
+Los sujetos de Swarthmore
+eran estudiantes brillantes
+
+284
+00:12:13,442 --> 00:12:15,678
+de una universidad de élite
+y aun así el
+
+285
+00:12:15,610 --> 00:12:18,830
+setenta y cinco por ciento
+cayó Entonces si tu
+
+286
+00:12:18,762 --> 00:12:20,965
+amígdala y tu corteza
+visual conspiran para que
+
+287
+00:12:20,896 --> 00:12:23,509
+sigas a la manada existe
+una forma práctica de
+
+288
+00:12:23,441 --> 00:12:25,632
+recuperar tu criterio sin
+aislarte del mundo
+
+289
+00:12:26,365 --> 00:12:26,893
+Sí
+
+290
+00:12:27,627 --> 00:12:29,877
+Y está escondida en los
+propios datos de Asch
+
+291
+00:12:30,607 --> 00:12:33,446
+Herramienta número uno la
+regla del anclaje privado
+
+292
+00:12:33,378 --> 00:12:34,461
+de tres segundos
+
+293
+00:12:35,191 --> 00:12:37,783
+Recuerda qué pasó cuando
+los participantes escribieron
+
+294
+00:12:37,715 --> 00:12:39,823
+su respuesta en un papel
+antes de exponerse al
+
+295
+00:12:39,755 --> 00:12:42,466
+grupo Antes de abrir los
+comentarios de un video
+
+296
+00:12:42,398 --> 00:12:44,895
+polémico o antes de escuchar
+a seis colegas opinar
+
+297
+00:12:44,828 --> 00:12:47,548
+en una reunión pregúntate
+durante tres segundos
+
+298
+00:12:47,668 --> 00:12:50,472
+Qué pienso yo exactamente
+sobre esto y anótalo
+
+299
+00:12:50,772 --> 00:12:53,457
+Ese compromiso previo actúa
+como un ancla cognitiva
+
+300
+00:12:53,705 --> 00:12:56,415
+impide que la primera ola
+de opiniones ajenas reescriba
+
+301
+00:12:56,347 --> 00:12:58,974
+tu percepción antes de que
+siquiera la hayas formulado
+
+302
+00:12:59,274 --> 00:13:01,806
+Herramienta número dos etiqueta
+la alarma de tu
+
+303
+00:13:01,738 --> 00:13:02,396
+amígdala
+
+304
+00:13:03,128 --> 00:13:05,426
+Cuando todos coincidan y sientas
+ese nudo en el
+
+305
+00:13:05,357 --> 00:13:08,031
+estómago al querer discrepar
+detente y nómbralo
+
+306
+00:13:07,963 --> 00:13:11,395
+por su nombre real No
+significa que estés equivocado
+
+307
+00:13:12,124 --> 00:13:14,492
+Es solo tu cerebro
+ancestral sonando una sirena
+
+308
+00:13:14,424 --> 00:13:15,990
+de hace cien mil años por miedo a la
+
+309
+00:13:15,922 --> 00:13:17,027
+expulsión tribal
+
+310
+00:13:17,761 --> 00:13:20,471
+Separar la emoción del dato
+te devuelve el control
+
+311
+00:13:20,771 --> 00:13:23,716
+Y herramienta número tres la
+más poderosa de todas
+
+312
+00:13:23,837 --> 00:13:26,122
+conviértete en el aliado
+del cinco punto cinco
+
+313
+00:13:26,054 --> 00:13:29,283
+por ciento No necesitas gritar
+ni atacar a nadie
+
+314
+00:13:30,016 --> 00:13:32,820
+Basta una frase serena y
+curiosa Yo estoy viendo
+
+315
+00:13:32,752 --> 00:13:35,367
+un dato distinto podemos
+revisarlo un segundo
+
+316
+00:13:36,100 --> 00:13:38,977
+Ese gesto rompe la unanimidad
+En el momento en
+
+317
+00:13:38,909 --> 00:13:40,663
+que tú te atreves a
+ser la primera grieta
+
+318
+00:13:40,595 --> 00:13:42,889
+en el muro no solo te salvas tú le
+
+319
+00:13:42,821 --> 00:13:45,083
+das permiso invisible a
+las otras tres personas
+
+320
+00:13:45,015 --> 00:13:46,981
+de la sala que pensaban
+igual y callaban por
+
+321
+00:13:46,913 --> 00:13:50,062
+miedo Y si alguna vez
+lideras un equipo aplica
+
+322
+00:13:49,994 --> 00:13:52,429
+el truco inverso de Asch
+pide las opiniones por
+
+323
+00:13:52,361 --> 00:13:54,375
+escrito antes de debatir en
+voz alta y habla
+
+324
+00:13:54,307 --> 00:13:56,627
+tú al final para no
+convertirte en el primer
+
+325
+00:13:56,559 --> 00:13:59,857
+cómplice Al final el
+experimento de Solomon Asch
+
+326
+00:13:59,789 --> 00:14:03,737
+en 1951 nunca trató
+realmente sobre líneas dibujadas
+
+327
+00:14:03,811 --> 00:14:06,735
+en cartón Trató sobre
+la frágil frontera entre
+
+328
+00:14:06,667 --> 00:14:08,717
+pertenecer a un grupo y
+permanecer fiel a la
+
+329
+00:14:08,648 --> 00:14:09,235
+realidad
+
+330
+00:14:09,966 --> 00:14:11,791
+Sobre lo fácil que es
+ceder hoy en algo
+
+331
+00:14:11,723 --> 00:14:14,020
+diminuto y acostumbrarse mañana
+a callar en lo
+
+332
+00:14:13,952 --> 00:14:16,888
+importante Ahora te dejo
+una pregunta honesta para
+
+333
+00:14:16,820 --> 00:14:19,752
+los comentarios recuerdas alguna
+vez en que callaste
+
+334
+00:14:19,684 --> 00:14:22,087
+o asentiste sabiendo perfectamente
+que la mayoría
+
+335
+00:14:22,019 --> 00:14:23,054
+estaba equivocada
+
+336
+00:14:23,788 --> 00:14:27,089
+Cuéntalo abajo te leo Si
+todavía no has visto
+
+337
+00:14:27,021 --> 00:14:29,235
+qué ocurrió cuando el
+discípulo de Asch Stanley
+
+338
+00:14:29,167 --> 00:14:31,945
+Milgram llevó esta idea
+al extremo con descargas
+
+339
+00:14:31,877 --> 00:14:34,917
+de cuatrocientos cincuenta voltios
+te dejo el Expediente
+
+340
+00:14:34,848 --> 00:14:37,596
+cero uno aquí en pantalla
+Y en nuestro próximo
+
+341
+00:14:37,528 --> 00:14:39,765
+expediente vamos a entrar
+todavía más profundo
+
+342
+00:14:39,697 --> 00:14:42,132
+en tu mente los siete
+bugs invisibles de tu
+
+343
+00:14:42,063 --> 00:14:44,549
+cerebro que sabotean tus
+decisiones todos los días
+
+344
+00:14:44,481 --> 00:14:47,641
+sin que lo notes Suscríbete
+a PsicoMisterio y activa
+
+345
+00:14:47,573 --> 00:14:49,953
+la campana para no
+perderte ese expediente
+
+346
+00:14:50,685 --> 00:14:53,807
+Recuerda cada vez que
+entiendes un sesgo pierde
+
+347
+00:14:53,739 --> 00:14:56,582
+poder sobre ti La próxima
+vez que siete voces
+
+348
+00:14:56,514 --> 00:14:57,914
+te digan que la línea es C
+
+349
+00:14:58,644 --> 00:15:00,693
+mira una vez más antes de responder

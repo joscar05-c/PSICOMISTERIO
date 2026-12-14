@@ -1,0 +1,2411 @@
+{
+  "code": "L-02",
+  "title": "Expediente #02: El Experimento de Asch (1951) — Cómo 7 Extraños Te Hacen Negar Lo Que Ves Con Tus Ojos",
+  "voice": "es-ES-AlvaroNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalDurSec": 901.933,
+  "totalFrames30": 27058,
+  "totalWords": 2606,
+  "totalBlenderFrames24": 21887,
+  "narrationStaticPath": "audio/l02/narration_master.wav",
+  "bgmStaticPath": "audio/l02/bgm_l02_noir.wav",
+  "chapters": [
+    {
+      "id": 0,
+      "code": "PRÓLOGO",
+      "title": "La Prueba Que Nadie Debería Fallar",
+      "accent": "amber",
+      "startSec": 0,
+      "ytTime": "00:00"
+    },
+    {
+      "id": 1,
+      "code": "CAPÍTULO 01",
+      "title": "La Trampa de Swarthmore (1951)",
+      "accent": "cyan",
+      "startSec": 61.761,
+      "ytTime": "01:01"
+    },
+    {
+      "id": 2,
+      "code": "CAPÍTULO 02",
+      "title": "El Veredicto: 75% Contra Sus Propios Ojos",
+      "accent": "red",
+      "startSec": 204.648,
+      "ytTime": "03:24"
+    },
+    {
+      "id": 3,
+      "code": "CAPÍTULO 03",
+      "title": "El Número Mágico y el Poder de Un Solo Aliado",
+      "accent": "amber",
+      "startSec": 332.018,
+      "ytTime": "05:32"
+    },
+    {
+      "id": 4,
+      "code": "CAPÍTULO 04",
+      "title": "Dentro del Cerebro: ¿Mienten o Dejan de Ver?",
+      "accent": "cyan",
+      "startSec": 474.88,
+      "ytTime": "07:54"
+    },
+    {
+      "id": 5,
+      "code": "CAPÍTULO 05",
+      "title": "La Sala de Asch Hoy (y su Vínculo con Milgram)",
+      "accent": "red",
+      "startSec": 603.841,
+      "ytTime": "10:03"
+    },
+    {
+      "id": 6,
+      "code": "CAPÍTULO 06",
+      "title": "El Antídoto: Cómo Romper el Hechizo",
+      "accent": "emerald",
+      "startSec": 750.567,
+      "ytTime": "12:30"
+    }
+  ],
+  "shots": [
+    {
+      "id": "01_hook_tres_lineas",
+      "index": 1,
+      "chapter": 0,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "Mira estas tres líneas durante un segundo. ¿Cuál de ellas tiene exactamente la misma longitud que la línea de la izquierda?",
+      "startSec": 0,
+      "endSec": 7.087,
+      "durSec": 7.087,
+      "blenderFrames24": 173,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 213,
+      "videoStaticPath": "renders/l02/01_hook_tres_lineas.mp4",
+      "hudTag": "EXPEDIENTE #02 · PRUEBA VISUAL",
+      "overlay": {
+        "type": "asch_card",
+        "standard": 0.62,
+        "lines": [
+          0.38,
+          0.62,
+          0.88
+        ],
+        "highlight": "B",
+        "label": "ENSAYO DE REFERENCIA · ¿A, B O C?"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0,
+          "volume": 0.65
+        }
+      ]
+    },
+    {
+      "id": "02_hook_respuesta_obvia",
+      "index": 2,
+      "chapter": 0,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "Es obvio, ¿verdad? Hasta un niño de cinco años señalaría la respuesta correcta sin dudar medio segundo.",
+      "startSec": 7.087,
+      "endSec": 13.62,
+      "durSec": 6.533,
+      "blenderFrames24": 159,
+      "remotionStartFrame": 213,
+      "remotionDurFrames": 196,
+      "videoStaticPath": "renders/l02/02_hook_respuesta_obvia.mp4",
+      "hudTag": "PERCEPCIÓN DIRECTA",
+      "overlay": {
+        "type": "stat",
+        "value": "99.3%",
+        "label": "ACIERTO CUANDO ESTÁS SOLO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.2,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "03_hook_sala_1951",
+      "index": 3,
+      "chapter": 0,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Pero en 1951, en un aula silenciosa de Pensilvania, el psicólogo Solomon Asch sentó a ciento veintitrés estudiantes inteligentes frente a esas mismas tarjetas.",
+      "startSec": 13.62,
+      "endSec": 23.112,
+      "durSec": 9.492,
+      "blenderFrames24": 230,
+      "remotionStartFrame": 409,
+      "remotionDurFrames": 284,
+      "videoStaticPath": "renders/l02/03_hook_sala_1951.mp4",
+      "hudTag": "SWARTHMORE COLLEGE · 1951",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "04_hook_siete_extranos",
+      "index": 4,
+      "chapter": 0,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "No los amenazó. No les ofreció dinero. Ni siquiera había una bata blanca dando órdenes. Solo colocó a siete desconocidos alrededor de la misma mesa.",
+      "startSec": 23.112,
+      "endSec": 34.127,
+      "durSec": 11.015,
+      "blenderFrames24": 267,
+      "remotionStartFrame": 693,
+      "remotionDurFrames": 331,
+      "videoStaticPath": "renders/l02/04_hook_siete_extranos.mp4",
+      "hudTag": "CERO AMENAZAS · CERO PREMIOS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/heartbeat.wav",
+          "offsetSec": 0.4,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "05_hook_75_por_ciento",
+      "index": 5,
+      "chapter": 0,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "El resultado sacudió a la psicología moderna: tres de cada cuatro personas negaron lo que veían con sus propios ojos y repitieron en voz alta una mentira evidente.",
+      "startSec": 34.127,
+      "endSec": 42.513,
+      "durSec": 8.386,
+      "blenderFrames24": 204,
+      "remotionStartFrame": 1024,
+      "remotionDurFrames": 251,
+      "videoStaticPath": "renders/l02/05_hook_75_por_ciento.mp4",
+      "hudTag": "RESULTADO HISTÓRICO",
+      "overlay": {
+        "type": "stat",
+        "value": "75%",
+        "label": "CEDIÓ ANTE EL GRUPO AL MENOS UNA VEZ",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.1,
+          "volume": 0.72
+        }
+      ]
+    },
+    {
+      "id": "06_hook_giro_neuro",
+      "index": 6,
+      "chapter": 0,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Pero lo más inquietante no ocurrió en 1951. Cincuenta y cuatro años después, un escáner cerebral reveló algo escalofriante: muchos de ellos no estaban fingiendo.",
+      "startSec": 42.513,
+      "endSec": 53.278,
+      "durSec": 10.765,
+      "blenderFrames24": 261,
+      "remotionStartFrame": 1275,
+      "remotionDurFrames": 323,
+      "videoStaticPath": "renders/l02/06_hook_giro_neuro.mp4",
+      "hudTag": "GIRO NEUROLÓGICO · 2005",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/alarm_pulse.wav",
+          "offsetSec": 0.3,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "07_hook_promesa",
+      "index": 7,
+      "chapter": 0,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Hoy abrimos el Expediente cero dos: cómo siete extraños pueden reescribir tu realidad en segundos, y la regla exacta para blindar tu criterio.",
+      "startSec": 53.278,
+      "endSec": 61.761,
+      "durSec": 8.483,
+      "blenderFrames24": 206,
+      "remotionStartFrame": 1598,
+      "remotionDurFrames": 255,
+      "videoStaticPath": "renders/l02/07_hook_promesa.mp4",
+      "hudTag": "EXPEDIENTE #02 · ASCH 1951",
+      "overlay": {
+        "type": "quote",
+        "text": "«La mayoría de las personas prefieren equivocarse en grupo que tener razón en soledad.»",
+        "author": "EXPEDIENTE #02 · PSICOMISTERIO"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "08_c1_contexto_asch",
+      "index": 8,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": true,
+      "text": "Para entender por qué este experimento es tan perturbador, primero hay que desmontar un mito: Solomon Asch NO diseñó esta prueba para demostrar que somos ovejas.",
+      "startSec": 61.761,
+      "endSec": 70.217,
+      "durSec": 8.456,
+      "blenderFrames24": 205,
+      "remotionStartFrame": 1853,
+      "remotionDurFrames": 254,
+      "videoStaticPath": "renders/l02/08_c1_contexto_asch.mp4",
+      "hudTag": "CAPÍTULO 01 · EL ORIGEN",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "09_c1_hipotesis_original",
+      "index": 9,
+      "chapter": 1,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "De hecho, Asch creía exactamente lo contrario. Estaba convencido de que cuando la realidad física es clara e indiscutible, el ser humano defiende la verdad.",
+      "startSec": 70.217,
+      "endSec": 79.354,
+      "durSec": 9.137,
+      "blenderFrames24": 222,
+      "remotionStartFrame": 2107,
+      "remotionDurFrames": 274,
+      "videoStaticPath": "renders/l02/09_c1_hipotesis_original.mp4",
+      "hudTag": "HIPÓTESIS INICIAL DE ASCH",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "10_c1_critica_sherif",
+      "index": 10,
+      "chapter": 1,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "Años antes, otros psicólogos habían logrado influir en personas usando ilusiones ópticas borrosas en la oscuridad. Asch pensó que eso era fácil porque nadie sabía la respuesta.",
+      "startSec": 79.354,
+      "endSec": 89.659,
+      "durSec": 10.305,
+      "blenderFrames24": 250,
+      "remotionStartFrame": 2381,
+      "remotionDurFrames": 309,
+      "videoStaticPath": "renders/l02/10_c1_critica_sherif.mp4",
+      "hudTag": "AMBIGÜEDAD VS REALIDAD CLARA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "11_c1_diseno_brutal",
+      "index": 11,
+      "chapter": 1,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "Así que creó la tarea más simple del mundo: comparar una línea negra de referencia con tres líneas etiquetadas como A, B y C. Sin trucos ópticos. Sin ambigüedad.",
+      "startSec": 89.659,
+      "endSec": 99.647,
+      "durSec": 9.988,
+      "blenderFrames24": 242,
+      "remotionStartFrame": 2690,
+      "remotionDurFrames": 299,
+      "videoStaticPath": "renders/l02/11_c1_diseno_brutal.mp4",
+      "hudTag": "DISEÑO EXPERIMENTAL",
+      "overlay": {
+        "type": "asch_card",
+        "standard": 0.78,
+        "lines": [
+          0.42,
+          0.78,
+          0.56
+        ],
+        "highlight": null,
+        "label": "SIN ILUSIONES ÓPTICAS · DIFERENCIA EVIDENTE"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/card_flip.wav",
+          "offsetSec": 0.15,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "12_c1_la_invitacion",
+      "index": 12,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Al participante real se le decía que venía a una prueba rutinaria de percepción visual junto a otros siete estudiantes universitarios.",
+      "startSec": 99.647,
+      "endSec": 107.076,
+      "durSec": 7.429,
+      "blenderFrames24": 181,
+      "remotionStartFrame": 2989,
+      "remotionDurFrames": 223,
+      "videoStaticPath": "renders/l02/12_c1_la_invitacion.mp4",
+      "hudTag": "LA FACHADA DEL ESTUDIO",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "13_c1_siete_actores",
+      "index": 13,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Lo que el voluntario ignoraba era que los otros siete hombres sentados a su lado eran actores entrenados en secreto por el propio Asch.",
+      "startSec": 107.076,
+      "endSec": 114.021,
+      "durSec": 6.945,
+      "blenderFrames24": 169,
+      "remotionStartFrame": 3212,
+      "remotionDurFrames": 209,
+      "videoStaticPath": "renders/l02/13_c1_siete_actores.mp4",
+      "hudTag": "7 CÓMPLICES ENCUBIERTOS",
+      "overlay": {
+        "type": "stat",
+        "value": "7 vs 1",
+        "label": "SIETE ACTORES CONTRA UN SOLO SUJETO REAL",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "14_c1_silla_numero_siete",
+      "index": 14,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "La posición en la mesa tampoco era casualidad. Al sujeto real siempre se le asignaba el penúltimo asiento: la silla número siete.",
+      "startSec": 114.021,
+      "endSec": 121.922,
+      "durSec": 7.901,
+      "blenderFrames24": 192,
+      "remotionStartFrame": 3421,
+      "remotionDurFrames": 237,
+      "videoStaticPath": "renders/l02/14_c1_silla_numero_siete.mp4",
+      "hudTag": "INGENIERÍA ESPACIAL · SILLA #7",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/switch_click.wav",
+          "offsetSec": 0.2,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "15_c1_por_que_silla_7",
+      "index": 15,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Esa ubicación era letal: significaba que antes de abrir la boca, debía escuchar seis respuestas consecutivas en voz alta... y aún quedaba una última voz detrás de él.",
+      "startSec": 121.922,
+      "endSec": 130.847,
+      "durSec": 8.925,
+      "blenderFrames24": 217,
+      "remotionStartFrame": 3658,
+      "remotionDurFrames": 267,
+      "videoStaticPath": "renders/l02/15_c1_por_que_silla_7.mp4",
+      "hudTag": "PRESIÓN EN CASCADA",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "16_c1_ensayo_uno_calma",
+      "index": 16,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Comienza el experimento. Se muestra la primera tarjeta. Los seis primeros responden correctamente. El sujeto en la silla siete responde igual y se relaja.",
+      "startSec": 130.847,
+      "endSec": 141.848,
+      "durSec": 11.001,
+      "blenderFrames24": 267,
+      "remotionStartFrame": 3925,
+      "remotionDurFrames": 330,
+      "videoStaticPath": "renders/l02/16_c1_ensayo_uno_calma.mp4",
+      "hudTag": "ENSAYO 01 / 18 · NEUTRAL",
+      "overlay": {
+        "type": "asch_card",
+        "standard": 0.5,
+        "lines": [
+          0.5,
+          0.76,
+          0.3
+        ],
+        "highlight": "A",
+        "label": "ENSAYO 01 · TODOS COINCIDEN EN «A»"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/card_flip.wav",
+          "offsetSec": 0.1,
+          "volume": 0.5
+        },
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 2.2,
+          "volume": 0.35
+        }
+      ]
+    },
+    {
+      "id": "17_c1_ensayo_dos_confianza",
+      "index": 17,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Segunda tarjeta. Otra vez, todos aciertan en perfecta armonía. El cerebro del participante baja la guardia: está rodeado de gente normal con buena vista.",
+      "startSec": 141.848,
+      "endSec": 152.412,
+      "durSec": 10.564,
+      "blenderFrames24": 256,
+      "remotionStartFrame": 4255,
+      "remotionDurFrames": 317,
+      "videoStaticPath": "renders/l02/17_c1_ensayo_dos_confianza.mp4",
+      "hudTag": "ENSAYO 02 / 18 · CONFIANZA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/card_flip.wav",
+          "offsetSec": 0.05,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "18_c1_ensayo_tres_trampa",
+      "index": 18,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Y entonces llega el ensayo número tres. La respuesta correcta es claramente la línea B. Pero el primer actor, con tono aburrido y seguro, dice: «Línea C».",
+      "startSec": 152.412,
+      "endSec": 163.299,
+      "durSec": 10.887,
+      "blenderFrames24": 264,
+      "remotionStartFrame": 4572,
+      "remotionDurFrames": 327,
+      "videoStaticPath": "renders/l02/18_c1_ensayo_tres_trampa.mp4",
+      "hudTag": "ENSAYO 03 / 18 · PRIMER CRÍTICO",
+      "overlay": {
+        "type": "asch_card",
+        "standard": 0.64,
+        "lines": [
+          0.35,
+          0.64,
+          0.9
+        ],
+        "highlight": "C_WRONG",
+        "label": "ENSAYO CRÍTICO · EL GRUPO ELIGE «C»"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/card_flip.wav",
+          "offsetSec": 0.05,
+          "volume": 0.55
+        },
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 3.1,
+          "volume": 0.62
+        }
+      ]
+    },
+    {
+      "id": "19_c1_efecto_domino_voces",
+      "index": 19,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "El participante sonríe pensando que el primero se distrajo. Pero el segundo actor responde sin parpadear: «C». El tercero dice: «C». El cuarto: «C».",
+      "startSec": 163.299,
+      "endSec": 174.843,
+      "durSec": 11.544,
+      "blenderFrames24": 280,
+      "remotionStartFrame": 4899,
+      "remotionDurFrames": 346,
+      "videoStaticPath": "renders/l02/19_c1_efecto_domino_voces.mp4",
+      "hudTag": "UNANIMIDAD ARTIFICIAL",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/heartbeat.wav",
+          "offsetSec": 0.8,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "20_c1_cinco_y_seis",
+      "index": 20,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "El quinto y el sexto repiten exactamente la misma letra con absoluta serenidad. Nadie duda. Nadie bromea. Todos miran la línea gigante y juran que es igual a la mediana.",
+      "startSec": 174.843,
+      "endSec": 186.483,
+      "durSec": 11.64,
+      "blenderFrames24": 282,
+      "remotionStartFrame": 5245,
+      "remotionDurFrames": 349,
+      "videoStaticPath": "renders/l02/20_c1_cinco_y_seis.mp4",
+      "hudTag": "6 DE 6 EN CONTRA DE TUS OJOS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/heartbeat.wav",
+          "offsetSec": 0.2,
+          "volume": 0.65
+        }
+      ]
+    },
+    {
+      "id": "21_c1_silencio_silla_7",
+      "index": 21,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Se hace un silencio espeso en la habitación. El experimentador anota en silencio. Seis cabezas giran despacio hacia la silla número siete.",
+      "startSec": 186.483,
+      "endSec": 195.881,
+      "durSec": 9.398,
+      "blenderFrames24": 228,
+      "remotionStartFrame": 5594,
+      "remotionDurFrames": 282,
+      "videoStaticPath": "renders/l02/21_c1_silencio_silla_7.mp4",
+      "hudTag": "EL TURNO DEL SUJETO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/alarm_pulse.wav",
+          "offsetSec": 0.3,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "22_c1_pregunta_espectador",
+      "index": 22,
+      "chapter": 1,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Tienes cinco segundos para hablar delante de siete desconocidos. Tus ojos ven B, pero toda la sala dijo C. ¿Qué sale realmente de tu boca?",
+      "startSec": 195.881,
+      "endSec": 204.648,
+      "durSec": 8.767,
+      "blenderFrames24": 213,
+      "remotionStartFrame": 5876,
+      "remotionDurFrames": 263,
+      "videoStaticPath": "renders/l02/22_c1_pregunta_espectador.mp4",
+      "hudTag": "CONFLICTO INTERNO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "23_c2_reacciones_fisicas",
+      "index": 23,
+      "chapter": 2,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": true,
+      "text": "Las notas originales de Asch describen escenas casi cinematográficas. Al llegar su turno, los estudiantes abrían los ojos de par en par, se inclinaban sobre la mesa y entrecerraban la vista.",
+      "startSec": 204.648,
+      "endSec": 215.756,
+      "durSec": 11.108,
+      "blenderFrames24": 269,
+      "remotionStartFrame": 6139,
+      "remotionDurFrames": 334,
+      "videoStaticPath": "renders/l02/23_c2_reacciones_fisicas.mp4",
+      "hudTag": "CAPÍTULO 02 · EL VEREDICTO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "24_c2_sudor_y_duda",
+      "index": 24,
+      "chapter": 2,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Algunos empezaban a sudar en cuestión de segundos. Otros soltaban una risa nerviosa o murmuraban: «¿Estamos mirando la misma tarjeta?» antes de ceder.",
+      "startSec": 215.756,
+      "endSec": 224.624,
+      "durSec": 8.868,
+      "blenderFrames24": 215,
+      "remotionStartFrame": 6473,
+      "remotionDurFrames": 266,
+      "videoStaticPath": "renders/l02/24_c2_sudor_y_duda.mp4",
+      "hudTag": "ESTRÉS FISIOLÓGICO INMEDIATO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/heartbeat.wav",
+          "offsetSec": 0.3,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "25_c2_grupo_control",
+      "index": 25,
+      "chapter": 2,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Para saber si la prueba era difícil, Asch evaluó primero a un grupo de control respondiendo a solas. El margen de error fue ridículo: menos del uno por ciento.",
+      "startSec": 224.624,
+      "endSec": 233.844,
+      "durSec": 9.22,
+      "blenderFrames24": 224,
+      "remotionStartFrame": 6739,
+      "remotionDurFrames": 276,
+      "videoStaticPath": "renders/l02/25_c2_grupo_control.mp4",
+      "hudTag": "GRUPO CONTROL (A SOLAS)",
+      "overlay": {
+        "type": "stat",
+        "value": "< 1%",
+        "label": "TASA DE ERROR SIN PRESIÓN SOCIAL (0.7%)",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.25,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "26_c2_doce_ensayos_criticos",
+      "index": 26,
+      "chapter": 2,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "De los dieciocho ensayos de cada sesión, doce eran pruebas críticas donde los siete actores mentían al unísono. Doce asaltos psicológicos seguidos.",
+      "startSec": 233.844,
+      "endSec": 242.677,
+      "durSec": 8.833,
+      "blenderFrames24": 214,
+      "remotionStartFrame": 7015,
+      "remotionDurFrames": 265,
+      "videoStaticPath": "renders/l02/26_c2_doce_ensayos_criticos.mp4",
+      "hudTag": "12 ENSAYOS CRÍTICOS POR SESIÓN",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/card_flip.wav",
+          "offsetSec": 0.1,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "27_c2_cifra_37_pct",
+      "index": 27,
+      "chapter": 2,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Cuando los actores mintieron, la tasa de error se disparó de casi cero hasta un treinta y seis punto ocho por ciento. Más de una de cada tres respuestas fue una mentira.",
+      "startSec": 242.677,
+      "endSec": 252.393,
+      "durSec": 9.716,
+      "blenderFrames24": 236,
+      "remotionStartFrame": 7280,
+      "remotionDurFrames": 292,
+      "videoStaticPath": "renders/l02/27_c2_cifra_37_pct.mp4",
+      "hudTag": "TASA GLOBAL DE CONFORMIDAD",
+      "overlay": {
+        "type": "stat",
+        "value": "36.8%",
+        "label": "DE TODAS LAS RESPUESTAS CRÍTICAS FUERON FALSAS",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.2,
+          "volume": 0.65
+        }
+      ]
+    },
+    {
+      "id": "28_c2_cifra_75_pct",
+      "index": 28,
+      "chapter": 2,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Y al contar cuántos participantes cedieron al menos una vez durante la sesión, la cifra alcanzó el setenta y cinco por ciento. Tres de cada cuatro humanos.",
+      "startSec": 252.393,
+      "endSec": 261.709,
+      "durSec": 9.316,
+      "blenderFrames24": 226,
+      "remotionStartFrame": 7572,
+      "remotionDurFrames": 279,
+      "videoStaticPath": "renders/l02/28_c2_cifra_75_pct.mp4",
+      "hudTag": "CONFORMIDAD ACUMULADA",
+      "overlay": {
+        "type": "stat",
+        "value": "75%",
+        "label": "3 DE CADA 4 NEGARON LA REALIDAD",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.1,
+          "volume": 0.72
+        }
+      ]
+    },
+    {
+      "id": "29_c2_extremos_conformistas",
+      "index": 29,
+      "chapter": 2,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Aproximadamente un cinco por ciento se rindió en absolutamente todas las rondas, negando doce veces seguidas líneas que diferían por varios centímetros.",
+      "startSec": 261.709,
+      "endSec": 270.07,
+      "durSec": 8.361,
+      "blenderFrames24": 203,
+      "remotionStartFrame": 7851,
+      "remotionDurFrames": 251,
+      "videoStaticPath": "renders/l02/29_c2_extremos_conformistas.mp4",
+      "hudTag": "CONFORMIDAD TOTAL (5%)",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "30_c2_el_25_independiente",
+      "index": 30,
+      "chapter": 2,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Solo el veinticinco por ciento resistió de principio a fin sin dar nunca una respuesta falsa. Pero cuidado: tampoco fue un paseo tranquilo para ellos.",
+      "startSec": 270.07,
+      "endSec": 278.938,
+      "durSec": 8.868,
+      "blenderFrames24": 215,
+      "remotionStartFrame": 8102,
+      "remotionDurFrames": 266,
+      "videoStaticPath": "renders/l02/30_c2_el_25_independiente.mp4",
+      "hudTag": "LA MINORÍA RESISTENTE (25%)",
+      "overlay": {
+        "type": "stat",
+        "value": "25%",
+        "label": "RESISTIÓ LOS 12 ENSAYOS SIN CEDER",
+        "color": "emerald"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.15,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "31_c2_costo_de_resistir",
+      "index": 31,
+      "chapter": 2,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Incluso los estudiantes independientes confesaron después haberse sentido aislados, ansiosos y convencidos de que algo andaba mal con sus ojos o con su mente.",
+      "startSec": 278.938,
+      "endSec": 287.546,
+      "durSec": 8.608,
+      "blenderFrames24": 209,
+      "remotionStartFrame": 8368,
+      "remotionDurFrames": 258,
+      "videoStaticPath": "renders/l02/31_c2_costo_de_resistir.mp4",
+      "hudTag": "EL PRECIO DE DISENTIR",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "32_c2_sorpresa_de_asch",
+      "index": 32,
+      "chapter": 2,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "El propio Solomon Asch quedó perplejo. Había entrado al laboratorio esperando celebrar la independencia humana y salió con la prueba de cuán frágil es nuestro criterio.",
+      "startSec": 287.546,
+      "endSec": 297.204,
+      "durSec": 9.658,
+      "blenderFrames24": 234,
+      "remotionStartFrame": 8626,
+      "remotionDurFrames": 290,
+      "videoStaticPath": "renders/l02/32_c2_sorpresa_de_asch.mp4",
+      "hudTag": "LA PARADOJA DE ASCH",
+      "overlay": {
+        "type": "quote",
+        "text": "«Que jóvenes inteligentes y bienintencionados estén dispuestos a llamar blanco a lo negro es motivo de seria preocupación.»",
+        "author": "SOLOMON ASCH · SCIENTIFIC AMERICAN, 1955"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "33_c2_sin_autoridad",
+      "index": 33,
+      "chapter": 2,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Piénsalo bien: nadie los castigaría por discrepar. No perderían un empleo ni una calificación. Eran siete desconocidos que probablemente jamás volverían a ver.",
+      "startSec": 297.204,
+      "endSec": 307.393,
+      "durSec": 10.189,
+      "blenderFrames24": 247,
+      "remotionStartFrame": 8916,
+      "remotionDurFrames": 306,
+      "videoStaticPath": "renders/l02/33_c2_sin_autoridad.mp4",
+      "hudTag": "PRESIÓN SIN COACCIÓN",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "34_c2_pregunta_mecanica",
+      "index": 34,
+      "chapter": 2,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Si siete extraños sin ningún poder lograron doblar al setenta y cinco por ciento en una línea de tinta, ¿qué sucede cuando la presión viene de amigos, jefes o redes sociales?",
+      "startSec": 307.393,
+      "endSec": 316.284,
+      "durSec": 8.891,
+      "blenderFrames24": 216,
+      "remotionStartFrame": 9222,
+      "remotionDurFrames": 267,
+      "videoStaticPath": "renders/l02/34_c2_pregunta_mecanica.mp4",
+      "hudTag": "DE LA TINTA A LA VIDA REAL",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/alarm_pulse.wav",
+          "offsetSec": 0.2,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "35_c2_rehook_variaciones",
+      "index": 35,
+      "chapter": 2,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Pero Asch no cerró el expediente aquí. Decidió desarmar el fenómeno pieza por pieza, cambiando una sola variable en cada sala nueva.",
+      "startSec": 316.284,
+      "endSec": 324.1,
+      "durSec": 7.816,
+      "blenderFrames24": 190,
+      "remotionStartFrame": 9489,
+      "remotionDurFrames": 234,
+      "videoStaticPath": "renders/l02/35_c2_rehook_variaciones.mp4",
+      "hudTag": "INGENIERÍA DEL EXPERIMENTO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/switch_click.wav",
+          "offsetSec": 0.15,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "36_c2_transicion_c3",
+      "index": 36,
+      "chapter": 2,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Y lo que descubrió sobre el tamaño del grupo... y sobre el poder de una sola persona que se atreve a hablar, cambió la psicología social para siempre.",
+      "startSec": 324.1,
+      "endSec": 332.018,
+      "durSec": 7.918,
+      "blenderFrames24": 193,
+      "remotionStartFrame": 9723,
+      "remotionDurFrames": 238,
+      "videoStaticPath": "renders/l02/36_c2_transicion_c3.mp4",
+      "hudTag": "DOS HALLAZGOS DECISIVOS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "37_c3_pregunta_tamano",
+      "index": 37,
+      "chapter": 3,
+      "stage": "C_DATA",
+      "chapterIntro": true,
+      "text": "Primera pregunta de Asch: ¿cuántas personas hacen falta en una habitación para doblegar tu criterio? ¿Diez? ¿Veinte? ¿Una multitud?",
+      "startSec": 332.018,
+      "endSec": 341.263,
+      "durSec": 9.245,
+      "blenderFrames24": 224,
+      "remotionStartFrame": 9961,
+      "remotionDurFrames": 277,
+      "videoStaticPath": "renders/l02/37_c3_pregunta_tamano.mp4",
+      "hudTag": "CAPÍTULO 03 · EL NÚMERO MÁGICO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "38_c3_un_complice",
+      "index": 38,
+      "chapter": 3,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Cuando dejó al participante frente a un solo actor mintiendo, casi nadie cedió. La conformidad fue de apenas un tres por ciento. Uno contra uno, confías en tus ojos.",
+      "startSec": 341.263,
+      "endSec": 352.23,
+      "durSec": 10.967,
+      "blenderFrames24": 266,
+      "remotionStartFrame": 10238,
+      "remotionDurFrames": 329,
+      "videoStaticPath": "renders/l02/38_c3_un_complice.mp4",
+      "hudTag": "1 CÓMPLICE → 3%",
+      "overlay": {
+        "type": "stat",
+        "value": "3%",
+        "label": "CONFORMIDAD CON 1 SOLO CÓMPLICE",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/switch_click.wav",
+          "offsetSec": 0.15,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "39_c3_dos_complices",
+      "index": 39,
+      "chapter": 3,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Con dos cómplices de acuerdo en la mentira, la presión se empezó a sentir y la tasa saltó de golpe al trece por ciento.",
+      "startSec": 352.23,
+      "endSec": 358.562,
+      "durSec": 6.332,
+      "blenderFrames24": 154,
+      "remotionStartFrame": 10567,
+      "remotionDurFrames": 190,
+      "videoStaticPath": "renders/l02/39_c3_dos_complices.mp4",
+      "hudTag": "2 CÓMPLICES → 13%",
+      "overlay": {
+        "type": "stat",
+        "value": "13%",
+        "label": "CONFORMIDAD CON 2 CÓMPLICES",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/switch_click.wav",
+          "offsetSec": 0.15,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "40_c3_tres_numero_magico",
+      "index": 40,
+      "chapter": 3,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Pero al añadir un tercer cómplice ocurrió el punto de quiebre. Con apenas tres voces unánimes, la conformidad explotó hasta casi el treinta y dos por ciento.",
+      "startSec": 358.562,
+      "endSec": 367.464,
+      "durSec": 8.902,
+      "blenderFrames24": 216,
+      "remotionStartFrame": 10757,
+      "remotionDurFrames": 267,
+      "videoStaticPath": "renders/l02/40_c3_tres_numero_magico.mp4",
+      "hudTag": "EL NÚMERO MÁGICO · 3 PERSONAS",
+      "overlay": {
+        "type": "stat",
+        "value": "3 = 32%",
+        "label": "CON SOLO 3 PERSONAS EL EFECTO EXPLOTA",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.2,
+          "volume": 0.72
+        }
+      ]
+    },
+    {
+      "id": "41_c3_meseta_15",
+      "index": 41,
+      "chapter": 3,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Lo más asombroso llegó después: Asch subió la apuesta a cuatro, ocho y hasta quince actores en la sala. El porcentaje apenas se movió de ese techo del treinta y cinco por ciento.",
+      "startSec": 367.464,
+      "endSec": 377.698,
+      "durSec": 10.234,
+      "blenderFrames24": 248,
+      "remotionStartFrame": 11024,
+      "remotionDurFrames": 307,
+      "videoStaticPath": "renders/l02/41_c3_meseta_15.mp4",
+      "hudTag": "EFECTO MESETA (3 → 15)",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "42_c3_leccion_tres",
+      "index": 42,
+      "chapter": 3,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Grábate este dato: tu cerebro no necesita un estadio entero para dudar de sí mismo. Tres personas coordinadas activan prácticamente toda la presión tribal que eres capaz de sentir.",
+      "startSec": 377.698,
+      "endSec": 387.947,
+      "durSec": 10.249,
+      "blenderFrames24": 248,
+      "remotionStartFrame": 11331,
+      "remotionDurFrames": 307,
+      "videoStaticPath": "renders/l02/42_c3_leccion_tres.mp4",
+      "hudTag": "TRES VOCES BASTAN",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/alarm_pulse.wav",
+          "offsetSec": 0.2,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "43_c3_experimento_aliado",
+      "index": 43,
+      "chapter": 3,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Pero entonces Asch hizo su variación más esperanzadora. Volvió a llenar la sala de cómplices, salvo por un detalle: instruyó a UNO solo de ellos para que dijera la verdad.",
+      "startSec": 387.947,
+      "endSec": 397.84,
+      "durSec": 9.893,
+      "blenderFrames24": 240,
+      "remotionStartFrame": 11638,
+      "remotionDurFrames": 297,
+      "videoStaticPath": "renders/l02/43_c3_experimento_aliado.mp4",
+      "hudTag": "VARIACIÓN DEL ALIADO SOLITARIO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "44_c3_desplome_5_5",
+      "index": 44,
+      "chapter": 3,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "El hechizo se rompió al instante. Con un único aliado en toda la habitación, la conformidad se desplomó desde el treinta y siete por ciento hasta apenas un cinco punto cinco por ciento.",
+      "startSec": 397.84,
+      "endSec": 408.156,
+      "durSec": 10.316,
+      "blenderFrames24": 250,
+      "remotionStartFrame": 11935,
+      "remotionDurFrames": 310,
+      "videoStaticPath": "renders/l02/44_c3_desplome_5_5.mp4",
+      "hudTag": "COLAPSO DE LA PRESIÓN SOCIAL",
+      "overlay": {
+        "type": "stat",
+        "value": "37% → 5.5%",
+        "label": "UN SOLO ALIADO DESTRUYE EL 80% DE LA CONFORMIDAD",
+        "color": "emerald"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/shatter_relief.wav",
+          "offsetSec": 0.15,
+          "volume": 0.65
+        }
+      ]
+    },
+    {
+      "id": "45_c3_aliado_equivocado",
+      "index": 45,
+      "chapter": 3,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Y aquí viene el giro más genial de todo el estudio: en otra sala, el disidente NO decía la respuesta correcta, sino una tercera respuesta también equivocada, distinta a la mayoría.",
+      "startSec": 408.156,
+      "endSec": 418.026,
+      "durSec": 9.87,
+      "blenderFrames24": 239,
+      "remotionStartFrame": 12245,
+      "remotionDurFrames": 296,
+      "videoStaticPath": "renders/l02/45_c3_aliado_equivocado.mp4",
+      "hudTag": "GIRO INESPERADO · DISIDENTE ERRÓNEO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.15,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "46_c3_unanimidad_clave",
+      "index": 46,
+      "chapter": 3,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "¿Qué pasó? La conformidad volvió a derrumbarse hasta el nueve por ciento. La clave no era tener respaldo para tu respuesta; la clave era que se había roto la unanimidad.",
+      "startSec": 418.026,
+      "endSec": 428.189,
+      "durSec": 10.163,
+      "blenderFrames24": 246,
+      "remotionStartFrame": 12541,
+      "remotionDurFrames": 305,
+      "videoStaticPath": "renders/l02/46_c3_unanimidad_clave.mp4",
+      "hudTag": "UNANIMIDAD VS MAYORÍA",
+      "overlay": {
+        "type": "stat",
+        "value": "9%",
+        "label": "INCLUSO UN DISIDENTE EQUIVOCADO ROMPE EL HECHIZO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "47_c3_aliado_se_va",
+      "index": 47,
+      "chapter": 3,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Más aún: cuando Asch hizo que ese único aliado abandonara la sala a mitad de la prueba, la presión regresó de golpe y los sujetos volvieron a ceder casi al nivel original.",
+      "startSec": 428.189,
+      "endSec": 437.092,
+      "durSec": 8.903,
+      "blenderFrames24": 216,
+      "remotionStartFrame": 12846,
+      "remotionDurFrames": 267,
+      "videoStaticPath": "renders/l02/47_c3_aliado_se_va.mp4",
+      "hudTag": "RETORNO DE LA UNANIMIDAD",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/heartbeat.wav",
+          "offsetSec": 0.3,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "48_c3_respuesta_privada",
+      "index": 48,
+      "chapter": 3,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "En una última variación brillante, los siete actores seguían mintiendo en voz alta, pero el sujeto real ya no hablaba: escribía su respuesta en secreto en un papel.",
+      "startSec": 437.092,
+      "endSec": 445.759,
+      "durSec": 8.667,
+      "blenderFrames24": 211,
+      "remotionStartFrame": 13113,
+      "remotionDurFrames": 260,
+      "videoStaticPath": "renders/l02/48_c3_respuesta_privada.mp4",
+      "hudTag": "VARIACIÓN EN PRIVADO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/card_flip.wav",
+          "offsetSec": 0.2,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "49_c3_caida_en_papel",
+      "index": 49,
+      "chapter": 3,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Al eliminar la mirada pública del grupo, la conformidad cayó dos tercios de inmediato. Cuando nadie puede juzgarte en voz alta, recuperas tus ojos casi por completo.",
+      "startSec": 445.759,
+      "endSec": 455.429,
+      "durSec": 9.67,
+      "blenderFrames24": 235,
+      "remotionStartFrame": 13373,
+      "remotionDurFrames": 290,
+      "videoStaticPath": "renders/l02/49_c3_caida_en_papel.mp4",
+      "hudTag": "SIN MIRADA PÚBLICA",
+      "overlay": {
+        "type": "stat",
+        "value": "-66%",
+        "label": "CAÍDA DE CONFORMIDAD AL RESPONDER POR ESCRITO",
+        "color": "emerald"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.2,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "50_c3_entrevista_post",
+      "index": 50,
+      "chapter": 3,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Sin embargo, cuando Asch entrevistó en privado a los que sí habían cedido, descubrió algo que lo dejó helado: no todos lo hacían por miedo a quedar mal.",
+      "startSec": 455.429,
+      "endSec": 463.271,
+      "durSec": 7.841,
+      "blenderFrames24": 191,
+      "remotionStartFrame": 13663,
+      "remotionDurFrames": 235,
+      "videoStaticPath": "renders/l02/50_c3_entrevista_post.mp4",
+      "hudTag": "LAS ENTREVISTAS POSTERIORES",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "51_c3_rehook_cerebro",
+      "index": 51,
+      "chapter": 3,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Una minoría aseguraba con sinceridad que, al escuchar al grupo, la línea equivocada les había parecido igual. Durante décadas nadie supo si decían la verdad... hasta que llegó el escáner cerebral.",
+      "startSec": 463.271,
+      "endSec": 474.88,
+      "durSec": 11.609,
+      "blenderFrames24": 281,
+      "remotionStartFrame": 13898,
+      "remotionDurFrames": 348,
+      "videoStaticPath": "renders/l02/51_c3_rehook_cerebro.mp4",
+      "hudTag": "EL MISTERIO DE 54 AÑOS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "52_c4_dos_motores",
+      "index": 52,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": true,
+      "text": "La psicología social identificó dos fuerzas distintas que secuestran tu criterio en una sala de Asch: la influencia normativa y la influencia informativa.",
+      "startSec": 474.88,
+      "endSec": 482.72,
+      "durSec": 7.84,
+      "blenderFrames24": 191,
+      "remotionStartFrame": 14246,
+      "remotionDurFrames": 236,
+      "videoStaticPath": "renders/l02/52_c4_dos_motores.mp4",
+      "hudTag": "CAPÍTULO 04 · NEUROCIENCIA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "53_c4_normativa",
+      "index": 53,
+      "chapter": 4,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "La influencia normativa es el miedo al rechazo. Por dentro sabes perfectamente que la línea es B, pero dices C para no parecer extraño, terco o conflictivo.",
+      "startSec": 482.72,
+      "endSec": 492.247,
+      "durSec": 9.527,
+      "blenderFrames24": 231,
+      "remotionStartFrame": 14482,
+      "remotionDurFrames": 285,
+      "videoStaticPath": "renders/l02/53_c4_normativa.mp4",
+      "hudTag": "FUERZA 01 · INFLUENCIA NORMATIVA",
+      "overlay": {
+        "type": "quote",
+        "text": "«Sé que tengo razón, pero no quiero ser el único raro de la sala.»",
+        "author": "INFLUENCIA NORMATIVA · CUMPLIMIENTO PÚBLICO"
+      },
+      "sfx": []
+    },
+    {
+      "id": "54_c4_informativa",
+      "index": 54,
+      "chapter": 4,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "La influencia informativa es más sutil y peligrosa. Tu cerebro asume que si seis personas serias ven C, quizá tu perspectiva falla y ellas poseen mejor información.",
+      "startSec": 492.247,
+      "endSec": 501.87,
+      "durSec": 9.623,
+      "blenderFrames24": 233,
+      "remotionStartFrame": 14767,
+      "remotionDurFrames": 289,
+      "videoStaticPath": "renders/l02/54_c4_informativa.mp4",
+      "hudTag": "FUERZA 02 · INFLUENCIA INFORMATIVA",
+      "overlay": {
+        "type": "quote",
+        "text": "«No pueden estar todos equivocados... seguro estoy mirando mal.»",
+        "author": "INFLUENCIA INFORMATIVA · DUDA INTERNA"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/heartbeat.wav",
+          "offsetSec": 0.4,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "55_c4_berns_2005",
+      "index": 55,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "En el año 2005, el neurocientífico Gregory Berns, de la Universidad de Emory, decidió resolver el enigma definitivo usando resonancia magnética funcional en tiempo real.",
+      "startSec": 501.87,
+      "endSec": 511.787,
+      "durSec": 9.917,
+      "blenderFrames24": 241,
+      "remotionStartFrame": 15056,
+      "remotionDurFrames": 298,
+      "videoStaticPath": "renders/l02/55_c4_berns_2005.mp4",
+      "hudTag": "EMORY UNIVERSITY · BERNS 2005",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/switch_click.wav",
+          "offsetSec": 0.2,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "56_c4_diseno_fmri",
+      "index": 56,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Replicó el experimento de Asch dentro de un escáner cerebral mientras los voluntarios comparaban figuras geométricas en tres dimensiones y escuchaban respuestas falsas de un grupo.",
+      "startSec": 511.787,
+      "endSec": 521.197,
+      "durSec": 9.41,
+      "blenderFrames24": 228,
+      "remotionStartFrame": 15354,
+      "remotionDurFrames": 282,
+      "videoStaticPath": "renders/l02/56_c4_diseno_fmri.mp4",
+      "hudTag": "ASCH DENTRO DE UN ESCÁNER fMRI",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/alarm_pulse.wav",
+          "offsetSec": 0.3,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "57_c4_hipotesis_prefrontal",
+      "index": 57,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Si la gente solo mentía por educación, el escáner debería haber iluminado la corteza prefrontal: la zona del cálculo consciente, la estrategia social y la decisión voluntaria.",
+      "startSec": 521.197,
+      "endSec": 530.667,
+      "durSec": 9.47,
+      "blenderFrames24": 230,
+      "remotionStartFrame": 15636,
+      "remotionDurFrames": 284,
+      "videoStaticPath": "renders/l02/57_c4_hipotesis_prefrontal.mp4",
+      "hudTag": "PREDICCIÓN · CORTEZA PREFRONTAL",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "58_c4_bomba_corteza_visual",
+      "index": 58,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Pero la pantalla mostró un bombazo científico. Cuando los participantes cedían al error del grupo, la región que cambiaba drásticamente era la corteza occipital y parietal.",
+      "startSec": 530.667,
+      "endSec": 540.514,
+      "durSec": 9.847,
+      "blenderFrames24": 239,
+      "remotionStartFrame": 15920,
+      "remotionDurFrames": 295,
+      "videoStaticPath": "renders/l02/58_c4_bomba_corteza_visual.mp4",
+      "hudTag": "HALLAZGO · CORTEZA VISUAL",
+      "overlay": {
+        "type": "stat",
+        "value": "CORTEZA VISUAL",
+        "label": "LA PRESIÓN SOCIAL ALTERA LA PERCEPCIÓN MISMA",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.72
+        }
+      ]
+    },
+    {
+      "id": "59_c4_que_significa_visual",
+      "index": 59,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Esas son las áreas encargadas de la percepción visual y la rotación espacial. Dicho sin rodeos: la presión social no solo modifica lo que dices; puede alterar lo que tu cerebro procesa que está viendo.",
+      "startSec": 540.514,
+      "endSec": 551.999,
+      "durSec": 11.485,
+      "blenderFrames24": 278,
+      "remotionStartFrame": 16215,
+      "remotionDurFrames": 345,
+      "videoStaticPath": "renders/l02/59_c4_que_significa_visual.mp4",
+      "hudTag": "DISTORSIÓN PERCEPTIVA REAL",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "60_c4_amigdala_resistir",
+      "index": 60,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Y espera a ver qué ocurrió en el cerebro de los valientes que SÍ se atrevieron a llevarle la contraria al grupo y decir la verdad.",
+      "startSec": 551.999,
+      "endSec": 558.352,
+      "durSec": 6.353,
+      "blenderFrames24": 155,
+      "remotionStartFrame": 16560,
+      "remotionDurFrames": 191,
+      "videoStaticPath": "renders/l02/60_c4_amigdala_resistir.mp4",
+      "hudTag": "EL CEREBRO DEL DISIDENTE",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "61_c4_fuego_amigdala",
+      "index": 61,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "En el instante exacto de disentir, se encendió en rojo brillante la amígdala: el centro cerebral del miedo, la alarma y el dolor emocional ante una amenaza.",
+      "startSec": 558.352,
+      "endSec": 566.972,
+      "durSec": 8.62,
+      "blenderFrames24": 209,
+      "remotionStartFrame": 16751,
+      "remotionDurFrames": 258,
+      "videoStaticPath": "renders/l02/61_c4_fuego_amigdala.mp4",
+      "hudTag": "ACTIVACIÓN DE LA AMÍGDALA",
+      "overlay": {
+        "type": "stat",
+        "value": "AMÍGDALA",
+        "label": "DISENTIR ACTIVA EL CIRCUITO CEREBRAL DEL MIEDO",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/alarm_pulse.wav",
+          "offsetSec": 0.15,
+          "volume": 0.65
+        },
+        {
+          "file": "audio/l02/sfx/heartbeat.wav",
+          "offsetSec": 1.4,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "62_c4_origen_evolutivo",
+      "index": 62,
+      "chapter": 4,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Para entender por qué duele físicamente contradecir a siete desconocidos, tenemos que retroceder cien mil años. En la sabana ancestral, contradecir a la tribu podía significar el destierro.",
+      "startSec": 566.972,
+      "endSec": 577.666,
+      "durSec": 10.694,
+      "blenderFrames24": 259,
+      "remotionStartFrame": 17009,
+      "remotionDurFrames": 321,
+      "videoStaticPath": "renders/l02/62_c4_origen_evolutivo.mp4",
+      "hudTag": "MEMORIA EVOLUTIVA · LA TRIBU",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "63_c4_destierro_muerte",
+      "index": 63,
+      "chapter": 4,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Y el destierro equivalía a morir solo en cuestión de días. Tu cerebro evolucionó bajo una ecuación brutal: equivocarse con el grupo es sobrevivible; tener razón solo puede ser mortal.",
+      "startSec": 577.666,
+      "endSec": 588.209,
+      "durSec": 10.543,
+      "blenderFrames24": 256,
+      "remotionStartFrame": 17330,
+      "remotionDurFrames": 316,
+      "videoStaticPath": "renders/l02/63_c4_destierro_muerte.mp4",
+      "hudTag": "SUPERVIVENCIA VS VERDAD",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.2,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "64_c4_hardware_antiguo",
+      "index": 64,
+      "chapter": 4,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Hoy ya no vivimos en la sabana, pero seguimos cargando exactamente el mismo hardware neuronal dentro del cráneo.",
+      "startSec": 588.209,
+      "endSec": 593.978,
+      "durSec": 5.769,
+      "blenderFrames24": 141,
+      "remotionStartFrame": 17646,
+      "remotionDurFrames": 173,
+      "videoStaticPath": "renders/l02/64_c4_hardware_antiguo.mp4",
+      "hudTag": "HARDWARE ANTIGUO · MUNDO MODERNO",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "65_c4_transicion_c5",
+      "index": 65,
+      "chapter": 4,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "Y aunque ya nadie te siente frente a tarjetas de cartón en 1951, la sala de Solomon Asch nunca cerró sus puertas. Solo cambió de mobiliario.",
+      "startSec": 593.978,
+      "endSec": 603.841,
+      "durSec": 9.863,
+      "blenderFrames24": 239,
+      "remotionStartFrame": 17819,
+      "remotionDurFrames": 296,
+      "videoStaticPath": "renders/l02/65_c4_transicion_c5.mp4",
+      "hudTag": "LA SALA SIGUE ABIERTA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "66_c5_reunion_oficina",
+      "index": 66,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": true,
+      "text": "Piensa en la última reunión de trabajo donde seis personas asintieron con entusiasmo ante una mala idea o un plazo imposible.",
+      "startSec": 603.841,
+      "endSec": 610.61,
+      "durSec": 6.769,
+      "blenderFrames24": 165,
+      "remotionStartFrame": 18115,
+      "remotionDurFrames": 203,
+      "videoStaticPath": "renders/l02/66_c5_reunion_oficina.mp4",
+      "hudTag": "CAPÍTULO 05 · LA SALA DE ASCH HOY",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "67_c5_silla_7_corporativa",
+      "index": 67,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "Tú viste el fallo de inmediato. Sabías que la línea B era la correcta. Pero miraste seis rostros asintiendo, sentiste el pinchazo en la amígdala... y preferiste callar.",
+      "startSec": 610.61,
+      "endSec": 621.034,
+      "durSec": 10.424,
+      "blenderFrames24": 253,
+      "remotionStartFrame": 18318,
+      "remotionDurFrames": 313,
+      "videoStaticPath": "renders/l02/67_c5_silla_7_corporativa.mp4",
+      "hudTag": "LA SILLA #7 EN LA OFICINA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/heartbeat.wav",
+          "offsetSec": 0.3,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "68_c5_pensamiento_grupal",
+      "index": 68,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "En psicología organizacional esto se llama pensamiento grupal. Empresas multimillonarias han quebrado y desastres históricos han ocurrido porque nadie quiso ser el primero en romper la unanimidad.",
+      "startSec": 621.034,
+      "endSec": 632.059,
+      "durSec": 11.025,
+      "blenderFrames24": 267,
+      "remotionStartFrame": 18631,
+      "remotionDurFrames": 331,
+      "videoStaticPath": "renders/l02/68_c5_pensamiento_grupal.mp4",
+      "hudTag": "GROUPTHINK · PENSAMIENTO GRUPAL",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "69_c5_redes_sociales",
+      "index": 69,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "Ahora mira la pantalla de tu celular. Antes de leer una noticia o evaluar un producto, el algoritmo te muestra cincuenta mil me gusta, reseñas de cinco estrellas y comentarios todos iguales.",
+      "startSec": 632.059,
+      "endSec": 643.106,
+      "durSec": 11.047,
+      "blenderFrames24": 268,
+      "remotionStartFrame": 18962,
+      "remotionDurFrames": 331,
+      "videoStaticPath": "renders/l02/69_c5_redes_sociales.mp4",
+      "hudTag": "CÓMPLICES DIGITALES",
+      "overlay": {
+        "type": "stat",
+        "value": "50,000 ❤",
+        "label": "LOS CONTADORES SOCIALES SON TUS 7 CÓMPLICES HOY",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/switch_click.wav",
+          "offsetSec": 0.2,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "70_c5_algoritmo_silla_7",
+      "index": 70,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "Sin darte cuenta, las redes sociales te sientan cada mañana en la silla número siete: te obligan a escuchar el veredicto de la multitud ANTES de formar el tuyo propio.",
+      "startSec": 643.106,
+      "endSec": 651.76,
+      "durSec": 8.654,
+      "blenderFrames24": 210,
+      "remotionStartFrame": 19293,
+      "remotionDurFrames": 260,
+      "videoStaticPath": "renders/l02/70_c5_algoritmo_silla_7.mp4",
+      "hudTag": "CONFORMIDAD ALGORÍTMICA",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "71_c5_burbujas_eco",
+      "index": 71,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "Y recuerda el número mágico de Asch: bastan tres comentarios seguros en el mismo sentido al principio de un hilo para que miles de lectores repitan la misma postura sin verificar nada.",
+      "startSec": 651.76,
+      "endSec": 661.381,
+      "durSec": 9.621,
+      "blenderFrames24": 233,
+      "remotionStartFrame": 19553,
+      "remotionDurFrames": 288,
+      "videoStaticPath": "renders/l02/71_c5_burbujas_eco.mp4",
+      "hudTag": "EFECTO CASCADA EN REDES",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/alarm_pulse.wav",
+          "offsetSec": 0.25,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "72_c5_prueba_social_marketing",
+      "index": 72,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "El marketing moderno lo explota a diario con etiquetas de «el más vendido», colas artificiales y risas grabadas: diseñar consenso visible apaga tu escepticismo en milisegundos.",
+      "startSec": 661.381,
+      "endSec": 671.345,
+      "durSec": 9.964,
+      "blenderFrames24": 242,
+      "remotionStartFrame": 19841,
+      "remotionDurFrames": 299,
+      "videoStaticPath": "renders/l02/72_c5_prueba_social_marketing.mp4",
+      "hudTag": "PRUEBA SOCIAL FABRICADA",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "73_c5_revelacion_milgram",
+      "index": 73,
+      "chapter": 5,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Y aquí viene una conexión histórica que casi nadie conoce, y que une directamente este Expediente cero dos con nuestro Expediente cero uno.",
+      "startSec": 671.345,
+      "endSec": 678.845,
+      "durSec": 7.5,
+      "blenderFrames24": 182,
+      "remotionStartFrame": 20140,
+      "remotionDurFrames": 225,
+      "videoStaticPath": "renders/l02/73_c5_revelacion_milgram.mp4",
+      "hudTag": "CONEXIÓN SECRETA · EXP. #01 × #02",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.1,
+          "volume": 0.65
+        }
+      ]
+    },
+    {
+      "id": "74_c5_milgram_alumno_asch",
+      "index": 74,
+      "chapter": 5,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Stanley Milgram, el famoso creador del experimento de las descargas eléctricas en Yale, fue alumno de doctorado y asistente de investigación del propio Solomon Asch.",
+      "startSec": 678.845,
+      "endSec": 687.726,
+      "durSec": 8.881,
+      "blenderFrames24": 216,
+      "remotionStartFrame": 20365,
+      "remotionDurFrames": 267,
+      "videoStaticPath": "renders/l02/74_c5_milgram_alumno_asch.mp4",
+      "hudTag": "MAESTRO Y DISCÍPULO",
+      "overlay": {
+        "type": "quote",
+        "text": "Stanley Milgram trabajó directamente bajo la mentoría de Solomon Asch antes de diseñar su célebre experimento en Yale (1961).",
+        "author": "ARCHIVO HISTÓRICO · HARVARD / PRINCETON"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.15,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "75_c5_pregunta_de_milgram",
+      "index": 75,
+      "chapter": 5,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Milgram observó las líneas de Asch y se hizo una pregunta mucho más oscura: si la gente cede ante un grupo por una línea inofensiva, ¿qué haría si el grupo o una autoridad le ordenara dañar a otro ser humano?",
+      "startSec": 687.726,
+      "endSec": 698.15,
+      "durSec": 10.424,
+      "blenderFrames24": 253,
+      "remotionStartFrame": 20632,
+      "remotionDurFrames": 313,
+      "videoStaticPath": "renders/l02/75_c5_pregunta_de_milgram.mp4",
+      "hudTag": "DE LAS LÍNEAS A LOS 450 VOLTIOS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "76_c5_diferencia_clave",
+      "index": 76,
+      "chapter": 5,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Juntos dibujan las dos mitades de nuestra vulnerabilidad: Milgram probó cómo la autoridad vertical apaga tu brújula moral; Asch probó cómo la presión horizontal de tus iguales distorsiona tu realidad.",
+      "startSec": 698.15,
+      "endSec": 708.183,
+      "durSec": 10.033,
+      "blenderFrames24": 243,
+      "remotionStartFrame": 20945,
+      "remotionDurFrames": 300,
+      "videoStaticPath": "renders/l02/76_c5_diferencia_clave.mp4",
+      "hudTag": "AUTORIDAD VERTICAL VS PRESIÓN HORIZONTAL",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "77_c5_dos_fuerzas_juntas",
+      "index": 77,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "Cuando ambas fuerzas se combinan en el mundo real —un líder carismático arriba y una mayoría aplaudiendo a los lados—, la independencia individual casi desaparece por completo.",
+      "startSec": 708.183,
+      "endSec": 717.604,
+      "durSec": 9.421,
+      "blenderFrames24": 229,
+      "remotionStartFrame": 21245,
+      "remotionDurFrames": 283,
+      "videoStaticPath": "renders/l02/77_c5_dos_fuerzas_juntas.mp4",
+      "hudTag": "LA PINZA PSICOLÓGICA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0.2,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "78_c5_replicacion_moderna",
+      "index": 78,
+      "chapter": 5,
+      "stage": "C_DATA",
+      "chapterIntro": false,
+      "text": "Y si crees que hoy somos más rebeldes que en los años cincuenta, los metaanálisis en más de diecisiete países confirman que aunque el porcentaje varía según la cultura, el mecanismo sigue intacto.",
+      "startSec": 717.604,
+      "endSec": 727.826,
+      "durSec": 10.222,
+      "blenderFrames24": 248,
+      "remotionStartFrame": 21528,
+      "remotionDurFrames": 307,
+      "videoStaticPath": "renders/l02/78_c5_replicacion_moderna.mp4",
+      "hudTag": "METAANÁLISIS EN 17 PAÍSES",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "79_c5_nadie_inmune",
+      "index": 79,
+      "chapter": 5,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "La inteligencia académica tampoco te vacuna. Los sujetos de Swarthmore eran estudiantes brillantes de una universidad de élite, y aun así el setenta y cinco por ciento cayó.",
+      "startSec": 727.826,
+      "endSec": 737.59,
+      "durSec": 9.764,
+      "blenderFrames24": 237,
+      "remotionStartFrame": 21835,
+      "remotionDurFrames": 293,
+      "videoStaticPath": "renders/l02/79_c5_nadie_inmune.mp4",
+      "hudTag": "EL MITO DE LA INVULNERABILIDAD",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "80_c5_transicion_antidoto",
+      "index": 80,
+      "chapter": 5,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Entonces, si tu amígdala y tu corteza visual conspiran para que sigas a la manada, ¿existe una forma práctica de recuperar tu criterio sin aislarte del mundo? Sí. Y está escondida en los propios datos de Asch.",
+      "startSec": 737.59,
+      "endSec": 750.567,
+      "durSec": 12.977,
+      "blenderFrames24": 314,
+      "remotionStartFrame": 22128,
+      "remotionDurFrames": 389,
+      "videoStaticPath": "renders/l02/80_c5_transicion_antidoto.mp4",
+      "hudTag": "CÓMO BLINDAR TU CRITERIO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "81_c6_regla_1_titulo",
+      "index": 81,
+      "chapter": 6,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": true,
+      "text": "Herramienta número uno: la regla del anclaje privado de tres segundos. Recuerda qué pasó cuando los participantes escribieron su respuesta en un papel antes de exponerse al grupo.",
+      "startSec": 750.567,
+      "endSec": 760.531,
+      "durSec": 9.964,
+      "blenderFrames24": 242,
+      "remotionStartFrame": 22517,
+      "remotionDurFrames": 299,
+      "videoStaticPath": "renders/l02/81_c6_regla_1_titulo.mp4",
+      "hudTag": "CAPÍTULO 06 · ANTÍDOTO 01 / 03",
+      "overlay": {
+        "type": "stat",
+        "value": "3 SEGUNDOS",
+        "label": "ANCLA TU VEREDICTO EN PRIVADO ANTES DE ESCUCHAR",
+        "color": "emerald"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "82_c6_regla_1_aplicacion",
+      "index": 82,
+      "chapter": 6,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Antes de abrir los comentarios de un video polémico o antes de escuchar a seis colegas opinar en una reunión, pregúntate durante tres segundos: «¿Qué pienso yo exactamente sobre esto?» y anótalo.",
+      "startSec": 760.531,
+      "endSec": 770.732,
+      "durSec": 10.201,
+      "blenderFrames24": 247,
+      "remotionStartFrame": 22816,
+      "remotionDurFrames": 306,
+      "videoStaticPath": "renders/l02/82_c6_regla_1_aplicacion.mp4",
+      "hudTag": "FIJA TU PUNTO DE PARTIDA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.25,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "83_c6_regla_1_efecto",
+      "index": 83,
+      "chapter": 6,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Ese compromiso previo actúa como un ancla cognitiva: impide que la primera ola de opiniones ajenas reescriba tu percepción antes de que siquiera la hayas formulado.",
+      "startSec": 770.732,
+      "endSec": 779.234,
+      "durSec": 8.502,
+      "blenderFrames24": 207,
+      "remotionStartFrame": 23122,
+      "remotionDurFrames": 255,
+      "videoStaticPath": "renders/l02/83_c6_regla_1_efecto.mp4",
+      "hudTag": "ANCLA COGNITIVA ACTIVA",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "84_c6_regla_2_titulo",
+      "index": 84,
+      "chapter": 6,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "Herramienta número dos: etiqueta la alarma de tu amígdala. Cuando todos coincidan y sientas ese nudo en el estómago al querer discrepar, detente y nómbralo por su nombre real.",
+      "startSec": 779.234,
+      "endSec": 789.4,
+      "durSec": 10.166,
+      "blenderFrames24": 246,
+      "remotionStartFrame": 23377,
+      "remotionDurFrames": 305,
+      "videoStaticPath": "renders/l02/84_c6_regla_2_titulo.mp4",
+      "hudTag": "ANTÍDOTO 02 / 03 · REETIQUETADO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/switch_click.wav",
+          "offsetSec": 0.15,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "85_c6_regla_2_dialogo",
+      "index": 85,
+      "chapter": 6,
+      "stage": "E_BRAIN",
+      "chapterIntro": false,
+      "text": "No significa que estés equivocado. Es solo tu cerebro ancestral sonando una sirena de hace cien mil años por miedo a la expulsión tribal. Separar la emoción del dato te devuelve el control.",
+      "startSec": 789.4,
+      "endSec": 800.731,
+      "durSec": 11.331,
+      "blenderFrames24": 274,
+      "remotionStartFrame": 23682,
+      "remotionDurFrames": 340,
+      "videoStaticPath": "renders/l02/85_c6_regla_2_dialogo.mp4",
+      "hudTag": "INCOMODIDAD ≠ ERROR",
+      "overlay": {
+        "type": "quote",
+        "text": "«Sentir incomodidad al contradecir a un grupo es una señal evolutiva, no una prueba de que estés equivocado.»",
+        "author": "ANTÍDOTO COGNITIVO #02"
+      },
+      "sfx": []
+    },
+    {
+      "id": "86_c6_regla_3_titulo",
+      "index": 86,
+      "chapter": 6,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "Y herramienta número tres, la más poderosa de todas: conviértete en el aliado del cinco punto cinco por ciento.",
+      "startSec": 800.731,
+      "endSec": 807.136,
+      "durSec": 6.405,
+      "blenderFrames24": 156,
+      "remotionStartFrame": 24022,
+      "remotionDurFrames": 192,
+      "videoStaticPath": "renders/l02/86_c6_regla_3_titulo.mp4",
+      "hudTag": "ANTÍDOTO 03 / 03 · EL ALIADO",
+      "overlay": {
+        "type": "stat",
+        "value": "5.5%",
+        "label": "TU SOLA VOZ LIBERA AL RESTO DE LA SALA",
+        "color": "emerald"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/shatter_relief.wav",
+          "offsetSec": 0.15,
+          "volume": 0.62
+        }
+      ]
+    },
+    {
+      "id": "87_c6_regla_3_efecto_social",
+      "index": 87,
+      "chapter": 6,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "No necesitas gritar ni atacar a nadie. Basta una frase serena y curiosa: «Yo estoy viendo un dato distinto, ¿podemos revisarlo un segundo?». Ese gesto rompe la unanimidad.",
+      "startSec": 807.136,
+      "endSec": 818.067,
+      "durSec": 10.931,
+      "blenderFrames24": 265,
+      "remotionStartFrame": 24214,
+      "remotionDurFrames": 328,
+      "videoStaticPath": "renders/l02/87_c6_regla_3_efecto_social.mp4",
+      "hudTag": "DISENTIR CON SERENIDAD",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "88_c6_regla_3_liberar_otros",
+      "index": 88,
+      "chapter": 6,
+      "stage": "D_ALLY",
+      "chapterIntro": false,
+      "text": "En el momento en que tú te atreves a ser la primera grieta en el muro, no solo te salvas tú: le das permiso invisible a las otras tres personas de la sala que pensaban igual y callaban por miedo.",
+      "startSec": 818.067,
+      "endSec": 827.713,
+      "durSec": 9.646,
+      "blenderFrames24": 234,
+      "remotionStartFrame": 24542,
+      "remotionDurFrames": 289,
+      "videoStaticPath": "renders/l02/88_c6_regla_3_liberar_otros.mp4",
+      "hudTag": "ROMPER EL MURO DE SILENCIO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.2,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "89_c6_regla_lideres",
+      "index": 89,
+      "chapter": 6,
+      "stage": "F_MODERN",
+      "chapterIntro": false,
+      "text": "Y si alguna vez lideras un equipo, aplica el truco inverso de Asch: pide las opiniones por escrito antes de debatir en voz alta y habla tú al final, para no convertirte en el primer cómplice.",
+      "startSec": 827.713,
+      "endSec": 837.512,
+      "durSec": 9.799,
+      "blenderFrames24": 238,
+      "remotionStartFrame": 24831,
+      "remotionDurFrames": 294,
+      "videoStaticPath": "renders/l02/89_c6_regla_lideres.mp4",
+      "hudTag": "PARA LÍDERES Y EQUIPOS",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "90_c6_sintesis_visual",
+      "index": 90,
+      "chapter": 6,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "Al final, el experimento de Solomon Asch en 1951 nunca trató realmente sobre líneas dibujadas en cartón.",
+      "startSec": 837.512,
+      "endSec": 844.917,
+      "durSec": 7.405,
+      "blenderFrames24": 180,
+      "remotionStartFrame": 25125,
+      "remotionDurFrames": 223,
+      "videoStaticPath": "renders/l02/90_c6_sintesis_visual.mp4",
+      "hudTag": "LA VERDADERA LECCIÓN",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "91_c6_sintesis_espejo",
+      "index": 91,
+      "chapter": 6,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Trató sobre la frágil frontera entre pertenecer a un grupo y permanecer fiel a la realidad. Sobre lo fácil que es ceder hoy en algo diminuto y acostumbrarse mañana a callar en lo importante.",
+      "startSec": 844.917,
+      "endSec": 854.988,
+      "durSec": 10.071,
+      "blenderFrames24": 244,
+      "remotionStartFrame": 25348,
+      "remotionDurFrames": 302,
+      "videoStaticPath": "renders/l02/91_c6_sintesis_espejo.mp4",
+      "hudTag": "PERTENECER VS VER CLARO",
+      "overlay": null,
+      "sfx": []
+    },
+    {
+      "id": "92_c6_pregunta_debate",
+      "index": 92,
+      "chapter": 6,
+      "stage": "A_SWARTHMORE",
+      "chapterIntro": false,
+      "text": "Ahora te dejo una pregunta honesta para los comentarios: ¿recuerdas alguna vez en que callaste o asentiste sabiendo perfectamente que la mayoría estaba equivocada? Cuéntalo abajo, te leo.",
+      "startSec": 854.988,
+      "endSec": 865.79,
+      "durSec": 10.802,
+      "blenderFrames24": 262,
+      "remotionStartFrame": 25650,
+      "remotionDurFrames": 324,
+      "videoStaticPath": "renders/l02/92_c6_pregunta_debate.mp4",
+      "hudTag": "DEBATE EN COMENTARIOS",
+      "overlay": {
+        "type": "quote",
+        "text": "¿Alguna vez asentiste ante un grupo sabiendo que estaban equivocados? Cuéntalo abajo 👇",
+        "author": "PREGUNTA DEL EXPEDIENTE #02"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/ding_clinical.wav",
+          "offsetSec": 0.2,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "93_c6_puente_l01",
+      "index": 93,
+      "chapter": 6,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Si todavía no has visto qué ocurrió cuando el discípulo de Asch, Stanley Milgram, llevó esta idea al extremo con descargas de cuatrocientos cincuenta voltios, te dejo el Expediente cero uno aquí en pantalla.",
+      "startSec": 865.79,
+      "endSec": 876.556,
+      "durSec": 10.766,
+      "blenderFrames24": 261,
+      "remotionStartFrame": 25974,
+      "remotionDurFrames": 323,
+      "videoStaticPath": "renders/l02/93_c6_puente_l01.mp4",
+      "hudTag": "VER EXPEDIENTE #01 · MILGRAM",
+      "overlay": {
+        "type": "stat",
+        "value": "EXPEDIENTE #01",
+        "label": "EL EXPERIMENTO DE MILGRAM (YALE, 1961)",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/switch_click.wav",
+          "offsetSec": 0.2,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "94_c6_teaser_l03",
+      "index": 94,
+      "chapter": 6,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Y en nuestro próximo expediente vamos a entrar todavía más profundo en tu mente: los siete bugs invisibles de tu cerebro que sabotean tus decisiones todos los días sin que lo notes.",
+      "startSec": 876.556,
+      "endSec": 885.694,
+      "durSec": 9.138,
+      "blenderFrames24": 222,
+      "remotionStartFrame": 26297,
+      "remotionDurFrames": 274,
+      "videoStaticPath": "renders/l02/94_c6_teaser_l03.mp4",
+      "hudTag": "PRÓXIMAMENTE · EXPEDIENTE #03",
+      "overlay": {
+        "type": "stat",
+        "value": "EXPEDIENTE #03",
+        "label": "7 BUGS INVISIBLES DE TU CEREBRO",
+        "color": "cyan"
+      },
+      "sfx": []
+    },
+    {
+      "id": "95_c6_suscripcion",
+      "index": 95,
+      "chapter": 6,
+      "stage": "G_ANTIDOTE",
+      "chapterIntro": false,
+      "text": "Suscríbete a PsicoMisterio y activa la campana para no perderte ese expediente. Recuerda: cada vez que entiendes un sesgo, pierde poder sobre ti.",
+      "startSec": 885.694,
+      "endSec": 894.917,
+      "durSec": 9.223,
+      "blenderFrames24": 224,
+      "remotionStartFrame": 26571,
+      "remotionDurFrames": 277,
+      "videoStaticPath": "renders/l02/95_c6_suscripcion.mp4",
+      "hudTag": "PSICOMISTERIO · SUSCRÍBETE",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/chapter_chime.wav",
+          "offsetSec": 0.1,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "96_c6_cierre_final",
+      "index": 96,
+      "chapter": 6,
+      "stage": "B_LINES",
+      "chapterIntro": false,
+      "text": "La próxima vez que siete voces te digan que la línea es C... mira una vez más antes de responder.",
+      "startSec": 894.917,
+      "endSec": 901.933,
+      "durSec": 7.016,
+      "blenderFrames24": 171,
+      "remotionStartFrame": 26848,
+      "remotionDurFrames": 210,
+      "videoStaticPath": "renders/l02/96_c6_cierre_final.mp4",
+      "hudTag": "EXPEDIENTE #02 · CERRADO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l02/sfx/sub_boom.wav",
+          "offsetSec": 0,
+          "volume": 0.6
+        }
+      ]
+    }
+  ]
+}
