@@ -9,6 +9,7 @@ import {
 import { FacebookCardTemplate } from "./facebook/FacebookCardTemplate";
 import { FacebookCarouselSlide } from "./facebook/FacebookCarouselSlide";
 import { FacebookShockCard } from "./facebook/FacebookShockCard";
+import { FacebookVisualTestCard } from "./facebook/FacebookVisualTestCard";
 import { ShortS001Milgram } from "./shorts/s001/ShortS001Milgram";
 import { CoverS001 } from "./shorts/s001/CoverS001";
 import s001Manifest from "./shorts/s001/s001_manifest.json";
@@ -198,6 +199,24 @@ export const RemotionRoot: React.FC = () => {
             questionFooter:
               "¿Por qué crees que ni 40 expertos en conducta humana vieron venir el 65%? Te leo 👇",
             imageStaticPath: "renders/fb003/fb003_raw_yale1961.jpg",
+          }}
+        />
+
+        {/* FB-004: Placa 4:5 Test Visual hiperrealista (Experimento de Asch, 1951) */}
+        <Still
+          id="FB004-Asch-TestVisual"
+          component={FacebookVisualTestCard}
+          width={1080}
+          height={1350}
+          defaultProps={{
+            expediente: "EXPEDIENTE #02 · TEST VISUAL · ASCH 1951",
+            testBadge: "TEST DE ASCH · SILLA #7",
+            groupClaimLabel: "7 DESCONOCIDOS JURAN: «ES LA C»",
+            headlineTop: "SI 7 PERSONAS EN UNA SALA JURAN QUE X MIDE IGUAL QUE C…",
+            headlineHighlight: "¿CALLARÍAS O DISCUTIRÍAS?",
+            questionFooter:
+              "En 1951 el 75% negó lo que veía con sus propios ojos. ¿Qué habrías dicho tú en la Silla #7? Te leo 👇",
+            imageStaticPath: "renders/fb004/fb004_raw_asch1951.jpg",
           }}
         />
       </Folder>
