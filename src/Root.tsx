@@ -31,6 +31,9 @@ import s006Manifest from "./shorts/s006/s006_manifest.json";
 import { ShortS007NumeroMagico } from "./shorts/s007/ShortS007NumeroMagico";
 import { CoverS007 } from "./shorts/s007/CoverS007";
 import s007Manifest from "./shorts/s007/s007_manifest.json";
+import { ShortS008UnAliado } from "./shorts/s008/ShortS008UnAliado";
+import { CoverS008 } from "./shorts/s008/CoverS008";
+import s008Manifest from "./shorts/s008/s008_manifest.json";
 import { LargoL02Asch } from "./largos/l02/LargoL02Asch";
 import { ThumbL02 } from "./largos/l02/ThumbL02";
 import l02Manifest from "./largos/l02/l02_manifest.json";
@@ -320,6 +323,20 @@ export const RemotionRoot: React.FC = () => {
         <Still
           id="S007-Cover-9x16"
           component={CoverS007}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="S008-Un-Aliado"
+          component={ShortS008UnAliado}
+          durationInFrames={s008Manifest.totalFrames30}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Still
+          id="S008-Cover-9x16"
+          component={CoverS008}
           width={1080}
           height={1920}
         />

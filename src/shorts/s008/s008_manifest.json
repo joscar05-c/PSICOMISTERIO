@@ -1,0 +1,1298 @@
+{
+  "code": "S-008",
+  "title": "Por qué UN solo aliado rompe casi por completo la presión social (Asch 1951)",
+  "seamlessLoop": true,
+  "loopSeam": "...para que entiendas hoy cómo -> Un solo aliado rompe casi por completo la presión social.",
+  "voice": {
+    "name": "es-ES-AlvaroNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz"
+  },
+  "fps": 30,
+  "blenderFps": 24,
+  "totalDurSec": 53.258,
+  "totalFrames30": 1598,
+  "audio": {
+    "narration": "audio/s008/narration_master.wav",
+    "bgm": "audio/s008/bgm_dark_ambient.wav",
+    "bgmVolume": 0.12
+  },
+  "shots": [
+    {
+      "id": "01_hook_un_aliado_open",
+      "act": 1,
+      "text": "Un solo aliado rompe casi por completo la presión social.",
+      "startSec": 0,
+      "endSec": 3.256,
+      "durSec": 3.256,
+      "blenderFrames24": 81,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 98,
+      "videoStaticPath": "renders/s008/01_hook_un_aliado_open.mp4",
+      "hudTag": "EXPEDIENTE #02 · ASCH 1951",
+      "hudMetric": {
+        "label": "EFECTO ALIADO",
+        "value": "-80% PRESIÓN",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/sub_boom.wav",
+          "triggerSec": 0,
+          "triggerFrame30": 0,
+          "volume": 0.48
+        },
+        {
+          "file": "audio/s008/sfx/ding_clinical.wav",
+          "triggerSec": 0.22,
+          "triggerFrame30": 7,
+          "volume": 0.36
+        }
+      ]
+    },
+    {
+      "id": "02_muro_siete_actores",
+      "act": 1,
+      "text": "En el experimento de Asch, siete actores mentían juntos sobre una línea.",
+      "startSec": 3.256,
+      "endSec": 7.153,
+      "durSec": 3.897,
+      "blenderFrames24": 96,
+      "remotionStartFrame": 98,
+      "remotionDurFrames": 117,
+      "videoStaticPath": "renders/s008/02_muro_siete_actores.mp4",
+      "hudTag": "UNANIMIDAD PERFECTA",
+      "hudMetric": {
+        "label": "CÓMPLICES",
+        "value": "7 AL UNÍSONO",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/whoosh_dark.wav",
+          "triggerSec": 3.256,
+          "triggerFrame30": 98,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "03_tasa_37_pct",
+      "act": 1,
+      "text": "Frente a ese muro perfecto, el treinta y siete por ciento cedió.",
+      "startSec": 7.153,
+      "endSec": 10.825,
+      "durSec": 3.672,
+      "blenderFrames24": 91,
+      "remotionStartFrame": 215,
+      "remotionDurFrames": 110,
+      "videoStaticPath": "renders/s008/03_tasa_37_pct.mp4",
+      "hudTag": "SIN ALIADOS",
+      "hudMetric": {
+        "label": "RESPUESTAS FALSAS",
+        "value": "37%",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/sub_boom.wav",
+          "triggerSec": 7.293,
+          "triggerFrame30": 219,
+          "volume": 0.54
+        }
+      ]
+    },
+    {
+      "id": "04_un_solo_verdad",
+      "act": 1,
+      "text": "Pero Asch hizo un cambio mínimo: le pidió a uno decir la verdad.",
+      "startSec": 10.825,
+      "endSec": 14.049,
+      "durSec": 3.224,
+      "blenderFrames24": 80,
+      "remotionStartFrame": 325,
+      "remotionDurFrames": 96,
+      "videoStaticPath": "renders/s008/04_un_solo_verdad.mp4",
+      "hudTag": "VARIACIÓN CLAVE",
+      "hudMetric": {
+        "label": "CAMBIO",
+        "value": "1 SOLO ALIADO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/switch_click.wav",
+          "triggerSec": 11.045,
+          "triggerFrame30": 331,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "05_desplome_5_5_pct",
+      "act": 1,
+      "text": "El hechizo se rompió al instante: la conformidad cayó hasta el cinco por ciento.",
+      "startSec": 14.049,
+      "endSec": 18.309,
+      "durSec": 4.26,
+      "blenderFrames24": 105,
+      "remotionStartFrame": 421,
+      "remotionDurFrames": 128,
+      "videoStaticPath": "renders/s008/05_desplome_5_5_pct.mp4",
+      "hudTag": "COLAPSO INMEDIATO",
+      "hudMetric": {
+        "label": "DESPLOME",
+        "value": "37% → 5.5%",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/whoosh_dark.wav",
+          "triggerSec": 14.049,
+          "triggerFrame30": 421,
+          "volume": 0.44
+        },
+        {
+          "file": "audio/s008/sfx/ding_clinical.wav",
+          "triggerSec": 14.429,
+          "triggerFrame30": 433,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "06_giro_mas_loco",
+      "act": 2,
+      "text": "Espera: lo más genial llegó en la siguiente prueba del laboratorio.",
+      "startSec": 18.309,
+      "endSec": 21.898,
+      "durSec": 3.589,
+      "blenderFrames24": 89,
+      "remotionStartFrame": 549,
+      "remotionDurFrames": 108,
+      "videoStaticPath": "renders/s008/06_giro_mas_loco.mp4",
+      "hudTag": "GIRO INESPERADO",
+      "hudMetric": {
+        "label": "SEGUNDA PRUEBA",
+        "value": "DISIDENTE",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/whoosh_dark.wav",
+          "triggerSec": 18.309,
+          "triggerFrame30": 549,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "07_aliado_equivocado",
+      "act": 2,
+      "text": "Asch le ordenó al disidente dar otra respuesta... también equivocada.",
+      "startSec": 21.898,
+      "endSec": 25.571,
+      "durSec": 3.673,
+      "blenderFrames24": 91,
+      "remotionStartFrame": 657,
+      "remotionDurFrames": 110,
+      "videoStaticPath": "renders/s008/07_aliado_equivocado.mp4",
+      "hudTag": "TERCERA RESPUESTA",
+      "hudMetric": {
+        "label": "ALIADO",
+        "value": "SIN RAZÓN",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/switch_click.wav",
+          "triggerSec": 22.098,
+          "triggerFrame30": 663,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "08_caida_9_pct",
+      "act": 2,
+      "text": "Aun equivocado, la conformidad volvió a hundirse hasta el nueve por ciento.",
+      "startSec": 25.571,
+      "endSec": 29.573,
+      "durSec": 4.002,
+      "blenderFrames24": 99,
+      "remotionStartFrame": 767,
+      "remotionDurFrames": 120,
+      "videoStaticPath": "renders/s008/08_caida_9_pct.mp4",
+      "hudTag": "RESULTADO SORPRESA",
+      "hudMetric": {
+        "label": "CONFORMIDAD",
+        "value": "37% → 9%",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/sub_boom.wav",
+          "triggerSec": 25.711,
+          "triggerFrame30": 771,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "09_clave_unanimidad",
+      "act": 2,
+      "text": "¿Por qué? Porque lo que paraliza tu mente no es la mayoría, es la unanimidad.",
+      "startSec": 29.573,
+      "endSec": 34.362,
+      "durSec": 4.789,
+      "blenderFrames24": 117,
+      "remotionStartFrame": 887,
+      "remotionDurFrames": 144,
+      "videoStaticPath": "renders/s008/09_clave_unanimidad.mp4",
+      "hudTag": "EL SECRETO REAL",
+      "hudMetric": {
+        "label": "CLAVE",
+        "value": "UNANIMIDAD",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/ding_clinical.wav",
+          "triggerSec": 29.713,
+          "triggerFrame30": 891,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "10_aliado_sale_sala",
+      "act": 2,
+      "text": "De hecho, cuando ese aliado salía de la sala, la presión regresaba entera.",
+      "startSec": 34.362,
+      "endSec": 38.742,
+      "durSec": 4.38,
+      "blenderFrames24": 108,
+      "remotionStartFrame": 1031,
+      "remotionDurFrames": 131,
+      "videoStaticPath": "renders/s008/10_aliado_sale_sala.mp4",
+      "hudTag": "RETORNO DEL MURO",
+      "hudMetric": {
+        "label": "SIN GRIETA",
+        "value": "VUELVE A 37%",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/heartbeat.wav",
+          "triggerSec": 34.512,
+          "triggerFrame30": 1035,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "11_silencio_en_trabajo",
+      "act": 3,
+      "text": "En tu trabajo o tu grupo, muchos dudan igual que tú en silencio.",
+      "startSec": 38.742,
+      "endSec": 42.201,
+      "durSec": 3.459,
+      "blenderFrames24": 86,
+      "remotionStartFrame": 1162,
+      "remotionDurFrames": 104,
+      "videoStaticPath": "renders/s008/11_silencio_en_trabajo.mp4",
+      "hudTag": "EN TU VIDA HOY",
+      "hudMetric": {
+        "label": "TU SALA",
+        "value": "SILENCIO GRUPAL",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/heartbeat.wav",
+          "triggerSec": 38.862,
+          "triggerFrame30": 1166,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "12_frase_que_libera",
+      "act": 3,
+      "text": "Basta alguien diciendo con calma: «Yo veo otra cosa» para liberar al resto.",
+      "startSec": 42.201,
+      "endSec": 46.427,
+      "durSec": 4.226,
+      "blenderFrames24": 104,
+      "remotionStartFrame": 1266,
+      "remotionDurFrames": 127,
+      "videoStaticPath": "renders/s008/12_frase_que_libera.mp4",
+      "hudTag": "EL EFECTO 5.5%",
+      "hudMetric": {
+        "label": "UNA SOLA VOZ",
+        "value": "LIBERA A TODOS",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/ding_clinical.wav",
+          "triggerSec": 42.381,
+          "triggerFrame30": 1271,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "13_primera_grieta",
+      "act": 3,
+      "text": "No esperes al aliado perfecto: sé hoy la primera grieta del muro.",
+      "startSec": 46.427,
+      "endSec": 49.923,
+      "durSec": 3.496,
+      "blenderFrames24": 86,
+      "remotionStartFrame": 1393,
+      "remotionDurFrames": 105,
+      "videoStaticPath": "renders/s008/13_primera_grieta.mp4",
+      "hudTag": "ANTÍDOTO SOCIAL",
+      "hudMetric": {
+        "label": "TU ROL",
+        "value": "PRIMERA GRIETA",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/sub_boom.wav",
+          "triggerSec": 46.547,
+          "triggerFrame30": 1396,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "14_cierre_loop_close",
+      "act": 3,
+      "text": "El expediente completo está abajo, para que entiendas hoy cómo",
+      "startSec": 49.923,
+      "endSec": 53.258,
+      "durSec": 3.335,
+      "blenderFrames24": 83,
+      "remotionStartFrame": 1498,
+      "remotionDurFrames": 100,
+      "videoStaticPath": "renders/s008/14_cierre_loop_close.mp4",
+      "hudTag": "EXPEDIENTE #02 COMPLETO",
+      "hudMetric": {
+        "label": "VER DOCUMENTAL",
+        "value": "VIDEO ABAJO ↓",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s008/sfx/whoosh_dark.wav",
+          "triggerSec": 49.923,
+          "triggerFrame30": 1498,
+          "volume": 0.36
+        },
+        {
+          "file": "audio/s008/sfx/ding_clinical.wav",
+          "triggerSec": 50.243,
+          "triggerFrame30": 1507,
+          "volume": 0.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Un",
+      "start": 0.01,
+      "dur": 0.236
+    },
+    {
+      "text": "solo",
+      "start": 0.257,
+      "dur": 0.224
+    },
+    {
+      "text": "aliado",
+      "start": 0.493,
+      "dur": 0.342,
+      "highlight": "cyan"
+    },
+    {
+      "text": "rompe",
+      "start": 0.847,
+      "dur": 0.307,
+      "highlight": "cyan"
+    },
+    {
+      "text": "casi",
+      "start": 1.165,
+      "dur": 0.295
+    },
+    {
+      "text": "por",
+      "start": 1.472,
+      "dur": 0.153
+    },
+    {
+      "text": "completo",
+      "start": 1.637,
+      "dur": 0.413,
+      "highlight": "cyan"
+    },
+    {
+      "text": "la",
+      "start": 2.061,
+      "dur": 0.106
+    },
+    {
+      "text": "presión",
+      "start": 2.179,
+      "dur": 0.354,
+      "highlight": "red"
+    },
+    {
+      "text": "social",
+      "start": 2.545,
+      "dur": 0.566
+    },
+    {
+      "text": "En",
+      "start": 3.281,
+      "dur": 0.2
+    },
+    {
+      "text": "el",
+      "start": 3.493,
+      "dur": 0.083
+    },
+    {
+      "text": "experimento",
+      "start": 3.588,
+      "dur": 0.578
+    },
+    {
+      "text": "de",
+      "start": 4.177,
+      "dur": 0.071
+    },
+    {
+      "text": "Asch",
+      "start": 4.26,
+      "dur": 0.212,
+      "highlight": "cyan"
+    },
+    {
+      "text": "siete",
+      "start": 4.696,
+      "dur": 0.307,
+      "highlight": "amber"
+    },
+    {
+      "text": "actores",
+      "start": 5.014,
+      "dur": 0.377
+    },
+    {
+      "text": "mentían",
+      "start": 5.404,
+      "dur": 0.389,
+      "highlight": "red"
+    },
+    {
+      "text": "juntos",
+      "start": 5.805,
+      "dur": 0.342
+    },
+    {
+      "text": "sobre",
+      "start": 6.158,
+      "dur": 0.212
+    },
+    {
+      "text": "una",
+      "start": 6.382,
+      "dur": 0.141
+    },
+    {
+      "text": "línea",
+      "start": 6.536,
+      "dur": 0.472
+    },
+    {
+      "text": "Frente",
+      "start": 7.178,
+      "dur": 0.401
+    },
+    {
+      "text": "a",
+      "start": 7.59,
+      "dur": 0.047
+    },
+    {
+      "text": "ese",
+      "start": 7.649,
+      "dur": 0.189
+    },
+    {
+      "text": "muro",
+      "start": 7.85,
+      "dur": 0.224,
+      "highlight": "red"
+    },
+    {
+      "text": "perfecto",
+      "start": 8.086,
+      "dur": 0.578
+    },
+    {
+      "text": "el",
+      "start": 8.887,
+      "dur": 0.141
+    },
+    {
+      "text": "treinta",
+      "start": 9.041,
+      "dur": 0.259,
+      "highlight": "red"
+    },
+    {
+      "text": "y",
+      "start": 9.312,
+      "dur": 0.059
+    },
+    {
+      "text": "siete",
+      "start": 9.383,
+      "dur": 0.295,
+      "highlight": "amber"
+    },
+    {
+      "text": "por",
+      "start": 9.689,
+      "dur": 0.165
+    },
+    {
+      "text": "ciento",
+      "start": 9.866,
+      "dur": 0.307
+    },
+    {
+      "text": "cedió",
+      "start": 10.185,
+      "dur": 0.495,
+      "highlight": "red"
+    },
+    {
+      "text": "Pero",
+      "start": 10.85,
+      "dur": 0.248
+    },
+    {
+      "text": "Asch",
+      "start": 11.109,
+      "dur": 0.165,
+      "highlight": "cyan"
+    },
+    {
+      "text": "hizo",
+      "start": 11.286,
+      "dur": 0.189
+    },
+    {
+      "text": "un",
+      "start": 11.487,
+      "dur": 0.094
+    },
+    {
+      "text": "cambio",
+      "start": 11.593,
+      "dur": 0.295
+    },
+    {
+      "text": "mínimo",
+      "start": 11.9,
+      "dur": 0.354
+    },
+    {
+      "text": "le",
+      "start": 12.501,
+      "dur": 0.094
+    },
+    {
+      "text": "pidió",
+      "start": 12.607,
+      "dur": 0.259
+    },
+    {
+      "text": "a",
+      "start": 12.878,
+      "dur": 0.035
+    },
+    {
+      "text": "uno",
+      "start": 12.925,
+      "dur": 0.165
+    },
+    {
+      "text": "decir",
+      "start": 13.102,
+      "dur": 0.295
+    },
+    {
+      "text": "la",
+      "start": 13.409,
+      "dur": 0.071
+    },
+    {
+      "text": "verdad",
+      "start": 13.491,
+      "dur": 0.413,
+      "highlight": "cyan"
+    },
+    {
+      "text": "El",
+      "start": 14.074,
+      "dur": 0.189
+    },
+    {
+      "text": "hechizo",
+      "start": 14.274,
+      "dur": 0.366
+    },
+    {
+      "text": "se",
+      "start": 14.651,
+      "dur": 0.118
+    },
+    {
+      "text": "rompió",
+      "start": 14.781,
+      "dur": 0.318
+    },
+    {
+      "text": "al",
+      "start": 15.111,
+      "dur": 0.071
+    },
+    {
+      "text": "instante",
+      "start": 15.194,
+      "dur": 0.495,
+      "highlight": "cyan"
+    },
+    {
+      "text": "la",
+      "start": 15.925,
+      "dur": 0.083
+    },
+    {
+      "text": "conformidad",
+      "start": 16.019,
+      "dur": 0.613
+    },
+    {
+      "text": "cayó",
+      "start": 16.644,
+      "dur": 0.224
+    },
+    {
+      "text": "hasta",
+      "start": 16.88,
+      "dur": 0.165
+    },
+    {
+      "text": "el",
+      "start": 17.057,
+      "dur": 0.094
+    },
+    {
+      "text": "cinco",
+      "start": 17.163,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "por",
+      "start": 17.458,
+      "dur": 0.153
+    },
+    {
+      "text": "ciento",
+      "start": 17.623,
+      "dur": 0.531
+    },
+    {
+      "text": "Espera",
+      "start": 18.334,
+      "dur": 0.483
+    },
+    {
+      "text": "lo",
+      "start": 19.077,
+      "dur": 0.083
+    },
+    {
+      "text": "más",
+      "start": 19.171,
+      "dur": 0.2
+    },
+    {
+      "text": "genial",
+      "start": 19.383,
+      "dur": 0.354,
+      "highlight": "amber"
+    },
+    {
+      "text": "llegó",
+      "start": 19.749,
+      "dur": 0.259
+    },
+    {
+      "text": "en",
+      "start": 20.02,
+      "dur": 0.059
+    },
+    {
+      "text": "la",
+      "start": 20.091,
+      "dur": 0.071
+    },
+    {
+      "text": "siguiente",
+      "start": 20.173,
+      "dur": 0.436
+    },
+    {
+      "text": "prueba",
+      "start": 20.621,
+      "dur": 0.259
+    },
+    {
+      "text": "del",
+      "start": 20.893,
+      "dur": 0.118
+    },
+    {
+      "text": "laboratorio",
+      "start": 21.022,
+      "dur": 0.731
+    },
+    {
+      "text": "Asch",
+      "start": 21.923,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "le",
+      "start": 22.218,
+      "dur": 0.094
+    },
+    {
+      "text": "ordenó",
+      "start": 22.324,
+      "dur": 0.271
+    },
+    {
+      "text": "al",
+      "start": 22.607,
+      "dur": 0.083
+    },
+    {
+      "text": "disidente",
+      "start": 22.701,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "dar",
+      "start": 23.22,
+      "dur": 0.153
+    },
+    {
+      "text": "otra",
+      "start": 23.385,
+      "dur": 0.177
+    },
+    {
+      "text": "respuesta",
+      "start": 23.574,
+      "dur": 0.59
+    },
+    {
+      "text": "también",
+      "start": 24.399,
+      "dur": 0.307
+    },
+    {
+      "text": "equivocada",
+      "start": 24.718,
+      "dur": 0.708,
+      "highlight": "red"
+    },
+    {
+      "text": "Aun",
+      "start": 25.596,
+      "dur": 0.295
+    },
+    {
+      "text": "equivocado",
+      "start": 25.902,
+      "dur": 0.578,
+      "highlight": "red"
+    },
+    {
+      "text": "la",
+      "start": 26.728,
+      "dur": 0.083
+    },
+    {
+      "text": "conformidad",
+      "start": 26.822,
+      "dur": 0.613
+    },
+    {
+      "text": "volvió",
+      "start": 27.447,
+      "dur": 0.318
+    },
+    {
+      "text": "a",
+      "start": 27.777,
+      "dur": 0.035
+    },
+    {
+      "text": "hundirse",
+      "start": 27.824,
+      "dur": 0.413,
+      "highlight": "cyan"
+    },
+    {
+      "text": "hasta",
+      "start": 28.249,
+      "dur": 0.165
+    },
+    {
+      "text": "el",
+      "start": 28.426,
+      "dur": 0.059
+    },
+    {
+      "text": "nueve",
+      "start": 28.497,
+      "dur": 0.236,
+      "highlight": "cyan"
+    },
+    {
+      "text": "por",
+      "start": 28.744,
+      "dur": 0.165
+    },
+    {
+      "text": "ciento",
+      "start": 28.921,
+      "dur": 0.507
+    },
+    {
+      "text": "Por",
+      "start": 29.598,
+      "dur": 0.212
+    },
+    {
+      "text": "qué",
+      "start": 29.822,
+      "dur": 0.295
+    },
+    {
+      "text": "Porque",
+      "start": 30.926,
+      "dur": 0.283
+    },
+    {
+      "text": "lo",
+      "start": 31.221,
+      "dur": 0.083
+    },
+    {
+      "text": "que",
+      "start": 31.315,
+      "dur": 0.094
+    },
+    {
+      "text": "paraliza",
+      "start": 31.422,
+      "dur": 0.413,
+      "highlight": "red"
+    },
+    {
+      "text": "tu",
+      "start": 31.846,
+      "dur": 0.094
+    },
+    {
+      "text": "mente",
+      "start": 31.952,
+      "dur": 0.318
+    },
+    {
+      "text": "no",
+      "start": 32.282,
+      "dur": 0.153
+    },
+    {
+      "text": "es",
+      "start": 32.448,
+      "dur": 0.094
+    },
+    {
+      "text": "la",
+      "start": 32.554,
+      "dur": 0.071
+    },
+    {
+      "text": "mayoría",
+      "start": 32.636,
+      "dur": 0.495,
+      "highlight": "amber"
+    },
+    {
+      "text": "es",
+      "start": 33.391,
+      "dur": 0.13
+    },
+    {
+      "text": "la",
+      "start": 33.532,
+      "dur": 0.083
+    },
+    {
+      "text": "unanimidad",
+      "start": 33.627,
+      "dur": 0.59,
+      "highlight": "amber"
+    },
+    {
+      "text": "De",
+      "start": 34.387,
+      "dur": 0.236
+    },
+    {
+      "text": "hecho",
+      "start": 34.634,
+      "dur": 0.318
+    },
+    {
+      "text": "cuando",
+      "start": 35.212,
+      "dur": 0.283
+    },
+    {
+      "text": "ese",
+      "start": 35.507,
+      "dur": 0.177
+    },
+    {
+      "text": "aliado",
+      "start": 35.696,
+      "dur": 0.342,
+      "highlight": "cyan"
+    },
+    {
+      "text": "salía",
+      "start": 36.049,
+      "dur": 0.295
+    },
+    {
+      "text": "de",
+      "start": 36.356,
+      "dur": 0.059
+    },
+    {
+      "text": "la",
+      "start": 36.427,
+      "dur": 0.094
+    },
+    {
+      "text": "sala",
+      "start": 36.533,
+      "dur": 0.307
+    },
+    {
+      "text": "la",
+      "start": 37.134,
+      "dur": 0.094
+    },
+    {
+      "text": "presión",
+      "start": 37.24,
+      "dur": 0.342,
+      "highlight": "red"
+    },
+    {
+      "text": "regresaba",
+      "start": 37.594,
+      "dur": 0.472,
+      "highlight": "red"
+    },
+    {
+      "text": "entera",
+      "start": 38.078,
+      "dur": 0.519
+    },
+    {
+      "text": "En",
+      "start": 38.767,
+      "dur": 0.189
+    },
+    {
+      "text": "tu",
+      "start": 38.967,
+      "dur": 0.094
+    },
+    {
+      "text": "trabajo",
+      "start": 39.073,
+      "dur": 0.413
+    },
+    {
+      "text": "o",
+      "start": 39.498,
+      "dur": 0.059
+    },
+    {
+      "text": "tu",
+      "start": 39.568,
+      "dur": 0.094
+    },
+    {
+      "text": "grupo",
+      "start": 39.675,
+      "dur": 0.33
+    },
+    {
+      "text": "muchos",
+      "start": 40.3,
+      "dur": 0.283
+    },
+    {
+      "text": "dudan",
+      "start": 40.594,
+      "dur": 0.248
+    },
+    {
+      "text": "igual",
+      "start": 40.854,
+      "dur": 0.259
+    },
+    {
+      "text": "que",
+      "start": 41.125,
+      "dur": 0.106
+    },
+    {
+      "text": "tú",
+      "start": 41.243,
+      "dur": 0.106
+    },
+    {
+      "text": "en",
+      "start": 41.361,
+      "dur": 0.083
+    },
+    {
+      "text": "silencio",
+      "start": 41.455,
+      "dur": 0.601,
+      "highlight": "red"
+    },
+    {
+      "text": "Basta",
+      "start": 42.226,
+      "dur": 0.401
+    },
+    {
+      "text": "alguien",
+      "start": 42.638,
+      "dur": 0.224
+    },
+    {
+      "text": "diciendo",
+      "start": 42.874,
+      "dur": 0.401
+    },
+    {
+      "text": "con",
+      "start": 43.287,
+      "dur": 0.165
+    },
+    {
+      "text": "calma",
+      "start": 43.464,
+      "dur": 0.33,
+      "highlight": "amber"
+    },
+    {
+      "text": "Yo",
+      "start": 44.077,
+      "dur": 0.118
+    },
+    {
+      "text": "veo",
+      "start": 44.207,
+      "dur": 0.2
+    },
+    {
+      "text": "otra",
+      "start": 44.419,
+      "dur": 0.189
+    },
+    {
+      "text": "cosa",
+      "start": 44.619,
+      "dur": 0.366
+    },
+    {
+      "text": "para",
+      "start": 45.209,
+      "dur": 0.153
+    },
+    {
+      "text": "liberar",
+      "start": 45.374,
+      "dur": 0.318,
+      "highlight": "cyan"
+    },
+    {
+      "text": "al",
+      "start": 45.704,
+      "dur": 0.094
+    },
+    {
+      "text": "resto",
+      "start": 45.81,
+      "dur": 0.472
+    },
+    {
+      "text": "No",
+      "start": 46.452,
+      "dur": 0.212
+    },
+    {
+      "text": "esperes",
+      "start": 46.676,
+      "dur": 0.377
+    },
+    {
+      "text": "al",
+      "start": 47.065,
+      "dur": 0.083
+    },
+    {
+      "text": "aliado",
+      "start": 47.159,
+      "dur": 0.307,
+      "highlight": "cyan"
+    },
+    {
+      "text": "perfecto",
+      "start": 47.478,
+      "dur": 0.566
+    },
+    {
+      "text": "sé",
+      "start": 48.268,
+      "dur": 0.118
+    },
+    {
+      "text": "hoy",
+      "start": 48.397,
+      "dur": 0.118,
+      "highlight": "amber"
+    },
+    {
+      "text": "la",
+      "start": 48.527,
+      "dur": 0.071
+    },
+    {
+      "text": "primera",
+      "start": 48.61,
+      "dur": 0.307,
+      "highlight": "amber"
+    },
+    {
+      "text": "grieta",
+      "start": 48.928,
+      "dur": 0.283,
+      "highlight": "amber"
+    },
+    {
+      "text": "del",
+      "start": 49.223,
+      "dur": 0.118
+    },
+    {
+      "text": "muro",
+      "start": 49.353,
+      "dur": 0.425,
+      "highlight": "red"
+    },
+    {
+      "text": "El",
+      "start": 49.948,
+      "dur": 0.2
+    },
+    {
+      "text": "expediente",
+      "start": 50.16,
+      "dur": 0.507,
+      "highlight": "amber"
+    },
+    {
+      "text": "completo",
+      "start": 50.679,
+      "dur": 0.436,
+      "highlight": "cyan"
+    },
+    {
+      "text": "está",
+      "start": 51.127,
+      "dur": 0.2
+    },
+    {
+      "text": "abajo",
+      "start": 51.34,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "para",
+      "start": 52.056,
+      "dur": 0.236
+    },
+    {
+      "text": "que",
+      "start": 52.304,
+      "dur": 0.094
+    },
+    {
+      "text": "entiendas",
+      "start": 52.41,
+      "dur": 0.46,
+      "highlight": "cyan"
+    },
+    {
+      "text": "hoy",
+      "start": 52.882,
+      "dur": 0.118,
+      "highlight": "amber"
+    },
+    {
+      "text": "cómo",
+      "start": 53.011,
+      "dur": 0.212,
+      "highlight": "amber"
+    }
+  ]
+}
