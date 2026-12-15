@@ -1,0 +1,1297 @@
+{
+  "code": "S-009",
+  "title": "Influencia normativa vs. informativa: ¿dudas de tus ojos o solo temes quedar mal?",
+  "seamlessLoop": true,
+  "loopSeam": "...para que te preguntes -> Cuando cedes ante un grupo, ¿dudas de tus ojos o solo temes quedar mal?",
+  "voice": {
+    "name": "es-ES-AlvaroNeural",
+    "rate": "+6%",
+    "pitch": "-2Hz"
+  },
+  "fps": 30,
+  "blenderFps": 24,
+  "totalDurSec": 54.593,
+  "totalFrames30": 1638,
+  "audio": {
+    "narration": "audio/s009/narration_master.wav",
+    "bgm": "audio/s009/bgm_dark_ambient.wav",
+    "bgmVolume": 0.12
+  },
+  "shots": [
+    {
+      "id": "01_hook_dos_fuerzas_open",
+      "act": 1,
+      "text": "Cuando cedes ante un grupo, ¿dudas de tus ojos o solo temes quedar mal?",
+      "startSec": 0,
+      "endSec": 3.893,
+      "durSec": 3.893,
+      "blenderFrames24": 96,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 117,
+      "videoStaticPath": "renders/s009/01_hook_dos_fuerzas_open.mp4",
+      "hudTag": "EXPEDIENTE #02 · ASCH 1951",
+      "hudMetric": {
+        "label": "DOS FUERZAS",
+        "value": "OJO VS MIEDO",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/sub_boom.wav",
+          "triggerSec": 0,
+          "triggerFrame30": 0,
+          "volume": 0.48
+        },
+        {
+          "file": "audio/s009/sfx/ding_clinical.wav",
+          "triggerSec": 0.24,
+          "triggerFrame30": 7,
+          "volume": 0.34
+        }
+      ]
+    },
+    {
+      "id": "02_dos_motores_ocultos",
+      "act": 1,
+      "text": "En psicología social existen dos motores distintos que doblan tu criterio.",
+      "startSec": 3.893,
+      "endSec": 7.895,
+      "durSec": 4.002,
+      "blenderFrames24": 99,
+      "remotionStartFrame": 117,
+      "remotionDurFrames": 120,
+      "videoStaticPath": "renders/s009/02_dos_motores_ocultos.mp4",
+      "hudTag": "DEUTSCH & GERARD 1955",
+      "hudMetric": {
+        "label": "CONFORMIDAD",
+        "value": "2 MOTORES",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/whoosh_dark.wav",
+          "triggerSec": 3.893,
+          "triggerFrame30": 117,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "03_influencia_informativa",
+      "act": 1,
+      "text": "El primero es la influencia informativa: miras al grupo buscando la verdad.",
+      "startSec": 7.895,
+      "endSec": 11.814,
+      "durSec": 3.919,
+      "blenderFrames24": 97,
+      "remotionStartFrame": 237,
+      "remotionDurFrames": 117,
+      "videoStaticPath": "renders/s009/03_influencia_informativa.mp4",
+      "hudTag": "MOTOR 01 · VERDAD",
+      "hudMetric": {
+        "label": "INFORMATIVA",
+        "value": "¿QUÉ ES REAL?",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/switch_click.wav",
+          "triggerSec": 8.055,
+          "triggerFrame30": 242,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "04_ejemplo_restaurante",
+      "act": 1,
+      "text": "Como cuando ves una fila enorme en un restaurante y asumes que es mejor.",
+      "startSec": 11.814,
+      "endSec": 15.664,
+      "durSec": 3.85,
+      "blenderFrames24": 95,
+      "remotionStartFrame": 354,
+      "remotionDurFrames": 116,
+      "videoStaticPath": "renders/s009/04_ejemplo_restaurante.mp4",
+      "hudTag": "EN LA VIDA REAL",
+      "hudMetric": {
+        "label": "ATAJO MENTAL",
+        "value": "PRUEBA SOCIAL",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/whoosh_dark.wav",
+          "triggerSec": 11.814,
+          "triggerFrame30": 354,
+          "volume": 0.36
+        }
+      ]
+    },
+    {
+      "id": "05_duda_sincera",
+      "act": 1,
+      "text": "Ahí cambias de opinión de verdad, porque crees que los demás saben más.",
+      "startSec": 15.664,
+      "endSec": 19.37,
+      "durSec": 3.706,
+      "blenderFrames24": 91,
+      "remotionStartFrame": 470,
+      "remotionDurFrames": 111,
+      "videoStaticPath": "renders/s009/05_duda_sincera.mp4",
+      "hudTag": "CONVICCIÓN REAL",
+      "hudMetric": {
+        "label": "TU CEREBRO",
+        "value": "«ELLOS SABEN»",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/ding_clinical.wav",
+          "triggerSec": 15.884,
+          "triggerFrame30": 477,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "06_influencia_normativa",
+      "act": 2,
+      "text": "Pero el segundo motor es mucho más oscuro: la influencia normativa.",
+      "startSec": 19.37,
+      "endSec": 23.089,
+      "durSec": 3.719,
+      "blenderFrames24": 92,
+      "remotionStartFrame": 581,
+      "remotionDurFrames": 112,
+      "videoStaticPath": "renders/s009/06_influencia_normativa.mp4",
+      "hudTag": "MOTOR 02 · MIEDO",
+      "hudMetric": {
+        "label": "NORMATIVA",
+        "value": "NO QUEDAR MAL",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/sub_boom.wav",
+          "triggerSec": 19.43,
+          "triggerFrame30": 583,
+          "volume": 0.56
+        }
+      ]
+    },
+    {
+      "id": "07_sabes_que_mienten",
+      "act": 2,
+      "text": "Aquí sabes perfectamente que el grupo se equivoca… pero igual dices que sí.",
+      "startSec": 23.089,
+      "endSec": 27.079,
+      "durSec": 3.99,
+      "blenderFrames24": 98,
+      "remotionStartFrame": 693,
+      "remotionDurFrames": 119,
+      "videoStaticPath": "renders/s009/07_sabes_que_mienten.mp4",
+      "hudTag": "ASCH 1951 · SALA",
+      "hudMetric": {
+        "label": "PRESIÓN GRUPAL",
+        "value": "SÍ POR FUERA",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/heartbeat.wav",
+          "triggerSec": 23.229,
+          "triggerFrame30": 697,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "08_prueba_en_privado",
+      "act": 2,
+      "text": "¿Cómo lo demostró Solomon Asch? Hizo una variación brutal en su laboratorio.",
+      "startSec": 27.079,
+      "endSec": 31.68,
+      "durSec": 4.601,
+      "blenderFrames24": 113,
+      "remotionStartFrame": 812,
+      "remotionDurFrames": 138,
+      "videoStaticPath": "renders/s009/08_prueba_en_privado.mp4",
+      "hudTag": "PRUEBA DECISIVA",
+      "hudMetric": {
+        "label": "VARIACIÓN",
+        "value": "VOTO PRIVADO",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/switch_click.wav",
+          "triggerSec": 27.259,
+          "triggerFrame30": 818,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "09_desplome_privado",
+      "act": 2,
+      "text": "Cuando escribieron su respuesta en secreto, los errores cayeron dos tercios.",
+      "startSec": 31.68,
+      "endSec": 35.81,
+      "durSec": 4.13,
+      "blenderFrames24": 102,
+      "remotionStartFrame": 950,
+      "remotionDurFrames": 124,
+      "videoStaticPath": "renders/s009/09_desplome_privado.mp4",
+      "hudTag": "SIN MIRADAS ENCIMA",
+      "hudMetric": {
+        "label": "ERRORES",
+        "value": "-66% EN SECRETO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/whoosh_dark.wav",
+          "triggerSec": 31.68,
+          "triggerFrame30": 950,
+          "volume": 0.42
+        },
+        {
+          "file": "audio/s009/sfx/ding_clinical.wav",
+          "triggerSec": 32.04,
+          "triggerFrame30": 961,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "10_no_dudaban_temian",
+      "act": 2,
+      "text": "La mayoría nunca dudó de sus ojos: solo tenía pánico a quedarse sola.",
+      "startSec": 35.81,
+      "endSec": 39.86,
+      "durSec": 4.05,
+      "blenderFrames24": 100,
+      "remotionStartFrame": 1074,
+      "remotionDurFrames": 122,
+      "videoStaticPath": "renders/s009/10_no_dudaban_temian.mp4",
+      "hudTag": "DIAGNÓSTICO REAL",
+      "hudMetric": {
+        "label": "NO ERA DUDA",
+        "value": "ERA RECHAZO",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/sub_boom.wav",
+          "triggerSec": 35.93,
+          "triggerFrame30": 1078,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "11_senales_cerebro",
+      "act": 3,
+      "text": "Tu cerebro procesa el rechazo social casi igual que el dolor físico.",
+      "startSec": 39.86,
+      "endSec": 43.438,
+      "durSec": 3.578,
+      "blenderFrames24": 88,
+      "remotionStartFrame": 1196,
+      "remotionDurFrames": 107,
+      "videoStaticPath": "renders/s009/11_senales_cerebro.mp4",
+      "hudTag": "NEUROCIENCIA fMRI",
+      "hudMetric": {
+        "label": "AMÍGDALA",
+        "value": "DOLOR SOCIAL",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/heartbeat.wav",
+          "triggerSec": 39.96,
+          "triggerFrame30": 1199,
+          "volume": 0.54
+        },
+        {
+          "file": "audio/s009/sfx/electrical_hum.wav",
+          "triggerSec": 40.11,
+          "triggerFrame30": 1203,
+          "volume": 0.26
+        }
+      ]
+    },
+    {
+      "id": "12_test_papel_cerrado",
+      "act": 3,
+      "text": "Por eso usa este filtro: pregúntate qué responderías si nadie te escuchara.",
+      "startSec": 43.438,
+      "endSec": 47.464,
+      "durSec": 4.026,
+      "blenderFrames24": 99,
+      "remotionStartFrame": 1303,
+      "remotionDurFrames": 121,
+      "videoStaticPath": "renders/s009/12_test_papel_cerrado.mp4",
+      "hudTag": "ANTÍDOTO PRÁCTICO",
+      "hudMetric": {
+        "label": "FILTRO RÁPIDO",
+        "value": "¿Y EN SECRETO?",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/ding_clinical.wav",
+          "triggerSec": 43.618,
+          "triggerFrame30": 1309,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "13_si_cambia_respuesta",
+      "act": 3,
+      "text": "Si tu postura cambia al quitar las miradas, no aprendes: estás cediendo.",
+      "startSec": 47.464,
+      "endSec": 51.585,
+      "durSec": 4.121,
+      "blenderFrames24": 101,
+      "remotionStartFrame": 1424,
+      "remotionDurFrames": 124,
+      "videoStaticPath": "renders/s009/13_si_cambia_respuesta.mp4",
+      "hudTag": "REGLA DE ORO",
+      "hudMetric": {
+        "label": "TU BRÚJULA",
+        "value": "CRITERIO PROPIO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/sub_boom.wav",
+          "triggerSec": 47.604,
+          "triggerFrame30": 1428,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "14_cierre_loop_close",
+      "act": 3,
+      "text": "El expediente completo está abajo, para que te preguntes",
+      "startSec": 51.585,
+      "endSec": 54.593,
+      "durSec": 3.008,
+      "blenderFrames24": 75,
+      "remotionStartFrame": 1548,
+      "remotionDurFrames": 90,
+      "videoStaticPath": "renders/s009/14_cierre_loop_close.mp4",
+      "hudTag": "EXPEDIENTE #02 COMPLETO",
+      "hudMetric": {
+        "label": "VER DOCUMENTAL",
+        "value": "VIDEO ABAJO ↓",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/s009/sfx/whoosh_dark.wav",
+          "triggerSec": 51.585,
+          "triggerFrame30": 1548,
+          "volume": 0.36
+        },
+        {
+          "file": "audio/s009/sfx/ding_clinical.wav",
+          "triggerSec": 51.885,
+          "triggerFrame30": 1557,
+          "volume": 0.34
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "text": "Cuando",
+      "start": 0.01,
+      "dur": 0.354
+    },
+    {
+      "text": "cedes",
+      "start": 0.376,
+      "dur": 0.295
+    },
+    {
+      "text": "ante",
+      "start": 0.682,
+      "dur": 0.212
+    },
+    {
+      "text": "un",
+      "start": 0.906,
+      "dur": 0.106
+    },
+    {
+      "text": "grupo",
+      "start": 1.024,
+      "dur": 0.354,
+      "highlight": "amber"
+    },
+    {
+      "text": "dudas",
+      "start": 1.673,
+      "dur": 0.236
+    },
+    {
+      "text": "de",
+      "start": 1.92,
+      "dur": 0.083
+    },
+    {
+      "text": "tus",
+      "start": 2.015,
+      "dur": 0.2
+    },
+    {
+      "text": "ojos",
+      "start": 2.227,
+      "dur": 0.271,
+      "highlight": "cyan"
+    },
+    {
+      "text": "o",
+      "start": 2.51,
+      "dur": 0.059
+    },
+    {
+      "text": "solo",
+      "start": 2.581,
+      "dur": 0.236
+    },
+    {
+      "text": "temes",
+      "start": 2.828,
+      "dur": 0.271,
+      "highlight": "red"
+    },
+    {
+      "text": "quedar",
+      "start": 3.111,
+      "dur": 0.271
+    },
+    {
+      "text": "mal",
+      "start": 3.394,
+      "dur": 0.354,
+      "highlight": "red"
+    },
+    {
+      "text": "En",
+      "start": 3.918,
+      "dur": 0.2
+    },
+    {
+      "text": "psicología",
+      "start": 4.13,
+      "dur": 0.566
+    },
+    {
+      "text": "social",
+      "start": 4.708,
+      "dur": 0.377
+    },
+    {
+      "text": "existen",
+      "start": 5.097,
+      "dur": 0.448
+    },
+    {
+      "text": "dos",
+      "start": 5.557,
+      "dur": 0.141,
+      "highlight": "amber"
+    },
+    {
+      "text": "motores",
+      "start": 5.71,
+      "dur": 0.389
+    },
+    {
+      "text": "distintos",
+      "start": 6.111,
+      "dur": 0.483
+    },
+    {
+      "text": "que",
+      "start": 6.606,
+      "dur": 0.106
+    },
+    {
+      "text": "doblan",
+      "start": 6.724,
+      "dur": 0.307
+    },
+    {
+      "text": "tu",
+      "start": 7.043,
+      "dur": 0.094
+    },
+    {
+      "text": "criterio",
+      "start": 7.149,
+      "dur": 0.601,
+      "highlight": "amber"
+    },
+    {
+      "text": "El",
+      "start": 7.92,
+      "dur": 0.212
+    },
+    {
+      "text": "primero",
+      "start": 8.144,
+      "dur": 0.33
+    },
+    {
+      "text": "es",
+      "start": 8.486,
+      "dur": 0.094
+    },
+    {
+      "text": "la",
+      "start": 8.592,
+      "dur": 0.071
+    },
+    {
+      "text": "influencia",
+      "start": 8.674,
+      "dur": 0.483
+    },
+    {
+      "text": "informativa",
+      "start": 9.17,
+      "dur": 0.637,
+      "highlight": "cyan"
+    },
+    {
+      "text": "miras",
+      "start": 10.078,
+      "dur": 0.271
+    },
+    {
+      "text": "al",
+      "start": 10.361,
+      "dur": 0.083
+    },
+    {
+      "text": "grupo",
+      "start": 10.455,
+      "dur": 0.283,
+      "highlight": "amber"
+    },
+    {
+      "text": "buscando",
+      "start": 10.75,
+      "dur": 0.425
+    },
+    {
+      "text": "la",
+      "start": 11.186,
+      "dur": 0.083
+    },
+    {
+      "text": "verdad",
+      "start": 11.28,
+      "dur": 0.389,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Como",
+      "start": 11.839,
+      "dur": 0.295
+    },
+    {
+      "text": "cuando",
+      "start": 12.146,
+      "dur": 0.248
+    },
+    {
+      "text": "ves",
+      "start": 12.405,
+      "dur": 0.177
+    },
+    {
+      "text": "una",
+      "start": 12.594,
+      "dur": 0.153
+    },
+    {
+      "text": "fila",
+      "start": 12.759,
+      "dur": 0.271
+    },
+    {
+      "text": "enorme",
+      "start": 13.042,
+      "dur": 0.342
+    },
+    {
+      "text": "en",
+      "start": 13.396,
+      "dur": 0.094
+    },
+    {
+      "text": "un",
+      "start": 13.502,
+      "dur": 0.094
+    },
+    {
+      "text": "restaurante",
+      "start": 13.608,
+      "dur": 0.578
+    },
+    {
+      "text": "y",
+      "start": 14.197,
+      "dur": 0.071
+    },
+    {
+      "text": "asumes",
+      "start": 14.28,
+      "dur": 0.425
+    },
+    {
+      "text": "que",
+      "start": 14.716,
+      "dur": 0.13
+    },
+    {
+      "text": "es",
+      "start": 14.858,
+      "dur": 0.118
+    },
+    {
+      "text": "mejor",
+      "start": 14.988,
+      "dur": 0.531
+    },
+    {
+      "text": "Ahí",
+      "start": 15.689,
+      "dur": 0.259
+    },
+    {
+      "text": "cambias",
+      "start": 15.96,
+      "dur": 0.354
+    },
+    {
+      "text": "de",
+      "start": 16.325,
+      "dur": 0.059
+    },
+    {
+      "text": "opinión",
+      "start": 16.396,
+      "dur": 0.318
+    },
+    {
+      "text": "de",
+      "start": 16.726,
+      "dur": 0.071
+    },
+    {
+      "text": "verdad",
+      "start": 16.809,
+      "dur": 0.389,
+      "highlight": "cyan"
+    },
+    {
+      "text": "porque",
+      "start": 17.41,
+      "dur": 0.248
+    },
+    {
+      "text": "crees",
+      "start": 17.67,
+      "dur": 0.283
+    },
+    {
+      "text": "que",
+      "start": 17.965,
+      "dur": 0.094
+    },
+    {
+      "text": "los",
+      "start": 18.071,
+      "dur": 0.141
+    },
+    {
+      "text": "demás",
+      "start": 18.224,
+      "dur": 0.259
+    },
+    {
+      "text": "saben",
+      "start": 18.495,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "más",
+      "start": 18.79,
+      "dur": 0.425
+    },
+    {
+      "text": "Pero",
+      "start": 19.395,
+      "dur": 0.236
+    },
+    {
+      "text": "el",
+      "start": 19.643,
+      "dur": 0.071
+    },
+    {
+      "text": "segundo",
+      "start": 19.725,
+      "dur": 0.33
+    },
+    {
+      "text": "motor",
+      "start": 20.067,
+      "dur": 0.33
+    },
+    {
+      "text": "es",
+      "start": 20.409,
+      "dur": 0.118
+    },
+    {
+      "text": "mucho",
+      "start": 20.539,
+      "dur": 0.259
+    },
+    {
+      "text": "más",
+      "start": 20.81,
+      "dur": 0.189
+    },
+    {
+      "text": "oscuro",
+      "start": 21.011,
+      "dur": 0.436,
+      "highlight": "red"
+    },
+    {
+      "text": "la",
+      "start": 21.695,
+      "dur": 0.071
+    },
+    {
+      "text": "influencia",
+      "start": 21.777,
+      "dur": 0.483
+    },
+    {
+      "text": "normativa",
+      "start": 22.272,
+      "dur": 0.672,
+      "highlight": "red"
+    },
+    {
+      "text": "Aquí",
+      "start": 23.114,
+      "dur": 0.33
+    },
+    {
+      "text": "sabes",
+      "start": 23.456,
+      "dur": 0.295
+    },
+    {
+      "text": "perfectamente",
+      "start": 23.763,
+      "dur": 0.731
+    },
+    {
+      "text": "que",
+      "start": 24.506,
+      "dur": 0.094
+    },
+    {
+      "text": "el",
+      "start": 24.612,
+      "dur": 0.071
+    },
+    {
+      "text": "grupo",
+      "start": 24.694,
+      "dur": 0.259,
+      "highlight": "amber"
+    },
+    {
+      "text": "se",
+      "start": 24.965,
+      "dur": 0.118
+    },
+    {
+      "text": "equivoca",
+      "start": 25.095,
+      "dur": 0.495,
+      "highlight": "red"
+    },
+    {
+      "text": "pero",
+      "start": 25.767,
+      "dur": 0.177
+    },
+    {
+      "text": "igual",
+      "start": 25.956,
+      "dur": 0.224
+    },
+    {
+      "text": "dices",
+      "start": 26.192,
+      "dur": 0.295
+    },
+    {
+      "text": "que",
+      "start": 26.498,
+      "dur": 0.106
+    },
+    {
+      "text": "sí",
+      "start": 26.616,
+      "dur": 0.318
+    },
+    {
+      "text": "Cómo",
+      "start": 27.104,
+      "dur": 0.271
+    },
+    {
+      "text": "lo",
+      "start": 27.387,
+      "dur": 0.071
+    },
+    {
+      "text": "demostró",
+      "start": 27.47,
+      "dur": 0.366
+    },
+    {
+      "text": "Solomon",
+      "start": 27.847,
+      "dur": 0.342
+    },
+    {
+      "text": "Asch",
+      "start": 28.201,
+      "dur": 0.342,
+      "highlight": "amber"
+    },
+    {
+      "text": "Hizo",
+      "start": 29.354,
+      "dur": 0.318
+    },
+    {
+      "text": "una",
+      "start": 29.684,
+      "dur": 0.13
+    },
+    {
+      "text": "variación",
+      "start": 29.825,
+      "dur": 0.425
+    },
+    {
+      "text": "brutal",
+      "start": 30.262,
+      "dur": 0.342,
+      "highlight": "amber"
+    },
+    {
+      "text": "en",
+      "start": 30.615,
+      "dur": 0.106
+    },
+    {
+      "text": "su",
+      "start": 30.733,
+      "dur": 0.094
+    },
+    {
+      "text": "laboratorio",
+      "start": 30.839,
+      "dur": 0.696
+    },
+    {
+      "text": "Cuando",
+      "start": 31.705,
+      "dur": 0.307
+    },
+    {
+      "text": "escribieron",
+      "start": 32.023,
+      "dur": 0.472
+    },
+    {
+      "text": "su",
+      "start": 32.507,
+      "dur": 0.118
+    },
+    {
+      "text": "respuesta",
+      "start": 32.637,
+      "dur": 0.495
+    },
+    {
+      "text": "en",
+      "start": 33.144,
+      "dur": 0.083
+    },
+    {
+      "text": "secreto",
+      "start": 33.238,
+      "dur": 0.46,
+      "highlight": "cyan"
+    },
+    {
+      "text": "los",
+      "start": 33.946,
+      "dur": 0.165
+    },
+    {
+      "text": "errores",
+      "start": 34.122,
+      "dur": 0.366,
+      "highlight": "red"
+    },
+    {
+      "text": "cayeron",
+      "start": 34.5,
+      "dur": 0.354,
+      "highlight": "cyan"
+    },
+    {
+      "text": "dos",
+      "start": 34.865,
+      "dur": 0.165,
+      "highlight": "amber"
+    },
+    {
+      "text": "tercios",
+      "start": 35.042,
+      "dur": 0.613,
+      "highlight": "amber"
+    },
+    {
+      "text": "La",
+      "start": 35.835,
+      "dur": 0.2
+    },
+    {
+      "text": "mayoría",
+      "start": 36.047,
+      "dur": 0.389
+    },
+    {
+      "text": "nunca",
+      "start": 36.448,
+      "dur": 0.271
+    },
+    {
+      "text": "dudó",
+      "start": 36.731,
+      "dur": 0.212
+    },
+    {
+      "text": "de",
+      "start": 36.955,
+      "dur": 0.094
+    },
+    {
+      "text": "sus",
+      "start": 37.061,
+      "dur": 0.189
+    },
+    {
+      "text": "ojos",
+      "start": 37.261,
+      "dur": 0.366,
+      "highlight": "cyan"
+    },
+    {
+      "text": "solo",
+      "start": 37.827,
+      "dur": 0.283
+    },
+    {
+      "text": "tenía",
+      "start": 38.122,
+      "dur": 0.295
+    },
+    {
+      "text": "pánico",
+      "start": 38.429,
+      "dur": 0.33,
+      "highlight": "red"
+    },
+    {
+      "text": "a",
+      "start": 38.771,
+      "dur": 0.035
+    },
+    {
+      "text": "quedarse",
+      "start": 38.818,
+      "dur": 0.413
+    },
+    {
+      "text": "sola",
+      "start": 39.243,
+      "dur": 0.472,
+      "highlight": "red"
+    },
+    {
+      "text": "Tu",
+      "start": 39.885,
+      "dur": 0.189
+    },
+    {
+      "text": "cerebro",
+      "start": 40.085,
+      "dur": 0.33
+    },
+    {
+      "text": "procesa",
+      "start": 40.427,
+      "dur": 0.389
+    },
+    {
+      "text": "el",
+      "start": 40.828,
+      "dur": 0.071
+    },
+    {
+      "text": "rechazo",
+      "start": 40.911,
+      "dur": 0.377,
+      "highlight": "red"
+    },
+    {
+      "text": "social",
+      "start": 41.3,
+      "dur": 0.401
+    },
+    {
+      "text": "casi",
+      "start": 41.713,
+      "dur": 0.271
+    },
+    {
+      "text": "igual",
+      "start": 41.996,
+      "dur": 0.259
+    },
+    {
+      "text": "que",
+      "start": 42.267,
+      "dur": 0.094
+    },
+    {
+      "text": "el",
+      "start": 42.373,
+      "dur": 0.059
+    },
+    {
+      "text": "dolor",
+      "start": 42.444,
+      "dur": 0.259,
+      "highlight": "red"
+    },
+    {
+      "text": "físico",
+      "start": 42.715,
+      "dur": 0.578,
+      "highlight": "red"
+    },
+    {
+      "text": "Por",
+      "start": 43.463,
+      "dur": 0.224
+    },
+    {
+      "text": "eso",
+      "start": 43.699,
+      "dur": 0.2
+    },
+    {
+      "text": "usa",
+      "start": 43.911,
+      "dur": 0.248
+    },
+    {
+      "text": "este",
+      "start": 44.171,
+      "dur": 0.212
+    },
+    {
+      "text": "filtro",
+      "start": 44.395,
+      "dur": 0.436,
+      "highlight": "amber"
+    },
+    {
+      "text": "pregúntate",
+      "start": 45.031,
+      "dur": 0.46,
+      "highlight": "amber"
+    },
+    {
+      "text": "qué",
+      "start": 45.503,
+      "dur": 0.094
+    },
+    {
+      "text": "responderías",
+      "start": 45.609,
+      "dur": 0.613
+    },
+    {
+      "text": "si",
+      "start": 46.234,
+      "dur": 0.094
+    },
+    {
+      "text": "nadie",
+      "start": 46.34,
+      "dur": 0.248
+    },
+    {
+      "text": "te",
+      "start": 46.6,
+      "dur": 0.083
+    },
+    {
+      "text": "escuchara",
+      "start": 46.694,
+      "dur": 0.625,
+      "highlight": "cyan"
+    },
+    {
+      "text": "Si",
+      "start": 47.489,
+      "dur": 0.259
+    },
+    {
+      "text": "tu",
+      "start": 47.76,
+      "dur": 0.106
+    },
+    {
+      "text": "postura",
+      "start": 47.878,
+      "dur": 0.389,
+      "highlight": "cyan"
+    },
+    {
+      "text": "cambia",
+      "start": 48.279,
+      "dur": 0.283,
+      "highlight": "cyan"
+    },
+    {
+      "text": "al",
+      "start": 48.574,
+      "dur": 0.071
+    },
+    {
+      "text": "quitar",
+      "start": 48.656,
+      "dur": 0.259
+    },
+    {
+      "text": "las",
+      "start": 48.928,
+      "dur": 0.141
+    },
+    {
+      "text": "miradas",
+      "start": 49.081,
+      "dur": 0.472,
+      "highlight": "amber"
+    },
+    {
+      "text": "no",
+      "start": 49.765,
+      "dur": 0.106
+    },
+    {
+      "text": "aprendes",
+      "start": 49.883,
+      "dur": 0.483,
+      "highlight": "cyan"
+    },
+    {
+      "text": "estás",
+      "start": 50.59,
+      "dur": 0.307
+    },
+    {
+      "text": "cediendo",
+      "start": 50.909,
+      "dur": 0.531,
+      "highlight": "red"
+    },
+    {
+      "text": "El",
+      "start": 51.61,
+      "dur": 0.189
+    },
+    {
+      "text": "expediente",
+      "start": 51.81,
+      "dur": 0.483,
+      "highlight": "amber"
+    },
+    {
+      "text": "completo",
+      "start": 52.306,
+      "dur": 0.436,
+      "highlight": "cyan"
+    },
+    {
+      "text": "está",
+      "start": 52.754,
+      "dur": 0.212
+    },
+    {
+      "text": "abajo",
+      "start": 52.978,
+      "dur": 0.46,
+      "highlight": "amber"
+    },
+    {
+      "text": "para",
+      "start": 53.721,
+      "dur": 0.165
+    },
+    {
+      "text": "que",
+      "start": 53.898,
+      "dur": 0.094
+    },
+    {
+      "text": "te",
+      "start": 54.004,
+      "dur": 0.083
+    },
+    {
+      "text": "preguntes",
+      "start": 54.098,
+      "dur": 0.46,
+      "highlight": "amber"
+    }
+  ]
+}
