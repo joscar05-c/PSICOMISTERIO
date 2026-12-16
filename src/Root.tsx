@@ -43,6 +43,9 @@ import s010Manifest from "./shorts/s010/s010_manifest.json";
 import { LargoL02Asch } from "./largos/l02/LargoL02Asch";
 import { ThumbL02 } from "./largos/l02/ThumbL02";
 import l02Manifest from "./largos/l02/l02_manifest.json";
+import { LargoL03Bugs } from "./largos/l03/LargoL03Bugs";
+import { ThumbL03 } from "./largos/l03/ThumbL03";
+import l03Manifest from "./largos/l03/l03_manifest.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -519,6 +522,20 @@ export const RemotionRoot: React.FC = () => {
         <Still
           id="L02-Thumb-16x9"
           component={ThumbL02}
+          width={1280}
+          height={720}
+        />
+        <Composition
+          id="L03-7-Bugs-Cerebro"
+          component={LargoL03Bugs}
+          durationInFrames={l03Manifest.totalFrames30}
+          fps={30}
+          width={1920}
+          height={1080}
+        />
+        <Still
+          id="L03-Thumb-16x9"
+          component={ThumbL03}
           width={1280}
           height={720}
         />

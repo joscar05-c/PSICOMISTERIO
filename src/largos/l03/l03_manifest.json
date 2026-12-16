@@ -1,0 +1,1964 @@
+{
+  "code": "L-03",
+  "title": "7 bugs de tu cerebro que sabotean tus decisiones",
+  "voice": "es-ES-AlvaroNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalDurSec": 873.217,
+  "totalFrames30": 26197,
+  "totalWords": 2553,
+  "totalBlenderFrames24": 21139,
+  "narrationStaticPath": "audio/l03/narration_master.wav",
+  "bgmStaticPath": "audio/l03/bgm_l03_noir.wav",
+  "chapters": [
+    {
+      "id": 0,
+      "code": "PRÓLOGO",
+      "title": "35,000 Decisiones en Piloto Automático",
+      "accent": "amber",
+      "startSec": 0,
+      "ytTime": "00:00"
+    },
+    {
+      "id": 1,
+      "code": "BUG #01",
+      "title": "Efecto Spotlight: Nadie Te Está Mirando",
+      "accent": "cyan",
+      "startSec": 63.148,
+      "ytTime": "01:03"
+    },
+    {
+      "id": 2,
+      "code": "BUG #02",
+      "title": "Falacia del Costo Hundido: La Trampa de Invertir de Más",
+      "accent": "red",
+      "startSec": 154.487,
+      "ytTime": "02:34"
+    },
+    {
+      "id": 3,
+      "code": "BUG #03",
+      "title": "Efecto Dunning-Kruger: La Ilusión de Saberlo Todo",
+      "accent": "amber",
+      "startSec": 254.472,
+      "ytTime": "04:14"
+    },
+    {
+      "id": 4,
+      "code": "BUG #04",
+      "title": "Sesgo de Confirmación: La Prisión de Tu Propio Ego",
+      "accent": "red",
+      "startSec": 354.828,
+      "ytTime": "05:54"
+    },
+    {
+      "id": 5,
+      "code": "BUG #05",
+      "title": "Efecto Baader-Meinhof: Cuando Tu Radar Alucina Patrones",
+      "accent": "cyan",
+      "startSec": 454.258,
+      "ytTime": "07:34"
+    },
+    {
+      "id": 6,
+      "code": "BUG #06",
+      "title": "Aversión a la Pérdida: Por Qué Perder Duele el Doble",
+      "accent": "red",
+      "startSec": 549.821,
+      "ytTime": "09:09"
+    },
+    {
+      "id": 7,
+      "code": "BUG #07",
+      "title": "Efecto Anclaje: El Primer Número Que Secuestra Tu Mente",
+      "accent": "amber",
+      "startSec": 641.98,
+      "ytTime": "10:41"
+    },
+    {
+      "id": 8,
+      "code": "PARCHE MENTAL",
+      "title": "Protocolo de 3 Pasos Para Blindar Tus Decisiones",
+      "accent": "emerald",
+      "startSec": 744.014,
+      "ytTime": "12:24"
+    }
+  ],
+  "shots": [
+    {
+      "id": "01_hook_35000_decisiones",
+      "index": 1,
+      "chapter": 0,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Hoy, antes de irte a dormir, habrás tomado alrededor de treinta y cinco mil decisiones. Y la parte más incómoda es que la enorme mayoría ni siquiera la elegiste tú de forma consciente.",
+      "startSec": 0,
+      "endSec": 10.54,
+      "durSec": 10.54,
+      "blenderFrames24": 255,
+      "remotionStartFrame": 0,
+      "remotionDurFrames": 316,
+      "videoStaticPath": "renders/l03/01_hook_35000_decisiones.mp4",
+      "hudTag": "EXPEDIENTE #03 · SESGOS COGNITIVOS",
+      "overlay": {
+        "type": "stat",
+        "value": "35,000",
+        "label": "DECISIONES DIARIAS EN PILOTO AUTOMÁTICO",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0,
+          "volume": 0.65
+        }
+      ]
+    },
+    {
+      "id": "02_hook_cerebro_ahorro",
+      "index": 2,
+      "chapter": 0,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Tu cerebro pesa apenas dos por ciento de tu cuerpo, pero devora el veinte por ciento de toda tu energía. Para no colapsar a mediodía, la evolución le instaló atajos automáticos llamados heurísticos.",
+      "startSec": 10.54,
+      "endSec": 21.719,
+      "durSec": 11.179,
+      "blenderFrames24": 271,
+      "remotionStartFrame": 316,
+      "remotionDurFrames": 336,
+      "videoStaticPath": "renders/l03/02_hook_cerebro_ahorro.mp4",
+      "hudTag": "ARQUITECTURA MENTAL",
+      "overlay": {
+        "type": "stat",
+        "value": "20%",
+        "label": "DE TU ENERGÍA CONSUME EL CEREBRO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "03_hook_sistema1_vs_2",
+      "index": 3,
+      "chapter": 0,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "El premio Nobel Daniel Kahneman lo resumió en dos sistemas: el Sistema Uno, veloz, emocional e impulsivo; y el Sistema Dos, lento, analítico y perezoso.",
+      "startSec": 21.719,
+      "endSec": 31.105,
+      "durSec": 9.386,
+      "blenderFrames24": 228,
+      "remotionStartFrame": 652,
+      "remotionDurFrames": 281,
+      "videoStaticPath": "renders/l03/03_hook_sistema1_vs_2.mp4",
+      "hudTag": "DANIEL KAHNEMAN · PREMIO NOBEL",
+      "overlay": {
+        "type": "rule_card",
+        "title": "SISTEMA 1 VS. SISTEMA 2",
+        "leftLabel": "SISTEMA 1",
+        "leftText": "Rápido · Automático · Vulnerable a bugs",
+        "rightLabel": "SISTEMA 2",
+        "rightText": "Lento · Analítico · Casi siempre dormido",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.2,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "04_hook_sabana_vs_hoy",
+      "index": 4,
+      "chapter": 0,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Esos atajos te salvaban la vida cuando un ruido entre los arbustos podía ser un depredador. Pero en el mundo moderno —con dinero, relaciones, contratos y redes sociales— esos mismos atajos se convierten en bugs silenciosos.",
+      "startSec": 31.105,
+      "endSec": 44.453,
+      "durSec": 13.348,
+      "blenderFrames24": 323,
+      "remotionStartFrame": 933,
+      "remotionDurFrames": 401,
+      "videoStaticPath": "renders/l03/04_hook_sabana_vs_hoy.mp4",
+      "hudTag": "CÓDIGO ANTIGUO · MUNDO MODERNO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/alarm_pulse.wav",
+          "offsetSec": 0.35,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "05_hook_siete_bugs_lista",
+      "index": 5,
+      "chapter": 0,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Te hacen callar por vergüenza imaginaria, aguantar años en relaciones o empleos muertos, confiar en incompetentes y pagar de más creyendo que conseguiste una ganga.",
+      "startSec": 44.453,
+      "endSec": 53.096,
+      "durSec": 8.643,
+      "blenderFrames24": 210,
+      "remotionStartFrame": 1334,
+      "remotionDurFrames": 259,
+      "videoStaticPath": "renders/l03/05_hook_siete_bugs_lista.mp4",
+      "hudTag": "7 FALLAS SISTÉMICAS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/heartbeat.wav",
+          "offsetSec": 0.2,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "06_hook_promesa",
+      "index": 6,
+      "chapter": 0,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Hoy abrimos el código fuente de tu mente para diseccionar siete bugs invisibles demostrados en laboratorio, y al final te llevarás el protocolo exacto de tres pasos para neutralizarlos.",
+      "startSec": 53.096,
+      "endSec": 63.148,
+      "durSec": 10.052,
+      "blenderFrames24": 244,
+      "remotionStartFrame": 1593,
+      "remotionDurFrames": 301,
+      "videoStaticPath": "renders/l03/06_hook_promesa.mp4",
+      "hudTag": "EXPEDIENTE #03 · INICIO",
+      "overlay": {
+        "type": "quote",
+        "text": "«No somos seres racionales que a veces sienten; somos seres impulsivos que a veces racionalizan sus propios errores.»",
+        "author": "EXPEDIENTE #03 · PSICOMISTERIO"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "07_bug1_intro_camiseta",
+      "index": 7,
+      "chapter": 1,
+      "stage": "B_SPOTLIGHT",
+      "chapterIntro": true,
+      "text": "Bug número uno: el Efecto Spotlight. Imagina entrar tarde a una sala llena de desconocidos llevando puesta una camiseta gigante, chillona y ridícula que jamás elegirías por voluntad propia.",
+      "startSec": 63.148,
+      "endSec": 74.092,
+      "durSec": 10.944,
+      "blenderFrames24": 265,
+      "remotionStartFrame": 1894,
+      "remotionDurFrames": 329,
+      "videoStaticPath": "renders/l03/07_bug1_intro_camiseta.mp4",
+      "hudTag": "BUG #01 · EFECTO SPOTLIGHT",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "08_bug1_gilovich_cornell",
+      "index": 8,
+      "chapter": 1,
+      "stage": "B_SPOTLIGHT",
+      "chapterIntro": false,
+      "text": "En el año dos mil, el psicólogo Thomas Gilovich hizo exactamente esa prueba en la Universidad de Cornell. Vistió a estudiantes universitarios con una camiseta enorme del cantante Barry Manilow y los envió a una sala llena de compañeros.",
+      "startSec": 74.092,
+      "endSec": 87.12,
+      "durSec": 13.028,
+      "blenderFrames24": 315,
+      "remotionStartFrame": 2223,
+      "remotionDurFrames": 391,
+      "videoStaticPath": "renders/l03/08_bug1_gilovich_cornell.mp4",
+      "hudTag": "CORNELL UNIVERSITY · 2000",
+      "overlay": {
+        "type": "stat",
+        "value": "2000",
+        "label": "EXPERIMENTO DE THOMAS GILOVICH (CORNELL)",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "09_bug1_prediccion_50",
+      "index": 9,
+      "chapter": 1,
+      "stage": "B_SPOTLIGHT",
+      "chapterIntro": false,
+      "text": "Al salir de la habitación, cada participante sentía la piel ardiendo por la vergüenza. Cuando les preguntaron qué porcentaje de la sala había notado la camiseta, su cálculo promedio fue brutal: cerca del cincuenta por ciento.",
+      "startSec": 87.12,
+      "endSec": 99.703,
+      "durSec": 12.583,
+      "blenderFrames24": 304,
+      "remotionStartFrame": 2614,
+      "remotionDurFrames": 377,
+      "videoStaticPath": "renders/l03/09_bug1_prediccion_50.mp4",
+      "hudTag": "PERCEPCIÓN DE VERGÜENZA",
+      "overlay": {
+        "type": "stat",
+        "value": "~50%",
+        "label": "CREYERON QUE LOS ESTABAN OBSERVANDO",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "10_bug1_realidad_23",
+      "index": 10,
+      "chapter": 1,
+      "stage": "B_SPOTLIGHT",
+      "chapterIntro": false,
+      "text": "Pero al encuestar a las personas que estaban dentro de la sala, la realidad destrozó su ansiedad: apenas el veintitrés por ciento pudo recordar qué tenía la camiseta. Más de tres cuartas partes ni siquiera la registraron.",
+      "startSec": 99.703,
+      "endSec": 111.647,
+      "durSec": 11.944,
+      "blenderFrames24": 289,
+      "remotionStartFrame": 2991,
+      "remotionDurFrames": 358,
+      "videoStaticPath": "renders/l03/10_bug1_realidad_23.mp4",
+      "hudTag": "REALIDAD MEDIDA",
+      "overlay": {
+        "type": "stat",
+        "value": "23%",
+        "label": "REALMENTE NOTÓ LA CAMISETA EN LA SALA",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/shatter_relief.wav",
+          "offsetSec": 0.15,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "11_bug1_por_que_ocurre",
+      "index": 11,
+      "chapter": 1,
+      "stage": "B_SPOTLIGHT",
+      "chapterIntro": false,
+      "text": "¿Por qué ocurre este bug? Porque vives atrapado en primera persona. Tu cerebro experimenta tu propio tropiezo, tu mancha en la camisa o tu silencio incómodo con un foco de diez mil vatios encendido encima.",
+      "startSec": 111.647,
+      "endSec": 123.71,
+      "durSec": 12.063,
+      "blenderFrames24": 292,
+      "remotionStartFrame": 3349,
+      "remotionDurFrames": 362,
+      "videoStaticPath": "renders/l03/11_bug1_por_que_ocurre.mp4",
+      "hudTag": "EGOCENTRISMO PERCEPTIVO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/switch_click.wav",
+          "offsetSec": 0.2,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "12_bug1_todos_en_su_foco",
+      "index": 12,
+      "chapter": 1,
+      "stage": "B_SPOTLIGHT",
+      "chapterIntro": false,
+      "text": "El detalle que olvidas es que cada persona a tu alrededor tiene exactamente el mismo foco apuntando hacia sí misma. Nadie está auditando tus errores: están demasiado ocupados preocupándose por los suyos.",
+      "startSec": 123.71,
+      "endSec": 134.336,
+      "durSec": 10.626,
+      "blenderFrames24": 258,
+      "remotionStartFrame": 3711,
+      "remotionDurFrames": 319,
+      "videoStaticPath": "renders/l03/12_bug1_todos_en_su_foco.mp4",
+      "hudTag": "CADA UNO EN SU PROPIO MUNDO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.25,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "13_bug1_costo_real",
+      "index": 13,
+      "chapter": 1,
+      "stage": "B_SPOTLIGHT",
+      "chapterIntro": false,
+      "text": "Este sesgo te cuesta oportunidades reales todos los días: no haces esa pregunta clave en una junta, no lanzas tu proyecto y no hablas en público por miedo a un juicio masivo que solo existe en tu cabeza.",
+      "startSec": 134.336,
+      "endSec": 144.796,
+      "durSec": 10.46,
+      "blenderFrames24": 254,
+      "remotionStartFrame": 4030,
+      "remotionDurFrames": 314,
+      "videoStaticPath": "renders/l03/13_bug1_costo_real.mp4",
+      "hudTag": "COSTO EN TU VIDA HOY",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/heartbeat.wav",
+          "offsetSec": 0.15,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "14_bug1_cierre_antidoto",
+      "index": 14,
+      "chapter": 1,
+      "stage": "B_SPOTLIGHT",
+      "chapterIntro": false,
+      "text": "La regla empírica de Gilovich es liberadora: la próxima vez que sientas que todos notaron tu fallo, divide tu estimado mental entre dos… y aun así seguirás exagerando.",
+      "startSec": 144.796,
+      "endSec": 154.487,
+      "durSec": 9.691,
+      "blenderFrames24": 235,
+      "remotionStartFrame": 4344,
+      "remotionDurFrames": 291,
+      "videoStaticPath": "renders/l03/14_bug1_cierre_antidoto.mp4",
+      "hudTag": "ANTÍDOTO BUG #01",
+      "overlay": {
+        "type": "quote",
+        "text": "«Te preocuparías mucho menos por lo que otros piensan de ti si descubrieras lo rara vez que lo hacen.»",
+        "author": "REGLA DEL EFECTO SPOTLIGHT"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.15,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "15_bug2_intro_boleto",
+      "index": 15,
+      "chapter": 2,
+      "stage": "C_SUNK_COST",
+      "chapterIntro": true,
+      "text": "Bug número dos: la Falacia del Costo Hundido. Haz esta prueba rápida conmigo antes de seguir viendo.",
+      "startSec": 154.487,
+      "endSec": 161.033,
+      "durSec": 6.546,
+      "blenderFrames24": 160,
+      "remotionStartFrame": 4635,
+      "remotionDurFrames": 196,
+      "videoStaticPath": "renders/l03/15_bug2_intro_boleto.mp4",
+      "hudTag": "BUG #02 · COSTO HUNDIDO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "16_bug2_experimento_esqui",
+      "index": 16,
+      "chapter": 2,
+      "stage": "C_SUNK_COST",
+      "chapterIntro": false,
+      "text": "Imagina que compraste por error dos viajes no reembolsables para el mismo fin de semana: uno de cien dólares a un destino frío que apenas te gusta, y otro de cincuenta dólares a una playa increíble que mueres por visitar.",
+      "startSec": 161.033,
+      "endSec": 172.494,
+      "durSec": 11.461,
+      "blenderFrames24": 278,
+      "remotionStartFrame": 4831,
+      "remotionDurFrames": 344,
+      "videoStaticPath": "renders/l03/16_bug2_experimento_esqui.mp4",
+      "hudTag": "ARKES & BLUMER · 1985",
+      "overlay": {
+        "type": "mini_test",
+        "title": "PRUEBA DE ARKES & BLUMER (1985)",
+        "optionA": "VIAJE A · $100 (Te gusta poco)",
+        "optionB": "VIAJE B · $50 (Te encanta)",
+        "foot": "Ninguno es reembolsable. ¿A cuál vas?"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/card_flip.wav",
+          "offsetSec": 0.1,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "17_bug2_resultado_54",
+      "index": 17,
+      "chapter": 2,
+      "stage": "C_SUNK_COST",
+      "chapterIntro": false,
+      "text": "Los ciento cincuenta dólares ya se perdieron hagas lo que hagas. La única decisión lógica es elegir el viaje donde disfrutarás más. Sin embargo, en el experimento de mil novecientos ochenta y cinco, más de la mitad eligió el viaje peor solo porque costó más caro.",
+      "startSec": 172.494,
+      "endSec": 188.318,
+      "durSec": 15.824,
+      "blenderFrames24": 382,
+      "remotionStartFrame": 5175,
+      "remotionDurFrames": 475,
+      "videoStaticPath": "renders/l03/17_bug2_resultado_54.mp4",
+      "hudTag": "LÓGICA VS. EMOCIÓN",
+      "overlay": {
+        "type": "stat",
+        "value": "54%",
+        "label": "ELIGIÓ EL PEOR VIAJE SOLO PORQUE COSTÓ MÁS",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "18_bug2_efecto_concorde",
+      "index": 18,
+      "chapter": 2,
+      "stage": "C_SUNK_COST",
+      "chapterIntro": false,
+      "text": "Este bug es tan destructivo que en economía lleva el nombre de Falacia del Concorde. Los gobiernos de Francia y Reino Unido supieron años antes de terminarlo que el avión supersónico jamás sería rentable… pero siguieron quemando miles de millones para no admitir que lo invertido ya se había perdido.",
+      "startSec": 188.318,
+      "endSec": 203.541,
+      "durSec": 15.223,
+      "blenderFrames24": 368,
+      "remotionStartFrame": 5650,
+      "remotionDurFrames": 456,
+      "videoStaticPath": "renders/l03/18_bug2_efecto_concorde.mp4",
+      "hudTag": "LA FALACIA DEL CONCORDE",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "19_bug2_relaciones_carreras",
+      "index": 19,
+      "chapter": 2,
+      "stage": "C_SUNK_COST",
+      "chapterIntro": false,
+      "text": "Y tú haces exactamente lo mismo en tu vida cotidiana. Te quedas tres años extra en una relación rota porque «ya invertiste cinco». Terminas una carrera que detestas porque «ya pasaste la mitad». Ves hasta el final una película aburrida porque «ya pagaste la entrada».",
+      "startSec": 203.541,
+      "endSec": 219.732,
+      "durSec": 16.191,
+      "blenderFrames24": 391,
+      "remotionStartFrame": 6106,
+      "remotionDurFrames": 486,
+      "videoStaticPath": "renders/l03/19_bug2_relaciones_carreras.mp4",
+      "hudTag": "POZO SIN FONDO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/heartbeat.wav",
+          "offsetSec": 0.2,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "20_bug2_mecanismo_dolor",
+      "index": 20,
+      "chapter": 2,
+      "stage": "C_SUNK_COST",
+      "chapterIntro": false,
+      "text": "¿Por qué tu cerebro cae tan fácil? Porque cerrar un ciclo te obliga a registrar oficialmente una pérdida. Mientras sigues arrojando tiempo y dinero al pozo, tu mente mantiene viva la ilusión de que «todavía puedes recuperarlo».",
+      "startSec": 219.732,
+      "endSec": 232.951,
+      "durSec": 13.219,
+      "blenderFrames24": 320,
+      "remotionStartFrame": 6592,
+      "remotionDurFrames": 397,
+      "videoStaticPath": "renders/l03/20_bug2_mecanismo_dolor.mp4",
+      "hudTag": "NEGACIÓN DE LA PÉRDIDA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/alarm_pulse.wav",
+          "offsetSec": 0.2,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "21_bug2_pasado_irrecuperable",
+      "index": 21,
+      "chapter": 2,
+      "stage": "C_SUNK_COST",
+      "chapterIntro": false,
+      "text": "Pero el pasado ya está pagado y no volverá. Seguir pagando hoy por un error de ayer no honra tu inversión anterior: simplemente duplica la factura de tu futuro.",
+      "startSec": 232.951,
+      "endSec": 242.196,
+      "durSec": 9.245,
+      "blenderFrames24": 224,
+      "remotionStartFrame": 6989,
+      "remotionDurFrames": 277,
+      "videoStaticPath": "renders/l03/21_bug2_pasado_irrecuperable.mp4",
+      "hudTag": "VERDAD INCÓMODA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.12,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "22_bug2_pregunta_cero",
+      "index": 22,
+      "chapter": 2,
+      "stage": "C_SUNK_COST",
+      "chapterIntro": false,
+      "text": "El interruptor para matar este bug cabe en una sola pregunta: si empezaras hoy desde cero, sin haber invertido ni un dólar ni un día, ¿volverías a elegir esto? Si la respuesta es no, ya sabes qué hacer.",
+      "startSec": 242.196,
+      "endSec": 254.472,
+      "durSec": 12.276,
+      "blenderFrames24": 297,
+      "remotionStartFrame": 7266,
+      "remotionDurFrames": 368,
+      "videoStaticPath": "renders/l03/22_bug2_pregunta_cero.mp4",
+      "hudTag": "ANTÍDOTO BUG #02",
+      "overlay": {
+        "type": "quote",
+        "text": "«Si empezaras hoy desde cero, ¿volverías a entrar ahí? Si la respuesta es no, estás pagando un costo hundido.»",
+        "author": "PRUEBA DEL REEMPLAZO CERO"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/shatter_relief.wav",
+          "offsetSec": 0.15,
+          "volume": 0.5
+        }
+      ]
+    },
+    {
+      "id": "23_bug3_intro_ladron",
+      "index": 23,
+      "chapter": 3,
+      "stage": "D_DUNNING_CURVE",
+      "chapterIntro": true,
+      "text": "Bug número tres: el Efecto Dunning-Kruger. En mil novecientos noventa y cinco, un hombre llamado McArthur Wheeler asaltó dos bancos en Pittsburgh a plena luz del día, sin pasamontañas, sonriendo directo a las cámaras de seguridad.",
+      "startSec": 254.472,
+      "endSec": 267.871,
+      "durSec": 13.399,
+      "blenderFrames24": 324,
+      "remotionStartFrame": 7634,
+      "remotionDurFrames": 402,
+      "videoStaticPath": "renders/l03/23_bug3_intro_ladron.mp4",
+      "hudTag": "BUG #03 · DUNNING-KRUGER",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "24_bug3_jugo_limon",
+      "index": 24,
+      "chapter": 3,
+      "stage": "D_DUNNING_CURVE",
+      "chapterIntro": false,
+      "text": "Cuando la policía lo arrestó esa misma noche y le mostró los videos, Wheeler estaba genuinamente en shock. Había frotado jugo de limón en su cara creyendo que, como sirve de tinta invisible en papel, lo volvería invisible ante las cámaras.",
+      "startSec": 267.871,
+      "endSec": 281.019,
+      "durSec": 13.148,
+      "blenderFrames24": 318,
+      "remotionStartFrame": 8036,
+      "remotionDurFrames": 395,
+      "videoStaticPath": "renders/l03/24_bug3_jugo_limon.mp4",
+      "hudTag": "PITTSBURGH · 1995",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "25_bug3_estudio_1999",
+      "index": 25,
+      "chapter": 3,
+      "stage": "D_DUNNING_CURVE",
+      "chapterIntro": false,
+      "text": "Ese caso insólito inspiró a David Dunning y Justin Kruger en mil novecientos noventa y nueve. Evaluaron a cientos de personas en lógica, gramática y humor, y luego les pidieron calificar su propio desempeño.",
+      "startSec": 281.019,
+      "endSec": 292.587,
+      "durSec": 11.568,
+      "blenderFrames24": 280,
+      "remotionStartFrame": 8431,
+      "remotionDurFrames": 347,
+      "videoStaticPath": "renders/l03/25_bug3_estudio_1999.mp4",
+      "hudTag": "CORNELL · 1999",
+      "overlay": {
+        "type": "stat",
+        "value": "12% → 62%",
+        "label": "EL CUARTIL MÁS BAJO CREYÓ ESTAR ENCIMA DEL PROMEDIO",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "26_bug3_doble_carga",
+      "index": 26,
+      "chapter": 3,
+      "stage": "D_DUNNING_CURVE",
+      "chapterIntro": false,
+      "text": "El hallazgo fue devastador: quienes obtuvieron el peor puntaje —en el doce por ciento más bajo— estaban convencidos de haber quedado en el sesenta y dos por ciento superior. Dunning lo llamó la doble carga de la incompetencia.",
+      "startSec": 292.587,
+      "endSec": 305.158,
+      "durSec": 12.571,
+      "blenderFrames24": 304,
+      "remotionStartFrame": 8778,
+      "remotionDurFrames": 377,
+      "videoStaticPath": "renders/l03/26_bug3_doble_carga.mp4",
+      "hudTag": "LA DOBLE CARGA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/switch_click.wav",
+          "offsetSec": 0.18,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "27_bug3_pico_estupidez",
+      "index": 27,
+      "chapter": 3,
+      "stage": "D_DUNNING_CURVE",
+      "chapterIntro": false,
+      "text": "Las mismas habilidades que necesitas para hacer bien una tarea son exactamente las que necesitas para darte cuenta de que la estás haciendo mal. Cuando sabes muy poco, no ves el tamaño del océano que desconoces, y tu confianza se dispara a la cima.",
+      "startSec": 305.158,
+      "endSec": 318.59,
+      "durSec": 13.432,
+      "blenderFrames24": 325,
+      "remotionStartFrame": 9155,
+      "remotionDurFrames": 403,
+      "videoStaticPath": "renders/l03/27_bug3_pico_estupidez.mp4",
+      "hudTag": "MONTE DE LA CONFIANZA CIEGA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.2,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "28_bug3_valle_experto",
+      "index": 28,
+      "chapter": 3,
+      "stage": "D_DUNNING_CURVE",
+      "chapterIntro": false,
+      "text": "En el extremo opuesto ocurre la ironía contraria: los verdaderos expertos suelen subestimarse. Como dominan los matices y conocen todo lo que puede fallar, hablan con cautela y dudan… justo lo opuesto al novato ruidoso.",
+      "startSec": 318.59,
+      "endSec": 331.209,
+      "durSec": 12.619,
+      "blenderFrames24": 305,
+      "remotionStartFrame": 9558,
+      "remotionDurFrames": 378,
+      "videoStaticPath": "renders/l03/28_bug3_valle_experto.mp4",
+      "hudTag": "PARADOJA DEL EXPERTO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "29_bug3_trampa_redes",
+      "index": 29,
+      "chapter": 3,
+      "stage": "D_DUNNING_CURVE",
+      "chapterIntro": false,
+      "text": "Hoy este bug domina las reuniones de trabajo y las redes sociales: el cerebro confunde seguridad al hablar con competencia real. Por eso seguimos consejos financieros o médicos de personas que leyeron dos artículos ayer.",
+      "startSec": 331.209,
+      "endSec": 343.39,
+      "durSec": 12.181,
+      "blenderFrames24": 295,
+      "remotionStartFrame": 9936,
+      "remotionDurFrames": 366,
+      "videoStaticPath": "renders/l03/29_bug3_trampa_redes.mp4",
+      "hudTag": "SEGURIDAD ≠ COMPETENCIA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/alarm_pulse.wav",
+          "offsetSec": 0.2,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "30_bug3_antidoto_humildad",
+      "index": 30,
+      "chapter": 3,
+      "stage": "D_DUNNING_CURVE",
+      "chapterIntro": false,
+      "text": "La vacuna contra Dunning-Kruger es doble: desconfía de cualquiera que nunca dice «no lo sé», y cada vez que te sientas cien por ciento seguro en un tema nuevo, pregúntate qué variable clave todavía no estás viendo.",
+      "startSec": 343.39,
+      "endSec": 354.828,
+      "durSec": 11.438,
+      "blenderFrames24": 277,
+      "remotionStartFrame": 10302,
+      "remotionDurFrames": 343,
+      "videoStaticPath": "renders/l03/30_bug3_antidoto_humildad.mp4",
+      "hudTag": "ANTÍDOTO BUG #03",
+      "overlay": {
+        "type": "quote",
+        "text": "«La ignorancia genera confianza con mucha más frecuencia que el conocimiento.»",
+        "author": "CHARLES DARWIN · CITADO POR DUNNING & KRUGER"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.15,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "31_bug4_intro_wason",
+      "index": 31,
+      "chapter": 4,
+      "stage": "E_ECHO_CHAMBER",
+      "chapterIntro": true,
+      "text": "Bug número cuatro: el Sesgo de Confirmación. Posiblemente el bug más peligroso de toda la psicología humana, porque no actúa como un científico buscando la verdad, sino como un abogado defendiendo a tu ego.",
+      "startSec": 354.828,
+      "endSec": 366.48,
+      "durSec": 11.652,
+      "blenderFrames24": 282,
+      "remotionStartFrame": 10645,
+      "remotionDurFrames": 349,
+      "videoStaticPath": "renders/l03/31_bug4_intro_wason.mp4",
+      "hudTag": "BUG #04 · CONFIRMACIÓN",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "32_bug4_prueba_246",
+      "index": 32,
+      "chapter": 4,
+      "stage": "E_ECHO_CHAMBER",
+      "chapterIntro": false,
+      "text": "En mil novecientos sesenta, el psicólogo Peter Wason mostró a los participantes la secuencia numérica dos, cuatro, seis y les pidió descubrir la regla secreta proponiendo otras secuencias de tres números.",
+      "startSec": 366.48,
+      "endSec": 377.517,
+      "durSec": 11.037,
+      "blenderFrames24": 267,
+      "remotionStartFrame": 10994,
+      "remotionDurFrames": 332,
+      "videoStaticPath": "renders/l03/32_bug4_prueba_246.mp4",
+      "hudTag": "PETER WASON · 1960",
+      "overlay": {
+        "type": "mini_test",
+        "title": "ACERTIJO DE WASON (1960)",
+        "optionA": "SECUENCIA: 2 — 4 — 6",
+        "optionB": "¿Probarías «8-10-12» o «1-5-9»?",
+        "foot": "Solo el 20% probó secuencias para refutar su hipótesis."
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/card_flip.wav",
+          "offsetSec": 0.12,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "33_bug4_resultado_wason",
+      "index": 33,
+      "chapter": 4,
+      "stage": "E_ECHO_CHAMBER",
+      "chapterIntro": false,
+      "text": "Casi todos asumieron que la regla era «números pares que suben de dos en dos» y propusieron ocho, diez, doce o veinte, veintidós, veinticuatro. Todos recibieron un sí… y casi todos fallaron. La regla real era simplemente cualquier tres números en orden ascendente.",
+      "startSec": 377.517,
+      "endSec": 394.497,
+      "durSec": 16.98,
+      "blenderFrames24": 410,
+      "remotionStartFrame": 11326,
+      "remotionDurFrames": 509,
+      "videoStaticPath": "renders/l03/33_bug4_resultado_wason.mp4",
+      "hudTag": "BÚSQUEDA DE CONFIRMACIÓN",
+      "overlay": {
+        "type": "stat",
+        "value": "80%",
+        "label": "FALLÓ POR BUSCAR SOLO PRUEBAS A FAVOR",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "34_bug4_nadie_refuta",
+      "index": 34,
+      "chapter": 4,
+      "stage": "E_ECHO_CHAMBER",
+      "chapterIntro": false,
+      "text": "Nadie intentó proponer una secuencia que contradijera su teoría, como uno, dos, tres o siete, cinco, dos. Nuestro cerebro odia la incomodidad de estar equivocado, así que diseña pruebas amañadas para darse siempre la razón.",
+      "startSec": 394.497,
+      "endSec": 408.505,
+      "durSec": 14.008,
+      "blenderFrames24": 339,
+      "remotionStartFrame": 11835,
+      "remotionDurFrames": 420,
+      "videoStaticPath": "renders/l03/34_bug4_nadie_refuta.mp4",
+      "hudTag": "PRUEBAS AMAÑADAS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "35_bug4_camara_eco",
+      "index": 35,
+      "chapter": 4,
+      "stage": "E_ECHO_CHAMBER",
+      "chapterIntro": false,
+      "text": "Este bug se multiplica por diez en internet. Los algoritmos de redes sociales aprendieron qué te indigna y qué valida tus creencias, encerrándote dentro de una cámara de espejos donde todo parece confirmar tu postura.",
+      "startSec": 408.505,
+      "endSec": 420.178,
+      "durSec": 11.673,
+      "blenderFrames24": 283,
+      "remotionStartFrame": 12255,
+      "remotionDurFrames": 350,
+      "videoStaticPath": "renders/l03/35_bug4_camara_eco.mp4",
+      "hudTag": "CÁMARA DE ECO DIGITAL",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/heartbeat.wav",
+          "offsetSec": 0.2,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "36_bug4_interpretacion_sesgada",
+      "index": 36,
+      "chapter": 4,
+      "stage": "E_ECHO_CHAMBER",
+      "chapterIntro": false,
+      "text": "Y lo más perturbador es que dos personas con creencias opuestas pueden leer exactamente el mismo estudio científico y salir aún más convencidas de su postura original: cada una recuerda los datos a favor y descarta el resto como «sesgado».",
+      "startSec": 420.178,
+      "endSec": 432.76,
+      "durSec": 12.582,
+      "blenderFrames24": 304,
+      "remotionStartFrame": 12605,
+      "remotionDurFrames": 378,
+      "videoStaticPath": "renders/l03/36_bug4_interpretacion_sesgada.mp4",
+      "hudTag": "FILTRO SELECTIVO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/alarm_pulse.wav",
+          "offsetSec": 0.2,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "37_bug4_impacto_decisiones",
+      "index": 37,
+      "chapter": 4,
+      "stage": "E_ECHO_CHAMBER",
+      "chapterIntro": false,
+      "text": "Cuando te enamoras de una inversión, una pareja o una idea de negocio, este sesgo borra las banderas rojas frente a tus narices y amplifica cualquier excusa pequeña que justifique seguir adelante.",
+      "startSec": 432.76,
+      "endSec": 442.653,
+      "durSec": 9.893,
+      "blenderFrames24": 240,
+      "remotionStartFrame": 12983,
+      "remotionDurFrames": 297,
+      "videoStaticPath": "renders/l03/37_bug4_impacto_decisiones.mp4",
+      "hudTag": "CEGUERA ANTE BANDERAS ROJAS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/switch_click.wav",
+          "offsetSec": 0.18,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "38_bug4_antidoto_refutar",
+      "index": 38,
+      "chapter": 4,
+      "stage": "E_ECHO_CHAMBER",
+      "chapterIntro": false,
+      "text": "Para desactivarlo, invierte la búsqueda antes de decidir algo importante: en lugar de buscar tres razones por las que tienes razón, oblígate a encontrar los dos mejores argumentos que demostrarían que estás equivocado.",
+      "startSec": 442.653,
+      "endSec": 454.258,
+      "durSec": 11.605,
+      "blenderFrames24": 281,
+      "remotionStartFrame": 13280,
+      "remotionDurFrames": 348,
+      "videoStaticPath": "renders/l03/38_bug4_antidoto_refutar.mp4",
+      "hudTag": "ANTÍDOTO BUG #04",
+      "overlay": {
+        "type": "quote",
+        "text": "«Si nunca buscas pruebas en contra de tus propias ideas, no estás pensando: estás defendiendo una ilusión.»",
+        "author": "PRINCIPIO DE FALSACIÓN · WASON"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/shatter_relief.wav",
+          "offsetSec": 0.15,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "39_bug5_intro_auto_rojo",
+      "index": 39,
+      "chapter": 5,
+      "stage": "F_RADAR_FREQUENCY",
+      "chapterIntro": true,
+      "text": "Bug número cinco: el Efecto Baader-Meinhof, conocido en ciencia como la Ilusión de Frecuencia. Seguro te ha pasado esto: decides comprar un modelo específico de auto o escuchas una palabra rara por primera vez…",
+      "startSec": 454.258,
+      "endSec": 466.569,
+      "durSec": 12.311,
+      "blenderFrames24": 298,
+      "remotionStartFrame": 13628,
+      "remotionDurFrames": 369,
+      "videoStaticPath": "renders/l03/39_bug5_intro_auto_rojo.mp4",
+      "hudTag": "BUG #05 · BAADER-MEINHOF",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "40_bug5_aparece_todos_lados",
+      "index": 40,
+      "chapter": 5,
+      "stage": "F_RADAR_FREQUENCY",
+      "chapterIntro": false,
+      "text": "Y de repente, esa misma semana, ves ese mismo auto en cada semáforo y lees esa palabra tres veces seguidas en distintos lugares. Tu intuición te susurra que el universo te está mandando una señal.",
+      "startSec": 466.569,
+      "endSec": 478.043,
+      "durSec": 11.474,
+      "blenderFrames24": 278,
+      "remotionStartFrame": 13997,
+      "remotionDurFrames": 344,
+      "videoStaticPath": "renders/l03/40_bug5_aparece_todos_lados.mp4",
+      "hudTag": "ILUSIÓN DE FRECUENCIA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "41_bug5_sar_filtro",
+      "index": 41,
+      "chapter": 5,
+      "stage": "F_RADAR_FREQUENCY",
+      "chapterIntro": false,
+      "text": "El universo no cambió ni una sola pieza. Lo que cambió fue un filtro neurológico en tu tronco cerebral llamado Sistema de Activación Reticular. Cada segundo recibes millones de estímulos visuales y tu cerebro borra más del noventa y nueve por ciento.",
+      "startSec": 478.043,
+      "endSec": 492.183,
+      "durSec": 14.14,
+      "blenderFrames24": 342,
+      "remotionStartFrame": 14341,
+      "remotionDurFrames": 424,
+      "videoStaticPath": "renders/l03/41_bug5_sar_filtro.mp4",
+      "hudTag": "SISTEMA DE ACTIVACIÓN RETICULAR",
+      "overlay": {
+        "type": "stat",
+        "value": "99%+",
+        "label": "DE LOS ESTÍMULOS SON FILTRADOS EN SILENCIO",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.2,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "42_bug5_etiqueta_prioritaria",
+      "index": 42,
+      "chapter": 5,
+      "stage": "F_RADAR_FREQUENCY",
+      "chapterIntro": false,
+      "text": "En el instante en que algo entra en tu foco emocional o de interés, tu cerebro le coloca una etiqueta prioritaria. Esos autos siempre estuvieron circulando por tu ciudad; simplemente ahora tu radar dejó de ignorarlos.",
+      "startSec": 492.183,
+      "endSec": 504.198,
+      "durSec": 12.015,
+      "blenderFrames24": 291,
+      "remotionStartFrame": 14765,
+      "remotionDurFrames": 361,
+      "videoStaticPath": "renders/l03/42_bug5_etiqueta_prioritaria.mp4",
+      "hudTag": "RADAR SELECTIVO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/switch_click.wav",
+          "offsetSec": 0.16,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "43_bug5_peligro_tendencias",
+      "index": 43,
+      "chapter": 5,
+      "stage": "F_RADAR_FREQUENCY",
+      "chapterIntro": false,
+      "text": "¿Por qué este fenómeno aparentemente inofensivo arruina decisiones? Porque te hace creer que una moda pasajera, un síntoma médico o una inversión de alto riesgo «está creciendo explosivamente en todas partes».",
+      "startSec": 504.198,
+      "endSec": 515.824,
+      "durSec": 11.626,
+      "blenderFrames24": 282,
+      "remotionStartFrame": 15126,
+      "remotionDurFrames": 349,
+      "videoStaticPath": "renders/l03/43_bug5_peligro_tendencias.mp4",
+      "hudTag": "FALSAS TENDENCIAS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/alarm_pulse.wav",
+          "offsetSec": 0.25,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "44_bug5_paranoia_ansiedad",
+      "index": 44,
+      "chapter": 5,
+      "stage": "F_RADAR_FREQUENCY",
+      "chapterIntro": false,
+      "text": "También alimenta la ansiedad y la hipocondría: lees sobre una enfermedad rara o una crisis económica, y al día siguiente tu radar empieza a cazar cualquier titular o molestia menor como prueba de peligro inminente.",
+      "startSec": 515.824,
+      "endSec": 526.672,
+      "durSec": 10.848,
+      "blenderFrames24": 263,
+      "remotionStartFrame": 15475,
+      "remotionDurFrames": 325,
+      "videoStaticPath": "renders/l03/44_bug5_paranoia_ansiedad.mp4",
+      "hudTag": "AMPLIFICACIÓN DE MIEDO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/heartbeat.wav",
+          "offsetSec": 0.18,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "45_bug5_origen_nombre",
+      "index": 45,
+      "chapter": 5,
+      "stage": "F_RADAR_FREQUENCY",
+      "chapterIntro": false,
+      "text": "Curiosamente, el nombre nació en mil novecientos noventa y cuatro cuando un lector de periódico en Minnesota notó que tras escuchar por primera vez sobre el grupo Baader-Meinhof, volvió a oírlo dos veces en veinticuatro horas.",
+      "startSec": 526.672,
+      "endSec": 538.134,
+      "durSec": 11.462,
+      "blenderFrames24": 278,
+      "remotionStartFrame": 15800,
+      "remotionDurFrames": 344,
+      "videoStaticPath": "renders/l03/45_bug5_origen_nombre.mp4",
+      "hudTag": "MINNESOTA · 1994",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.38
+        }
+      ]
+    },
+    {
+      "id": "46_bug5_antidoto_datos",
+      "index": 46,
+      "chapter": 5,
+      "stage": "F_RADAR_FREQUENCY",
+      "chapterIntro": false,
+      "text": "El remedio es simple: antes de asumir que «ahora todo el mundo hace esto», consulta la tasa base real con números fríos. Que tu radar lo detecte hoy no significa que ayer no existiera.",
+      "startSec": 538.134,
+      "endSec": 549.821,
+      "durSec": 11.687,
+      "blenderFrames24": 283,
+      "remotionStartFrame": 16144,
+      "remotionDurFrames": 351,
+      "videoStaticPath": "renders/l03/46_bug5_antidoto_datos.mp4",
+      "hudTag": "ANTÍDOTO BUG #05",
+      "overlay": {
+        "type": "quote",
+        "text": "«Que tu atención recién haya encendido el radar no significa que la realidad acaba de cambiar.»",
+        "author": "REGLA DE LA TASA BASE"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.15,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "47_bug6_intro_moneda",
+      "index": 47,
+      "chapter": 6,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": true,
+      "text": "Bug número seis: la Aversión a la Pérdida. Supón que lanzamos una moneda limpia al aire. Si sale cara, pierdes cien dólares. ¿Cuánto tendrías que ganar si sale cruz para aceptar la apuesta?",
+      "startSec": 549.821,
+      "endSec": 562.558,
+      "durSec": 12.736,
+      "blenderFrames24": 308,
+      "remotionStartFrame": 16495,
+      "remotionDurFrames": 382,
+      "videoStaticPath": "renders/l03/47_bug6_intro_moneda.mp4",
+      "hudTag": "BUG #06 · AVERSIÓN A LA PÉRDIDA",
+      "overlay": {
+        "type": "mini_test",
+        "title": "APUESTA DE KAHNEMAN & TVERSKY",
+        "optionA": "CARA → Pierdes $100",
+        "optionB": "CRUZ → ¿Cuánto exiges ganar?",
+        "foot": "La mayoría rechaza ganar $150; exige al menos $200."
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "48_bug6_ratio_2a1",
+      "index": 48,
+      "chapter": 6,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "En los estudios de Daniel Kahneman y Amos Tversky de mil novecientos setenta y nueve, casi nadie aceptaba ganar ciento veinte ni ciento cincuenta dólares. La mayoría exigía ganar al menos doscientos para compensar el riesgo de perder cien.",
+      "startSec": 562.558,
+      "endSec": 575.565,
+      "durSec": 13.007,
+      "blenderFrames24": 315,
+      "remotionStartFrame": 16877,
+      "remotionDurFrames": 390,
+      "videoStaticPath": "renders/l03/48_bug6_ratio_2a1.mp4",
+      "hudTag": "TEORÍA DE LAS PERSPECTIVAS · 1979",
+      "overlay": {
+        "type": "stat",
+        "value": "2 : 1",
+        "label": "PERDER DUELE EL DOBLE DE LO QUE ALEGRA GANAR",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.62
+        }
+      ]
+    },
+    {
+      "id": "49_bug6_cerebro_supervivencia",
+      "index": 49,
+      "chapter": 6,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "Psicológicamente, perder algo duele aproximadamente el doble de lo que satisface ganar exactamente lo mismo. En la prehistoria tenía sentido: ganar comida extra te daba comodidad, pero perder tus reservas significaba morir.",
+      "startSec": 575.565,
+      "endSec": 588.82,
+      "durSec": 13.255,
+      "blenderFrames24": 321,
+      "remotionStartFrame": 17267,
+      "remotionDurFrames": 398,
+      "videoStaticPath": "renders/l03/49_bug6_cerebro_supervivencia.mp4",
+      "hudTag": "ASIMETRÍA EVOLUTIVA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "50_bug6_efecto_dotacion",
+      "index": 50,
+      "chapter": 6,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "Ese desequilibrio dispara también el Efecto Dotación: en el instante en que posees una taza, una casa o un puesto de trabajo, tu cerebro le infla el valor solo porque ahora siente pánico a perderlo.",
+      "startSec": 588.82,
+      "endSec": 598.997,
+      "durSec": 10.177,
+      "blenderFrames24": 247,
+      "remotionStartFrame": 17665,
+      "remotionDurFrames": 305,
+      "videoStaticPath": "renders/l03/50_bug6_efecto_dotacion.mp4",
+      "hudTag": "EFECTO DOTACIÓN",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/switch_click.wav",
+          "offsetSec": 0.18,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "51_bug6_marketing_escasez",
+      "index": 51,
+      "chapter": 6,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "El marketing moderno explota este bug con precisión quirúrgica. «Prueba gratis por treinta días» no busca que descubras un producto: busca que lo sientas tuyo para que cancelarlo te duela como una pérdida.",
+      "startSec": 598.997,
+      "endSec": 610.435,
+      "durSec": 11.438,
+      "blenderFrames24": 277,
+      "remotionStartFrame": 17970,
+      "remotionDurFrames": 343,
+      "videoStaticPath": "renders/l03/51_bug6_marketing_escasez.mp4",
+      "hudTag": "TRAMPA DE PRUEBA GRATIS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/alarm_pulse.wav",
+          "offsetSec": 0.22,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "52_bug6_paralisis_cambio",
+      "index": 52,
+      "chapter": 6,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "Y en tus decisiones vitales te paraliza: prefieres un empleo mediocre pero seguro antes que arriesgarte a uno brillante, porque el cerebro exagera el dolor de lo que podrías perder e ignora el costo silencioso de quedarte quieto.",
+      "startSec": 610.435,
+      "endSec": 621.933,
+      "durSec": 11.498,
+      "blenderFrames24": 278,
+      "remotionStartFrame": 18313,
+      "remotionDurFrames": 345,
+      "videoStaticPath": "renders/l03/52_bug6_paralisis_cambio.mp4",
+      "hudTag": "SESGO DEL STATU QUO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/heartbeat.wav",
+          "offsetSec": 0.18,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "53_bug6_no_decidir_cuesta",
+      "index": 53,
+      "chapter": 6,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "El problema es que no cambiar también es una pérdida: pierdes años, crecimiento y oportunidades que nunca entran en tu balanza emocional porque son invisibles.",
+      "startSec": 621.933,
+      "endSec": 630.189,
+      "durSec": 8.256,
+      "blenderFrames24": 201,
+      "remotionStartFrame": 18658,
+      "remotionDurFrames": 248,
+      "videoStaticPath": "renders/l03/53_bug6_no_decidir_cuesta.mp4",
+      "hudTag": "COSTO DE OPORTUNIDAD",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "54_bug6_antidoto_reencuadre",
+      "index": 54,
+      "chapter": 6,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "Para equilibrar la balanza, reencuadra la decisión en sentido inverso: en vez de preguntarte qué puedes perder si actúas, escribe en una hoja exactamente qué vas a perder si dentro de tres años sigues en el mismo lugar.",
+      "startSec": 630.189,
+      "endSec": 641.98,
+      "durSec": 11.791,
+      "blenderFrames24": 285,
+      "remotionStartFrame": 18906,
+      "remotionDurFrames": 353,
+      "videoStaticPath": "renders/l03/54_bug6_antidoto_reencuadre.mp4",
+      "hudTag": "ANTÍDOTO BUG #06",
+      "overlay": {
+        "type": "quote",
+        "text": "«No actuar también tiene un precio; simplemente se cobra en cuotas silenciosas de tiempo.»",
+        "author": "REENCUADRE DE PÉRDIDA"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.15,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "55_bug7_intro_ruleta",
+      "index": 55,
+      "chapter": 7,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": true,
+      "text": "Bug número siete: el Efecto Anclaje. En mil novecientos setenta y cuatro, Tversky y Kahneman hicieron girar una ruleta trucada frente a voluntarios que solo se detenía en dos números: el diez o el sesenta y cinco.",
+      "startSec": 641.98,
+      "endSec": 654.09,
+      "durSec": 12.11,
+      "blenderFrames24": 293,
+      "remotionStartFrame": 19259,
+      "remotionDurFrames": 364,
+      "videoStaticPath": "renders/l03/55_bug7_intro_ruleta.mp4",
+      "hudTag": "BUG #07 · EFECTO ANCLAJE",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "56_bug7_onu_africa",
+      "index": 56,
+      "chapter": 7,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "Justo después de ver el número al azar, les preguntaron qué porcentaje de países de la ONU pertenecían a África. Un número salido de una ruleta no tiene relación alguna con geografía… pero secuestró sus respuestas.",
+      "startSec": 654.09,
+      "endSec": 666.259,
+      "durSec": 12.169,
+      "blenderFrames24": 295,
+      "remotionStartFrame": 19623,
+      "remotionDurFrames": 365,
+      "videoStaticPath": "renders/l03/56_bug7_onu_africa.mp4",
+      "hudTag": "RULETA TRUCADA · 1974",
+      "overlay": {
+        "type": "stat",
+        "value": "25% vs 45%",
+        "label": "ESTIMACIONES SEGÚN EL NÚMERO DE LA RULETA (10 vs 65)",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.15,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "57_bug7_ancla_azar",
+      "index": 57,
+      "chapter": 7,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "Quienes vieron el diez calcularon en promedio un veinticinco por ciento. Quienes vieron el sesenta y cinco saltaron hasta un cuarenta y cinco por ciento. Incluso un número completamente absurdo funciona como un ancla magnética para el cerebro.",
+      "startSec": 666.259,
+      "endSec": 679.655,
+      "durSec": 13.396,
+      "blenderFrames24": 324,
+      "remotionStartFrame": 19988,
+      "remotionDurFrames": 402,
+      "videoStaticPath": "renders/l03/57_bug7_ancla_azar.mp4",
+      "hudTag": "MAGNETISMO NUMÉRICO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/switch_click.wav",
+          "offsetSec": 0.18,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "58_bug7_precios_tachados",
+      "index": 58,
+      "chapter": 7,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "Una vez que entiendes este bug, empiezas a verlo en todas partes. Ese precio tachado de doscientos dólares al lado de «hoy por noventa y nueve» no te informa un descuento real: clava un ancla en doscientos para que noventa y nueve parezca barato.",
+      "startSec": 679.655,
+      "endSec": 693.263,
+      "durSec": 13.608,
+      "blenderFrames24": 329,
+      "remotionStartFrame": 20390,
+      "remotionDurFrames": 408,
+      "videoStaticPath": "renders/l03/58_bug7_precios_tachados.mp4",
+      "hudTag": "ANCLAS EN PRECIOS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "59_bug7_plato_caro_menu",
+      "index": 59,
+      "chapter": 7,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "En los restaurantes de lujo, el plato exageradamente caro en la esquina del menú casi nunca está ahí para venderse: su verdadero trabajo es hacer que el segundo plato más caro te parezca una elección razonable.",
+      "startSec": 693.263,
+      "endSec": 704.264,
+      "durSec": 11.001,
+      "blenderFrames24": 267,
+      "remotionStartFrame": 20798,
+      "remotionDurFrames": 330,
+      "videoStaticPath": "renders/l03/59_bug7_plato_caro_menu.mp4",
+      "hudTag": "PSICOLOGÍA DE MENÚS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.2,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "60_bug7_negociacion_sueldo",
+      "index": 60,
+      "chapter": 7,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "Y en negociaciones salariales o compra de autos, quien lanza la primera cifra controla todo el rango de la conversación. Incluso si sabes que el número es exagerado, tu cerebro ajusta a partir de él… y casi siempre ajusta demasiado poco.",
+      "startSec": 704.264,
+      "endSec": 717.954,
+      "durSec": 13.69,
+      "blenderFrames24": 331,
+      "remotionStartFrame": 21128,
+      "remotionDurFrames": 411,
+      "videoStaticPath": "renders/l03/60_bug7_negociacion_sueldo.mp4",
+      "hudTag": "NEGOCIACIONES REALES",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/alarm_pulse.wav",
+          "offsetSec": 0.2,
+          "volume": 0.46
+        }
+      ]
+    },
+    {
+      "id": "61_bug7_jueces_dados",
+      "index": 61,
+      "chapter": 7,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "El dato más inquietante llegó en un estudio con jueces profesionales en Alemania: después de lanzar dados trucados antes de dictar una sentencia hipotética, los jueces que sacaron números altos impusieron condenas meses más largas.",
+      "startSec": 717.954,
+      "endSec": 730.089,
+      "durSec": 12.135,
+      "blenderFrames24": 294,
+      "remotionStartFrame": 21539,
+      "remotionDurFrames": 364,
+      "videoStaticPath": "renders/l03/61_bug7_jueces_dados.mp4",
+      "hudTag": "ESTUDIO EN JUECES · ALEMANIA",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.14,
+          "volume": 0.56
+        }
+      ]
+    },
+    {
+      "id": "62_bug7_antidoto_ancla",
+      "index": 62,
+      "chapter": 7,
+      "stage": "G_SCALE_ANCHOR",
+      "chapterIntro": false,
+      "text": "La defensa contra el anclaje es implacable: antes de mirar precios tachados o escuchar una oferta, define tu propio valor objetivo en un papel. Y si alguien lanza un ancla absurda, descártala explícitamente y reinicia el cálculo desde cero.",
+      "startSec": 730.089,
+      "endSec": 744.014,
+      "durSec": 13.925,
+      "blenderFrames24": 337,
+      "remotionStartFrame": 21903,
+      "remotionDurFrames": 417,
+      "videoStaticPath": "renders/l03/62_bug7_antidoto_ancla.mp4",
+      "hudTag": "ANTÍDOTO BUG #07",
+      "overlay": {
+        "type": "quote",
+        "text": "«Quien fija la primera cifra en una mesa fija las paredes invisibles de tu negociación.»",
+        "author": "REGLA DEL CONTRA-ANCLAJE"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/shatter_relief.wav",
+          "offsetSec": 0.15,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "63_antidoto_verdad_neuro",
+      "index": 63,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": true,
+      "text": "Ahora viene la pregunta definitiva: si estos siete bugs están cableados en tu biología, ¿puedes borrarlos para siempre? La respuesta honesta de la neurociencia es no. Ni siquiera Daniel Kahneman, después de cincuenta años estudiándolos, dejó de caer en ellos.",
+      "startSec": 744.014,
+      "endSec": 759.263,
+      "durSec": 15.249,
+      "blenderFrames24": 368,
+      "remotionStartFrame": 22320,
+      "remotionDurFrames": 458,
+      "videoStaticPath": "renders/l03/63_antidoto_verdad_neuro.mp4",
+      "hudTag": "PARCHE MENTAL · REALIDAD",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0,
+          "volume": 0.55
+        }
+      ]
+    },
+    {
+      "id": "64_antidoto_sistema_externo",
+      "index": 64,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Pero los pilotos de avión tampoco confían en su memoria perfecta: usan listas de verificación. Para blindar tus decisiones importantes no necesitas un cerebro sobrehumano; necesitas un protocolo de diez segundos que despierte al Sistema Dos.",
+      "startSec": 759.263,
+      "endSec": 772.516,
+      "durSec": 13.253,
+      "blenderFrames24": 321,
+      "remotionStartFrame": 22778,
+      "remotionDurFrames": 397,
+      "videoStaticPath": "renders/l03/64_antidoto_sistema_externo.mp4",
+      "hudTag": "DESPERTAR AL SISTEMA 2",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "65_antidoto_regla_1",
+      "index": 65,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Paso uno: la Regla del Cero. Ante cualquier relación, compra o proyecto que te consume, borra el pasado de la ecuación y pregúntate: si hoy no hubiera invertido nada, ¿elegiría entrar? Eso desactiva el Costo Hundido y la Aversión a la Pérdida.",
+      "startSec": 772.516,
+      "endSec": 787.538,
+      "durSec": 15.022,
+      "blenderFrames24": 363,
+      "remotionStartFrame": 23175,
+      "remotionDurFrames": 451,
+      "videoStaticPath": "renders/l03/65_antidoto_regla_1.mp4",
+      "hudTag": "PASO 01 · REGLA DEL CERO",
+      "overlay": {
+        "type": "rule_card",
+        "title": "PASO 01 · REGLA DEL CERO",
+        "leftLabel": "NEUTRALIZA",
+        "leftText": "Costo Hundido y Aversión a la Pérdida",
+        "rightLabel": "PREGUNTA CLAVE",
+        "rightText": "«Si empezara hoy desde cero, ¿lo elegiría?»",
+        "color": "emerald"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.16,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "66_antidoto_regla_2",
+      "index": 66,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Paso dos: el Abogado del Diablo. Antes de firmar, discutir o invertir, escribe dos argumentos sólidos por los que podrías estar completamente equivocado y verifica los datos base. Eso rompe Dunning-Kruger, Confirmación y Baader-Meinhof.",
+      "startSec": 787.538,
+      "endSec": 802.278,
+      "durSec": 14.74,
+      "blenderFrames24": 356,
+      "remotionStartFrame": 23626,
+      "remotionDurFrames": 442,
+      "videoStaticPath": "renders/l03/66_antidoto_regla_2.mp4",
+      "hudTag": "PASO 02 · ABOGADO DEL DIABLO",
+      "overlay": {
+        "type": "rule_card",
+        "title": "PASO 02 · ABOGADO DEL DIABLO",
+        "leftLabel": "NEUTRALIZA",
+        "leftText": "Confirmación, Dunning-Kruger y Radar",
+        "rightLabel": "ACCIÓN CLAVE",
+        "rightText": "Escribe 2 pruebas en contra antes de decidir",
+        "color": "cyan"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.16,
+          "volume": 0.48
+        }
+      ]
+    },
+    {
+      "id": "67_antidoto_regla_3",
+      "index": 67,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Paso tres: la Pausa 10-10-10 con ancla propia. Fija tu cifra o criterio antes de entrar a la sala, y pregúntate cómo importará esta decisión en diez minutos, diez meses y diez años. En segundos, el Efecto Spotlight y el Anclaje pierden su poder.",
+      "startSec": 802.278,
+      "endSec": 818.151,
+      "durSec": 15.873,
+      "blenderFrames24": 383,
+      "remotionStartFrame": 24068,
+      "remotionDurFrames": 477,
+      "videoStaticPath": "renders/l03/67_antidoto_regla_3.mp4",
+      "hudTag": "PASO 03 · PAUSA 10-10-10",
+      "overlay": {
+        "type": "rule_card",
+        "title": "PASO 03 · PAUSA 10-10-10",
+        "leftLabel": "NEUTRALIZA",
+        "leftText": "Efecto Spotlight y Anclaje",
+        "rightLabel": "HORIZONTE",
+        "rightText": "10 minutos · 10 meses · 10 años",
+        "color": "amber"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/shatter_relief.wav",
+          "offsetSec": 0.15,
+          "volume": 0.52
+        }
+      ]
+    },
+    {
+      "id": "68_antidoto_resumen_7",
+      "index": 68,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Recuerda los siete nombres para detectarlos en vivo: Spotlight, Costo Hundido, Dunning-Kruger, Confirmación, Baader-Meinhof, Aversión a la Pérdida y Anclaje. Cuando sabes nombrar el truco, el truco deja de controlarte.",
+      "startSec": 818.151,
+      "endSec": 831.429,
+      "durSec": 13.278,
+      "blenderFrames24": 321,
+      "remotionStartFrame": 24545,
+      "remotionDurFrames": 398,
+      "videoStaticPath": "renders/l03/68_antidoto_resumen_7.mp4",
+      "hudTag": "MAPA DE LOS 7 BUGS",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.42
+        }
+      ]
+    },
+    {
+      "id": "69_cierre_pregunta_comunidad",
+      "index": 69,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Ahora dime con total sinceridad en los comentarios: de estos siete bugs mentales, ¿cuál es el que más te ha costado dinero, tiempo o paz mental en tu vida? Te leo abajo.",
+      "startSec": 831.429,
+      "endSec": 841.402,
+      "durSec": 9.973,
+      "blenderFrames24": 242,
+      "remotionStartFrame": 24943,
+      "remotionDurFrames": 299,
+      "videoStaticPath": "renders/l03/69_cierre_pregunta_comunidad.mp4",
+      "hudTag": "DEBATE EN COMENTARIOS",
+      "overlay": {
+        "type": "quote",
+        "text": "💬 ¿Cuál de estos 7 bugs te ha hecho perder más tiempo, dinero o paz? Cuéntalo abajo 👇",
+        "author": "COMUNIDAD PSICOMISTERIO"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/ding_clinical.wav",
+          "offsetSec": 0.18,
+          "volume": 0.44
+        }
+      ]
+    },
+    {
+      "id": "70_cierre_conectar_l02",
+      "index": 70,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Y si todavía no has visto cómo siete desconocidos pueden hackear tu percepción en segundos, te dejo en pantalla el Expediente cero dos sobre el Experimento de Asch, que complementa directamente lo que acabas de descubrir.",
+      "startSec": 841.402,
+      "endSec": 852.239,
+      "durSec": 10.837,
+      "blenderFrames24": 263,
+      "remotionStartFrame": 25242,
+      "remotionDurFrames": 325,
+      "videoStaticPath": "renders/l03/70_cierre_conectar_l02.mp4",
+      "hudTag": "EXPEDIENTE RELACIONADO #02",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/whoosh_dark.wav",
+          "offsetSec": 0,
+          "volume": 0.4
+        }
+      ]
+    },
+    {
+      "id": "71_cierre_teaser_l04",
+      "index": 71,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "En nuestro próximo expediente bajaremos todavía más profundo en la neurología humana: la Parálisis del Sueño y por qué personas de culturas completamente distintas ven la misma sombra oscura a las tres de la madrugada.",
+      "startSec": 852.239,
+      "endSec": 863.559,
+      "durSec": 11.32,
+      "blenderFrames24": 274,
+      "remotionStartFrame": 25567,
+      "remotionDurFrames": 340,
+      "videoStaticPath": "renders/l03/71_cierre_teaser_l04.mp4",
+      "hudTag": "PRÓXIMAMENTE · EXPEDIENTE #04",
+      "overlay": {
+        "type": "stat",
+        "value": "3:00 AM",
+        "label": "PRÓXIMO EXPEDIENTE #04 · PARÁLISIS DEL SUEÑO",
+        "color": "red"
+      },
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/sub_boom.wav",
+          "offsetSec": 0.14,
+          "volume": 0.58
+        }
+      ]
+    },
+    {
+      "id": "72_cierre_outro",
+      "index": 72,
+      "chapter": 8,
+      "stage": "A_CORE_BRAIN",
+      "chapterIntro": false,
+      "text": "Suscríbete a PsicoMisterio, activa la campanita y nunca vuelvas a confiar ciegamente en tu piloto automático. Nos vemos en el próximo expediente.",
+      "startSec": 863.559,
+      "endSec": 873.217,
+      "durSec": 9.658,
+      "blenderFrames24": 234,
+      "remotionStartFrame": 25907,
+      "remotionDurFrames": 290,
+      "videoStaticPath": "renders/l03/72_cierre_outro.mp4",
+      "hudTag": "PSICOMISTERIO · ARCHIVO CERRADO",
+      "overlay": null,
+      "sfx": [
+        {
+          "file": "audio/l03/sfx/chapter_chime.wav",
+          "offsetSec": 0.1,
+          "volume": 0.55
+        }
+      ]
+    }
+  ]
+}
